@@ -8,7 +8,7 @@ npm run build      # pages, program and installer
 npm run package    # release/HiveLens-Setup.exe, HiveLens-Portable.zip and HiveLens-Source.zip
 ```
 
-The first build downloads the Rust packages and the NSIS installer tool. `.github/workflows/windows.yml` does the same on GitHub for tags starting with `v`, or when started by hand.
+The first build downloads the Rust packages and the NSIS installer tool. `.github/workflows/windows.yml` does the same on GitHub for every push to `main`, or when started by hand. It runs three jobs side by side and keeps compiled libraries in a cache.
 
 ## Tests
 

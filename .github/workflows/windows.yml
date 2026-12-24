@@ -73,6 +73,6 @@ jobs:
           key: native-${{ runner.os }}-${{ hashFiles('Cargo.lock', 'Cargo.toml') }}
           restore-keys: native-${{ runner.os }}-
       - run: npm ci
-      - run: npx vite build
+      - run: npm run pages
       # These tests do no image work, so the libraries need no slow optimisation here.
       - run: cargo test -p bss-planner --lib --config 'profile.dev.package."*".opt-level=0' --config 'profile.dev.debug=false'
