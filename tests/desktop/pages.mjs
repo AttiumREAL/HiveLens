@@ -42,6 +42,8 @@ async function openPage(browser, page, size, o = {}) {
   }, o.seed ?? seed, { attached: false, title: '', exe: '', expanded: false, hidden: false, visible: false, clickThrough: false, scanning: false, fullscreen: false, ...o.status });
   if (o.update) await p.evaluateOnNewDocument((u) => { window.__test.reply.update_check = u; }, o.update);
   if (o.closed) await p.evaluateOnNewDocument(() => { window.__test.reply.menu_state = false; });
+  // Windows on a build server has animations switched off, and the menu then opens and closes at once.
+  await p.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'no-preference' }]);
   if (o.date) await p.evaluateOnNewDocument((d) => { const Real = Date; const by = new Real(d).getTime() - Real.now(); window.Date = class extends Real { constructor(...a) { if (a.length) super(...a); else super(Real.now() + by); } static now() { return Real.now() + by; } }; }, o.date);
   if (o.scene) await p.evaluateOnNewDocument(() => addEventListener('DOMContentLoaded', () => { document.documentElement.style.background = 'linear-gradient(#7fb7dd 0 38%, #6fa544 38% 62%, #d8b32c 62%)'; }));
   await p.goto(`${base}/${page}`); await p.waitForFunction(() => document.getElementById('root').childElementCount > 0);
