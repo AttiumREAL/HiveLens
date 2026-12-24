@@ -140,7 +140,7 @@ const tests = {
     await t.p.mouse.click(52, 52); await called('toggle_menu'); await t.p.mouse.click(52, 52, { button: 'right' }); await called('buddy_menu');
     await t.emit('menu', { open: true, x: 0, y: 0 }); await t.p.waitForFunction(() => document.querySelector('.bee-button').getAttribute('aria-label') === 'Close the menu' && window.__test.store.desktop?.buddy.met === true); assert.equal(await t.p.$('.words'), null);
     await t.emit('bee-moved', { left: -300, top: 200 }); await t.p.waitForFunction(() => window.__test.store.desktop.buddy.left === -300 && window.__test.store.desktop.buddy.placed);
-    await t.emit('live', { state: 'watching', gains: [{ id: 'blueberry', n: 3 }] }); await t.p.waitForSelector('.gained'); await new Promise((r) => setTimeout(r, 400)); await t.p.screenshot({ path: `${OUT}/page-bee-pickup.png` }); assert.equal(await t.p.$eval('.gained', (d) => { const r = d.getBoundingClientRect(); return r.bottom <= innerHeight && r.left >= 0 && Number(getComputedStyle(d).opacity) > 0.9; }), true, 'the drop is in view'); await t.p.waitForFunction(() => !document.querySelector('.gained'));
+    await t.emit('live', { state: 'watching', gains: [{ id: 'blueberry', n: 3 }] }); await t.p.waitForFunction(() => { const d = document.querySelector('.gained'); return d && Number(getComputedStyle(d).opacity) > 0.9; }); assert.equal(await t.p.$eval('.gained', (d) => { const r = d.getBoundingClientRect(); return r.bottom <= innerHeight && r.left >= 0 && Number(getComputedStyle(d).opacity) > 0.9; }), true, 'the drop is in view'); await t.p.screenshot({ path: `${OUT}/page-bee-pickup.png` }); await t.p.waitForFunction(() => !document.querySelector('.gained'));
     return t;
   },
   async 'the bee dresses up on holidays'(open) {
@@ -162,7 +162,7 @@ const tests = {
     await t.p.mouse.click(900, 6); await t.p.waitForFunction(() => window.__test.calls.some((c) => c[0] === 'window_action' && c[1].name === 'drag')); 
     await t.emit('menu', { open: false, x: -80, y: 300 }); await t.p.waitForFunction(() => window.__test.calls.some((c) => c[0] === 'hide_menu')); assert.equal(await cls(), 'folded');
     // Two quick clicks end in the last state.
-    await t.emit('menu', { open: true, x: -80, y: 300 }); await snap('open-2', 60); await t.emit('menu', { open: false, x: -80, y: 300 }); await t.emit('menu', { open: true, x: -80, y: 300 }); await new Promise((r) => setTimeout(r, 900));
+    await t.emit('menu', { open: true, x: -80, y: 300 }); await snap('open-2', 60); await t.p.evaluate(() => { for (const open of [false, true]) window.__test.emit('menu', { open, x: -80, y: 300 }); }); await t.p.waitForFunction(() => document.documentElement.className === '', { timeout: 9000 }); await new Promise((r) => setTimeout(r, 900));
     assert.equal(await cls(), ''); assert.equal((await t.calls()).filter((c) => c[0] === 'hide_menu').length, 1);
     return t;
   },
