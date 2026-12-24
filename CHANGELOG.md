@@ -1,5 +1,11 @@
 # Changes
 
+## 1.8.0
+- The bee talks. Bee puns, Bee Swarm jokes, holiday lines and your own numbers, in bubbles above its head.
+- It knows since when you use HiveLens, in days, hours and seconds.
+- Right-click the bee and pick "Say something" to hear one now. Settings, The bee: never, now and then, or often.
+- Bubbles let clicks through and stay away during scans.
+
 ## 1.7.0
 - The bee dresses up by itself: Santa hat and scarf (1 to 28 December), party hat (29 December to 2 January), leprechaun with a clover (10 to 17 March), pumpkin costume (17 to 31 October).
 

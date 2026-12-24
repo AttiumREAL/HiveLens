@@ -25,7 +25,7 @@ zip.file(at('THIRD-PARTY-LICENSES.txt'), await readFile('target/THIRD-PARTY-LICE
 for (const f of ['LICENSE', 'ATTRIBUTION.md', 'docs/INSTALL.md', 'docs/SCANNER.md', 'docs/LIMITATIONS.md']) zip.file(at(f.replace('docs/', '')), await readFile(f));
 await writeFile('release/HiveLens-Portable.zip', await zip.generateAsync({ type: 'nodebuffer', compression: 'DEFLATE', compressionOptions: { level: 9 } }));
 
-const SOURCE = ['src', 'public', 'scripts', 'tests', 'docs', 'scanner', 'src-tauri', '.github', 'planner.html', 'buddy.html', 'overlay.html', 'progress.html', 'Cargo.toml', 'Cargo.lock', '.gitignore', 'package.json', 'package-lock.json', 'tsconfig.json', 'vite.config.ts', 'README.md', 'LICENSE', 'ATTRIBUTION.md', 'PROJECT_STATUS.md', 'CHANGELOG.md'];
+const SOURCE = ['src', 'public', 'scripts', 'tests', 'docs', 'scanner', 'src-tauri', '.github', 'planner.html', 'buddy.html', 'bubble.html', 'overlay.html', 'progress.html', 'Cargo.toml', 'Cargo.lock', '.gitignore', 'package.json', 'package-lock.json', 'tsconfig.json', 'vite.config.ts', 'README.md', 'LICENSE', 'ATTRIBUTION.md', 'PROJECT_STATUS.md', 'CHANGELOG.md'];
 const src = new JSZip();
 const add = async (path) => {
   if (/(^|\/)(node_modules|out|gen|target)$/.test(path)) return;

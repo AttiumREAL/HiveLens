@@ -11,13 +11,14 @@ import { Safe } from '../components/Overlays';
 import { db, getItem } from '../data';
 import { init, useApp } from '../state/store';
 import { full } from '../utils/format';
+import { next, key, readingTime, type Facts } from './chatter';
 import { native, on } from './native';
 import { getDesktop, initDesktop, setConfig, useDesktop } from './state';
 
 const HEX = 'M50 5 89 27.500v45L50 95 11 72.500v-45z';
 function Buddy() {
   const s = useApp();
-  const { config, live, status } = useDesktop();
+  const { config, live, status, scans } = useDesktop();
   const [open, setOpen] = useState(false);
   const [flap, setFlap] = useState(false);
   const [pop, setPop] = useState<{ item: string; n: number; key: number } | null>(null);
@@ -31,6 +32,39 @@ function Buddy() {
   const plan = s.plans.find((p) => p.id === s.activePlan) ?? s.plans[0];
   const goals = plan.goals.filter((g) => !g.done).length;
   const p = useMemo(() => (goals ? progressOf(buildSections(db, s, { kind: 'combined', plan: plan.id }, 'process')).overall : 0), [s, plan.id, goals]);
+  // The first day with HiveLens: the age of its data folder or of the oldest scan. It is stored once and then kept.
+  useEffect(() => { if (getDesktop().config.buddy.since) return; void native.about().then((a) => { const known = [a?.since, ...getDesktop().scans.map((x) => x.at)].filter((t) => t > 0); setConfig('buddy', { since: Math.min(Date.now(), ...known) }); }); }, []);
+  const facts = useRef<Facts | null>(null);
+  facts.current = { now: Date.now(), since: config.buddy.since, plan: plan.name, goals, percent: p, scans: scans.length, outfit };
+  const { talk, met } = config.buddy;
+  const quiet = status.scanning || !config.buddy.on;
+  const still = s.settings.reducedMotion;
+  const said = useRef<string[]>([]);
+  useEffect(() => {
+    if (quiet) { void native.quiet(); return; }
+    let timer = 0;
+    let busy = false;
+    let gone = false;
+    const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+    const speak = async () => {
+      if (busy || !facts.current) return;
+      busy = true;
+      clearTimeout(timer);
+      const t = next({ ...facts.current, now: Date.now() }, said.current);
+      said.current = [...said.current, key(t)].slice(-45);
+      for (const text of t) { if (gone) return; await native.say(text, still); await wait(readingTime(text)); }
+      if (gone) return;
+      await native.quiet();
+      busy = false;
+      later();
+    };
+    const between = (a: number, b: number) => (a + Math.random() * (b - a)) * 60_000;
+    // Until it was clicked once, its first words are "Click me".
+    const later = (first = false) => { if (!gone && met && talk !== 'off') timer = window.setTimeout(() => void speak(), first ? 12_000 : talk === 'often' ? between(0.75, 2) : between(4, 8)); };
+    later(true);
+    const off = on('bee-talk', () => void speak());
+    return () => { gone = true; clearTimeout(timer); off(); void native.quiet(); };
+  }, [quiet, talk, met, still]);
   useEffect(() => { void native.menuState().then((o) => setOpen(!!o)); return on('menu', (m) => { setOpen(m.open); if (m.open && !getDesktop().config.buddy.met) setConfig('buddy', { met: true }); }); }, []);
   useEffect(() => on('bee-moved', (at) => setConfig('buddy', { ...at, placed: true })), []);
   useEffect(() => on('live', ({ gains = [] }) => { const g = gains.at(-1); if (g) setPop({ item: g.id, n: g.n, key: Date.now() }); }), []);

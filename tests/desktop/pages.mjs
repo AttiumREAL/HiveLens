@@ -154,6 +154,26 @@ const tests = {
     }
     return t;
   },
+  async 'the bee talks in bubbles, one after another'(open) {
+    const met = { ...seed, desktop: { buddy: { met: true, since: now - 365 * 86400000 } } };
+    const t = await open('buddy.html', { width: 104, height: 104 }, { scene: true, seed: met }); await t.p.waitForSelector('.bee-button');
+    const says = () => t.p.evaluate(() => window.__test.calls.filter((c) => c[0] === 'buddy_say').map((c) => c[1].text));
+    await t.p.evaluate(() => { Math.random = () => 0; window.__test.emit('bee-talk', null); });
+    await t.p.waitForFunction(() => window.__test.calls.filter((c) => c[0] === 'buddy_say').length === 2, { timeout: 9000 });
+    const l = await says(); assert.match(l[0], /^You’ve been using HiveLens since \d\d\/\d\d\/\d\d\.$/); assert.match(l[1], /^That is 36\d days\.$/);
+    // A scan needs a free screen, so the bee stops talking at once.
+    await t.emit('status', { attached: false, title: '', exe: '', expanded: false, hidden: false, visible: false, clickThrough: false, scanning: true, fullscreen: false });
+    await t.p.waitForFunction(() => { const c = window.__test.calls.map((x) => x[0]); return c.lastIndexOf('buddy_quiet') > c.lastIndexOf('buddy_say'); }); const n = (await says()).length; await new Promise((r) => setTimeout(r, 4000)); assert.equal((await says()).length, n); assert.deepEqual(t.errors, []); await t.p.close();
+    const b = await open('bubble.html', { width: 264, height: 128, deviceScaleFactor: 3 }, { scene: true });
+    const lines = [['date', 'You’ve been using HiveLens since 24/12/25.', 132, false], ['seconds', 'Or 31,536,000 seconds! Not that I’m counting.', 132, false], ['joke', 'or a Red Hive how they got to level 20.', 40, false], ['short', '…bee.', 220, true], ['unc', 'Bro is pushing 40 💀', 132, false], ['face', ':face:', 132, false]];
+    for (const [name, text, tail, below] of lines) {
+      await b.emit('say', { text, tail, below, still: false, moved: false }); await b.shot(`bubble-${name}`);
+      const m = await b.p.evaluate(() => { const e = document.getElementById('bubble'); const r = e.getBoundingClientRect(); return { l: r.left, r: r.right, t: r.top, b: r.bottom, mid: (r.left + r.right) / 2, tail: r.left + parseFloat(e.style.getPropertyValue('--tail')) }; });
+      assert.ok(m.l >= 0 && m.r <= 264 && m.t >= 0 && m.b <= 128, `${name} ${JSON.stringify(m)}`); assert.ok(Math.abs(m.tail - tail) < 1.5, `${name} points at the bee: ${m.tail}`); if (tail === 132) assert.ok(Math.abs(m.mid - 132) < 1.5, `${name} is centred: ${m.mid}`);
+    }
+    await b.emit('say', null); await b.p.waitForFunction(() => getComputedStyle(document.getElementById('bubble')).opacity === '0');
+    return b;
+  },
   async 'the menu opens out of the bee and folds back'(open) {
     const t = await open('planner.html', big, { closed: true, scene: true }); const cls = () => t.p.evaluate(() => document.documentElement.className);
     await t.p.waitForFunction(() => document.documentElement.classList.contains('folded'));

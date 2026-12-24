@@ -63,6 +63,7 @@ fn dock_to(app: &AppHandle, bee: isize, b: Rect) {
     win::move_all(&[(m, menu), (bee, bee_at)]);
     MOVING.store(false, SeqCst);
     *DOCK.lock().unwrap() = Some(d);
+    hold_at(app, bee_at, true);
 }
 /// Keeps the bee on the menu's side when the menu was resized or moved in another way.
 pub fn follow(app: &AppHandle) {
@@ -74,7 +75,7 @@ pub fn follow(app: &AppHandle) {
     let mut at = sits(menu, b, Dock { down, ..d }, (OVER * win::scale(bee)) as i32);
     // A menu as large as the screen takes the bee inside.
     if let Some(a) = areas(app).into_iter().find(|a| menu.x + menu.w / 2 >= a.x && menu.x + menu.w / 2 < a.x + a.w && menu.y + menu.h / 2 >= a.y && menu.y + menu.h / 2 < a.y + a.h) { at.x = at.x.max(a.x).min(a.x + a.w - at.w); }
-    if at != b { win::place(bee, at, win::Layer::Top); }
+    if at != b { win::place(bee, at, win::Layer::Top); hold_at(app, at, true); }
 }
 
 /// The bee's window, when it is on the screen.
@@ -85,7 +86,7 @@ pub fn sync(app: &AppHandle) {
     let b = a.config.lock().unwrap().buddy.clone();
     let scanning = a.overlay.lock().unwrap().scanning;
     // During a scan nothing may lie over the game's inventory.
-    if !b.on || scanning || a.quitting.load(SeqCst) { if let Some(h) = shown(app) { win::hide(h); } if !b.on { *DOCK.lock().unwrap() = None; } return; }
+    if !b.on || scanning || a.quitting.load(SeqCst) { hush(app); if let Some(h) = shown(app) { win::hide(h); } if !b.on { *DOCK.lock().unwrap() = None; } return; }
     let areas = areas(app);
     let main = app.primary_monitor().ok().flatten().map(|m| { let r = m.work_area(); Rect { x: r.position.x, y: r.position.y, w: r.size.width as i32, h: r.size.height as i32 } });
     let open = menu_open(app);
@@ -133,6 +134,59 @@ pub fn fold(app: &AppHandle) {
     std::thread::spawn(move || { std::thread::sleep(std::time::Duration::from_millis(1500)); if TURN.load(SeqCst) == turn { put_away(&app); } });
 }
 
+// ------------------------------------------------------------- the speech bubble
+const BUBBLE: (f64, f64) = (264.0, 128.0);
+/// How far the bubble's window reaches over the bee's, whose top is empty.
+const NEAR: f64 = 8.0;
+static SAID: Mutex<Option<(String, bool)>> = Mutex::new(None);
+/// The bubble's window, when it is on the screen.
+pub fn bubble(app: &AppHandle) -> Option<isize> { app.get_webview_window("bubble").and_then(|w| hwnd(&w).ok()).filter(|h| win::usable(*h)) }
+/// Above the bee, or below it when there is no room. Also tells where the bee's middle is inside the bubble's window.
+fn over(bee: Rect, area: Rect, k: f64) -> (Rect, bool, i32) {
+    let (w, h, near) = ((BUBBLE.0 * k) as i32, (BUBBLE.1 * k) as i32, (NEAR * k) as i32);
+    let mid = bee.x + bee.h / 2;
+    // One line of text needs about half of the window.
+    let below = bee.y + near - h / 2 < area.y;
+    let x = (mid - w / 2).min(area.x + area.w - w).max(area.x);
+    (Rect { x, y: if below { bee.y + bee.h - near } else { bee.y + near - h }, w, h }, below, mid - x)
+}
+fn hold(app: &AppHandle, moved: bool) { if let Some(b) = shown(app).and_then(win::bounds) { hold_at(app, b, moved); } }
+fn hold_at(app: &AppHandle, bee: Rect, moved: bool) {
+    let said = SAID.lock().unwrap().clone(); // The lock is free again before anything waits for the main thread.
+    if let (Some((text, still)), Some(h)) = (said, app.get_webview_window("bubble").and_then(|w| hwnd(&w).ok())) {
+        let mid = (bee.x + bee.h / 2, bee.y + bee.h / 2);
+        let l = areas(app);
+        let Some(area) = l.iter().find(|a| mid.0 >= a.x && mid.0 < a.x + a.w && mid.1 >= a.y && mid.1 < a.y + a.h).or(l.first()).copied() else { return };
+        let k = win::scale(h);
+        let (at, below, tail) = over(bee, area, k);
+        win::place(h, at, win::Layer::Top);
+        let _ = app.emit_to("bubble", "say", json!({ "text": text, "tail": tail as f64 / k, "below": below, "still": still, "moved": moved }));
+    }
+}
+fn hush(app: &AppHandle) { if SAID.lock().unwrap().take().is_some() { if let Some(h) = bubble(app) { win::hide(h); } } }
+#[tauri::command(async)] pub fn buddy_say(app: AppHandle, text: String, still: bool) {
+    let a = app.state::<App>();
+    if shown(&app).is_none() || a.overlay.lock().unwrap().scanning { return; }
+    {
+        let _one = a.making.lock().unwrap();
+        if app.get_webview_window("bubble").is_none() {
+            let Ok(w) = crate::builder(&app, "bubble", "bubble.html").title("HiveLens bubble").inner_size(BUBBLE.0, BUBBLE.1).decorations(false).shadow(false).resizable(false).skip_taskbar(true).focusable(false).focused(false).always_on_top(true).build() else { return };
+            // Words must never catch a click that was meant for the game.
+            let _ = w.set_ignore_cursor_events(true);
+        }
+    }
+    *SAID.lock().unwrap() = Some((text.chars().take(160).collect(), still));
+    hold(&app, false);
+}
+#[tauri::command(async)] pub fn buddy_quiet(app: AppHandle) {
+    if SAID.lock().unwrap().is_none() { return; }
+    let _ = app.emit_to("bubble", "say", ());
+    std::thread::sleep(std::time::Duration::from_millis(180));
+    hush(&app);
+}
+/// For the bubble's page, which is not ready yet when the first words are said.
+#[tauri::command(async)] pub fn buddy_said(app: AppHandle) { hold(&app, false); }
+
 #[tauri::command(async)] pub fn menu_state(app: AppHandle) -> bool { menu_open(&app) }
 #[tauri::command(async)] pub fn toggle_menu(app: AppHandle) {
     let main = main_window(&app).unwrap_or(0);
@@ -147,7 +201,7 @@ pub fn fold(app: &AppHandle) {
     let Some(h) = shown(&app) else { return };
     let menu = main_window(&app).filter(|_| menu_open(&app) && DOCK.lock().unwrap().is_some());
     if menu.is_some() && app.state::<App>().config.lock().unwrap().window.lock { return; }
-    let parts: Vec<(isize, Rect)> = [Some(h), menu].into_iter().flatten().filter_map(|w| Some((w, win::bounds(w)?))).collect();
+    let parts: Vec<(isize, Rect)> = [Some(h), menu, bubble(&app)].into_iter().flatten().filter_map(|w| Some((w, win::bounds(w)?))).collect();
     let (from, mut last) = (win::cursor(), (0, 0));
     MOVING.store(true, SeqCst);
     while win::button_down() {
@@ -157,6 +211,7 @@ pub fn fold(app: &AppHandle) {
         std::thread::sleep(std::time::Duration::from_millis(7));
     }
     MOVING.store(false, SeqCst);
+    if last != (0, 0) { hold(&app, true); }
     if let (true, Some(b)) = (last != (0, 0), win::bounds(h)) { let _ = app.emit_to("buddy", "bee-moved", json!({ "left": b.x, "top": b.y })); }
 }
 
@@ -191,6 +246,16 @@ mod tests {
             assert!(m.x >= 0 && m.y >= 0 && m.x + m.w <= 1920 && m.y + m.h <= 1040, "{x} {y} {m:?}");
             assert!(b.x >= 0 && b.x + b.w <= 1920 && b.y >= m.y && b.y + b.h <= m.y + m.h, "{x} {y} {b:?} {m:?}");
             assert_eq!(if d.right { m.x + m.w - b.x } else { b.x + b.w - m.x }, 30);
+        } } }
+    }
+    #[test]
+    fn the_bubble_stays_on_the_screen_and_points_at_the_bee() {
+        let area = Rect { x: -1600, y: 0, w: 1600, h: 1040 };
+        for k in [1.0, 1.5] { for x in (-1600..-110).step_by(70) { for y in (0..930).step_by(60) {
+            let bee = Rect { x, y, w: 104, h: 104 };
+            let (r, below, tail) = over(bee, area, k);
+            assert!(r.x >= area.x && r.x + r.w <= area.x + area.w && r.x + tail == bee.x + 52, "{r:?}");
+            assert!(if below { r.y > bee.y } else { r.y + r.h <= bee.y + 12 && r.y + r.h / 2 >= area.y }, "{bee:?} {r:?}");
         } } }
     }
 }

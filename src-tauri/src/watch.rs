@@ -43,7 +43,7 @@ pub fn start(app: AppHandle) {
             if now != state || looked.elapsed().as_secs() >= 5 { state = now; looked = Instant::now(); let _ = app.emit("live", json!({ "state": state })); }
             let client = if ready { win::client(front).filter(|c| c.w > 400 && c.h > 300) } else { None };
             // An overlay in front of the messages is left out of pictures. Otherwise it stays visible in recordings.
-            let own: Vec<isize> = [overlay, crate::buddy::shown(&app).unwrap_or(0)].into_iter().filter(|w| *w != 0).collect();
+            let own: Vec<isize> = [overlay, crate::buddy::shown(&app).unwrap_or(0), crate::buddy::bubble(&app).unwrap_or(0)].into_iter().filter(|w| *w != 0).collect();
             for w in &own {
                 let cover = client.is_some_and(|c| win::bounds(*w).is_some_and(|o| meets(o, corner(c)) || meets(o, top(c))));
                 if cover != hidden.contains(w) { win::hide_from_capture(*w, cover); if cover { hidden.push(*w) } else { hidden.retain(|h| h != w) } }

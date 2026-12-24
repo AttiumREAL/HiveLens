@@ -19,7 +19,9 @@ export type LiveState = 'off' | 'waiting' | 'watching';
 /** `gains` and `honey` are only there when something new was read. */
 export interface LiveNews { state: LiveState; honey?: number; gains?: { id: string; n: number }[] }
 export interface NewVersion { version: string; current: string; notes: string }
-interface Events { status: Status; shortcuts: Record<string, string>; store: Record<string, unknown>; restore: null; 'target-closed': null; 'choose-window': 'none' | 'several'; action: 'scan' | 'top' | 'missing'; goto: string; moved: { along: number; x: number; y: number; width: number; height: number }; 'scan-progress': Progress; 'scan-done': Outcome; 'scan-failed': { text: string; cancelled: boolean; mode: ScanMode }; live: LiveNews; menu: { open: boolean; x: number | null; y: number | null; side: 'left' | 'right' | null }; 'update-progress': number | null; 'update-note': string | null; 'bee-moved': { left: number; top: number } }
+/** One bubble. `tail` is where the bee's middle is, in the bubble page's own pixels. */
+export interface Say { text: string; tail: number; below: boolean; still: boolean; /** Only its place changed. */ moved: boolean }
+interface Events { say: Say | null; 'bee-talk': null; status: Status; shortcuts: Record<string, string>; store: Record<string, unknown>; restore: null; 'target-closed': null; 'choose-window': 'none' | 'several'; action: 'scan' | 'top' | 'missing'; goto: string; moved: { along: number; x: number; y: number; width: number; height: number }; 'scan-progress': Progress; 'scan-done': Outcome; 'scan-failed': { text: string; cancelled: boolean; mode: ScanMode }; live: LiveNews; menu: { open: boolean; x: number | null; y: number | null; side: 'left' | 'right' | null }; 'update-progress': number | null; 'update-note': string | null; 'bee-moved': { left: number; top: number } }
 /** Returns a function that stops listening. */
 export function on<K extends keyof Events>(name: K, cb: (v: Events[K]) => void) {
   const off = listen<Events[K]>(name, (e) => cb(e.payload));
@@ -55,7 +57,11 @@ export const native = {
   hideMenu: () => invoke<void>('hide_menu'),
   buddyDrag: () => invoke<void>('buddy_drag'),
   buddyMenu: () => invoke<void>('buddy_menu'),
-  about: () => invoke<{ version: string; portable: boolean; folder: string }>('about'),
+  say: (text: string, still: boolean) => invoke<void>('buddy_say', { text, still }),
+  quiet: () => invoke<void>('buddy_quiet'),
+  /** Asks for the last words again. */
+  said: () => invoke<void>('buddy_said'),
+  about: () => invoke<{ version: string; portable: boolean; folder: string; since: number }>('about'),
 };
 export const errorText = (e: unknown) => (typeof e === 'string' ? e : e instanceof Error ? e.message : 'Something went wrong');
 export const toBase64 = (b: Blob) => new Promise<string>((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1] ?? ''); r.onerror = () => no(new Error('The file could not be read.')); r.readAsDataURL(b); });

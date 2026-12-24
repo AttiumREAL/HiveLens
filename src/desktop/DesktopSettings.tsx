@@ -77,7 +77,7 @@ export default function DesktopSettings({ parts }: { parts: Record<SettingsPart,
       {section === 'general' && <>
         <Panel title="The bee">
           <Switch on={config.buddy.on} onChange={(on) => setConfig('buddy', { on })} hint="Click it to open or close the menu, drag it anywhere and the menu comes along. Right-click it for more. Its ring fills up with your plan.">Show the bee on my screen</Switch>
-          {config.buddy.on && <><Switch on={config.buddy.openAtStart} onChange={(openAtStart) => setConfig('buddy', { openAtStart })}>Open the menu when HiveLens starts</Switch><div className="actions"><button type="button" disabled={!config.buddy.placed} onClick={() => setConfig('buddy', { placed: false })}>Put it back at the left side</button></div></>}
+          {config.buddy.on && <><Switch on={config.buddy.openAtStart} onChange={(openAtStart) => setConfig('buddy', { openAtStart })}>Open the menu when HiveLens starts</Switch><label className="labelled"><span>How often the bee talks</span><select value={config.buddy.talk} onChange={(e) => setConfig('buddy', { talk: e.target.value as 'off' | 'sometimes' | 'often' })}><option value="off">Never</option><option value="sometimes">Now and then</option><option value="often">Often</option></select></label><div className="actions"><button type="button" disabled={!config.buddy.placed} onClick={() => setConfig('buddy', { placed: false })}>Put it back at the left side</button></div></>}
         </Panel>
         <Panel title="Starting and closing">
           {info?.portable ? <p className="dim">The portable version cannot start with Windows, because it leaves nothing behind on the computer.</p> : <><Switch on={g.autostart} onChange={(autostart) => G({ autostart })}>Start with Windows</Switch>

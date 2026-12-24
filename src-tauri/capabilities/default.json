@@ -1,1 +1,1 @@
-{ "identifier": "default", "description": "What the planner's own pages may call", "windows": ["main", "overlay", "progress", "buddy"], "permissions": ["core:default"] }
+{ "identifier": "default", "description": "What the planner's own pages may call", "windows": ["main", "overlay", "progress", "buddy", "bubble"], "permissions": ["core:default"] }

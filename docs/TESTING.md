@@ -7,13 +7,13 @@ Date: 24 December 2026. System: Windows 11 Pro, WebView2 159, one computer.
 | Check | Result |
 | --- | --- |
 | TypeScript, strict | No errors |
-| Unit tests (planner, materials, honey, scan review, history, settings) | 120 of 120 |
+| Unit tests (planner, materials, honey, scan review, history, settings) | 124 of 124 |
 | Recognition, merging, scrolling, cancelling, end of list | 17 of 17 |
 | Pickup messages and honey counter, on four real cut-outs, also at eleven other sizes, and drawn messages | 17 of 17 |
-| Window placement, storage, the bee's place, the menu beside it and the places live tracking reads | 9 of 9 |
-| Desktop pages in hidden Chrome, with the bee and the opening of the menu, and its holiday outfits | 14 of 14 |
+| Window placement, storage, the bee's place, the menu beside it and the places live tracking reads | 10 of 10 |
+| Desktop pages in hidden Chrome, with the bee and the opening of the menu, and its holiday outfits and its bubbles | 15 of 15 |
 | Version 1.1.0 against a stand-in game window, on the real desktop | 21 of 21 |
-| Version 1.7.0 against the stand-in, on an invisible desktop | 21 of 21. Four tests that need the screen were skipped: guided scan, cancelling, automatic scan, live tracking |
+| Version 1.8.0 against the stand-in, on an invisible desktop | 22 of 22. Four tests that need the screen were skipped: guided scan, cancelling, automatic scan, live tracking |
 | Updating itself from 1.6.0 to a made-up 1.6.1, from a server on this computer | Offered at the start, installed and restarted. A changed file was refused |
 | Installer replacing the program under its old name | Tried with two made-up names: old program removed, data kept |
 | Portable zip | Starts and keeps its data in its own folder |

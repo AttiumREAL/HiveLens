@@ -1,0 +1,9 @@
+html, body { margin: 0; height: 100%; background: none; overflow: hidden; user-select: none; cursor: default; }
+#root { display: flex; height: 100%; box-sizing: border-box; padding: 4px 6px 18px; align-items: flex-end; } .below #root { padding: 18px 6px 4px; align-items: flex-start; }
+/* The game's speech bubble: plain white with a pointed tail. */
+#bubble { position: relative; box-sizing: border-box; flex: none; width: max-content; max-width: 100%; padding: 9px 15px 10px; border-radius: 13px; background: #fff; color: #16181c; font: 700 17px/1.18 "Source Sans 3", "Segoe UI Emoji", "Segoe UI", sans-serif; text-align: center; text-wrap: balance; overflow-wrap: anywhere; filter: drop-shadow(0 1px 2px rgb(0 0 0 / .45)); transform-origin: var(--tail, 50%) calc(100% + 14px); animation: pop .26s cubic-bezier(.3, 1.7, .5, 1); }
+#bubble[hidden] { display: none; } .below #bubble { transform-origin: var(--tail, 50%) -14px; }
+#bubble::after { content: ""; position: absolute; left: var(--tail, 50%); top: calc(100% - 1px); width: 22px; height: 15px; margin-left: -11px; background: inherit; clip-path: polygon(0 0, 100% 0, 50% 100%); } .below #bubble::after { top: auto; bottom: calc(100% - 1px); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+#bubble svg { display: block; width: 74px; height: 50px; }
+@keyframes pop { from { opacity: 0; transform: scale(.4); } }
+#bubble.bye { opacity: 0; transition: opacity .16s; } .still #bubble { animation: none; transition: none; }

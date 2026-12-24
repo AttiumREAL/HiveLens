@@ -137,6 +137,7 @@ pub fn act(app: &AppHandle, name: &str) {
             // The pages keep these settings, so they carry out the change.
             "scan" | "top" | "missing" => { let _ = app.emit_to("main", "action", name); }
             "settings" => { show_main(app); let _ = app.emit_to("main", "goto", "#/settings"); }
+            "talk" => { let _ = app.emit_to("buddy", "bee-talk", ()); }
             "exit" => quit(app),
             _ => {}
         }
@@ -192,7 +193,7 @@ pub fn refresh_tray(app: &AppHandle, s: &overlay::Status) {
 #[tauri::command] fn scan_stop(a: tauri::State<App>, finish: bool) { if finish { a.scan.finish() } else { a.scan.cancel() } }
 #[tauri::command(async)] fn scan_pictures(app: AppHandle, images: Vec<String>, options: scanner::session::Options) -> Res<Value> { scan::pictures(&app, images, options) }
 #[tauri::command(async)] fn snapshot(app: AppHandle, options: scanner::session::Options) -> Res<scan::Shot> { scan::snapshot(&app, options) }
-#[tauri::command] fn about(a: tauri::State<App>) -> Value { json!({ "version": env!("CARGO_PKG_VERSION"), "portable": a.portable, "folder": a.dir }) }
+#[tauri::command] fn about(a: tauri::State<App>) -> Value { json!({ "version": env!("CARGO_PKG_VERSION"), "portable": a.portable, "folder": a.dir, "since": std::fs::metadata(&a.dir).ok().and_then(|m| m.created().ok()).and_then(|t| t.duration_since(std::time::UNIX_EPOCH).ok()).map_or(0, |d| d.as_millis() as u64) }) }
 
 pub fn run() {
     let b = tauri::Builder::default();
@@ -201,7 +202,7 @@ pub fn run() {
     b.plugin(tauri_plugin_global_shortcut::Builder::new().build())
         .plugin(tauri_plugin_autostart::init(tauri_plugin_autostart::MacosLauncher::LaunchAgent, Some(vec!["--startup"])))
         .plugin(tauri_plugin_notification::init()).plugin(tauri_plugin_dialog::init()).plugin(tauri_plugin_opener::init()).plugin(tauri_plugin_updater::Builder::new().build())
-        .invoke_handler(tauri::generate_handler![store_all, store_set, windows, attach, status, action, set_overlay, drag_overlay, show_planner, window_action, shortcut_errors, pause_shortcuts, save_file, open_url, open_data_folder, notify, scan_start, scan_stop, scan_pictures, snapshot, about, buddy::menu_state, buddy::toggle_menu, buddy::hide_menu, buddy::buddy_drag, buddy::buddy_menu, update::update_check, update::update_install, update::update_note])
+        .invoke_handler(tauri::generate_handler![store_all, store_set, windows, attach, status, action, set_overlay, drag_overlay, show_planner, window_action, shortcut_errors, pause_shortcuts, save_file, open_url, open_data_folder, notify, scan_start, scan_stop, scan_pictures, snapshot, about, buddy::menu_state, buddy::toggle_menu, buddy::hide_menu, buddy::buddy_drag, buddy::buddy_menu, buddy::buddy_say, buddy::buddy_quiet, buddy::buddy_said, update::update_check, update::update_install, update::update_note])
         .setup(|app| {
             let app = app.handle().clone();
             let (dir, portable) = data_dir(&app);
@@ -210,13 +211,13 @@ pub fn run() {
             let hidden = config.general.start_hidden && std::env::args().any(|a| a == "--startup");
             app.manage(App { store, config: Mutex::new(config), overlay: Default::default(), scan: Default::default(), shortcuts: Default::default(), tray: Default::default(), making: Default::default(), quitting: AtomicBool::new(false), dir: dir.clone(), portable });
             // Remembers place and size of the planner window only. The overlay follows the game.
-            app.plugin(tauri_plugin_window_state::Builder::default().with_denylist(&["overlay", "progress", "buddy"]).with_state_flags(tauri_plugin_window_state::StateFlags::POSITION | tauri_plugin_window_state::StateFlags::SIZE | tauri_plugin_window_state::StateFlags::MAXIMIZED).with_filename(if portable { dir.join("window.json").to_string_lossy().into_owned() } else { "window.json".into() }).build())?;
+            app.plugin(tauri_plugin_window_state::Builder::default().with_denylist(&["overlay", "progress", "buddy", "bubble"]).with_state_flags(tauri_plugin_window_state::StateFlags::POSITION | tauri_plugin_window_state::StateFlags::SIZE | tauri_plugin_window_state::StateFlags::MAXIMIZED).with_filename(if portable { dir.join("window.json").to_string_lossy().into_owned() } else { "window.json".into() }).build())?;
             let bare = app.state::<App>().config.lock().unwrap().window.borderless;
             let main = builder(&app, "main", "planner.html").title("HiveLens").decorations(!bare).shadow(!bare).inner_size(1240.0, 820.0).min_inner_size(360.0, 320.0).build()?;
             let item = |id: &str, t: &str| MenuItem::with_id(&app, id, t, true, None::<&str>);
-            let items = vec![item("open", "Open HiveLens")?, item("attach", "Attach to Roblox")?, item("hide", "Show overlay")?, item("expand", "Expand checklist")?, item("scan", "Scan inventory")?, item("top", "Toggle always on top")?, item("click", "Turn click-through on")?, item("restore", "Restore windows and clicks")?, item("settings", "Settings")?, item("exit", "Exit")?];
+            let items = vec![item("open", "Open HiveLens")?, item("attach", "Attach to Roblox")?, item("hide", "Show overlay")?, item("expand", "Expand checklist")?, item("scan", "Scan inventory")?, item("top", "Toggle always on top")?, item("click", "Turn click-through on")?, item("restore", "Restore windows and clicks")?, item("talk", "Say something")?, item("settings", "Settings")?, item("exit", "Exit")?];
             let menu = Menu::new(&app)?;
-            for (i, m) in items.iter().enumerate() { if [1, 4, 8, 9].contains(&i) { menu.append(&PredefinedMenuItem::separator(&app)?)?; } menu.append(m)?; }
+            for (i, m) in items.iter().enumerate() { if [1, 4, 8, 10].contains(&i) { menu.append(&PredefinedMenuItem::separator(&app)?)?; } menu.append(m)?; }
             app.manage(update::Found::default());
             app.manage(buddy::BeeMenu(menu.clone()));
             *app.state::<App>().tray.lock().unwrap() = items;

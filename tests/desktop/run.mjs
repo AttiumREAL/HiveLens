@@ -76,6 +76,16 @@ const tests = {
     const at = { left: small.x + 90, top: small.y + 40, placed: true, on: true };
     await invoke(main, 'store_set', { values: { desktop: { ...s.desktop, buddy: { ...s.desktop.buddy, ...at } } } }); await until(async () => { const x = await win('HiveLens bee'); return x.visible && x.x === at.left && x.y === at.top; }, 'the bee in its new place'); await until(joined, 'the menu to come to the bee');
   },
+  async 'the bee talks above its head, lets clicks through and takes the bubble along'() {
+    const b = await page('buddy'); const say = (text) => invoke(b, 'buddy_say', { text, still: true });
+    const above = async () => { const [x, y] = [await win('HiveLens bubble'), await win('HiveLens bee')]; return x?.visible && y.visible && Math.abs(x.x + x.w / 2 - (y.x + y.w / 2)) <= x.w / 2 && x.y + x.h <= y.y + 14 && x.y + x.h >= y.y && { x, y }; };
+    await say('Could Onett delay'); const { x } = await until(above, 'the bubble above the bee'); assert.ok(x.through && x.noactivate && x.topmost, JSON.stringify(x));
+    const p = await page('bubble'); await until(() => p.evaluate(() => document.getElementById('bubble').textContent === 'Could Onett delay'), 'the first words, said before the page was ready');
+    await say('the sun exploding?'); await until(() => p.evaluate(() => document.getElementById('bubble').textContent === 'the sun exploding?'), 'the second bubble'); assert.equal((await win('HiveLens bubble')).x, x.x, 'the same place');
+    const m = await win('HiveLens'); await win('HiveLens', { do: 'move', x: m.x + 40, y: m.y + 20, w: m.w, h: m.h }); await until(async () => { const n = await above(); return n && n.x.x !== x.x; }, 'the bubble to move along');
+    await invoke(b, 'buddy_quiet'); await until(async () => !(await win('HiveLens bubble')).visible, 'silence');
+    assert.ok((await invoke(main, 'about')).since > 1.7e12, 'the first day is known');
+  },
   async 'says so when Roblox is not running'() { await click(main, 'Show on Roblox'); await has(main, 'Roblox wasn’t detected. Launch Roblox and try again.'); await click(main, 'Close'); },
   async 'saves plan changes to disk'() {
     await main.evaluate(() => { location.hash = '#/calculator/gumdrops/3'; });

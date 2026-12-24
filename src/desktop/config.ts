@@ -17,7 +17,7 @@ export interface DesktopConfig {
   };
   live: { on: boolean };
   /** The bee that opens the menu. Its place is in screen pixels. */
-  buddy: { on: boolean; openAtStart: boolean; met: boolean; placed: boolean; left: number; top: number };
+  buddy: { on: boolean; openAtStart: boolean; met: boolean; placed: boolean; left: number; top: number; /** How often it says something. */ talk: 'off' | 'sometimes' | 'often'; /** The first day with HiveLens, 0 until it is known. */ since: number };
   scan: { start: 'assisted' | 'auto'; autoAllowed: boolean; notches: number; delayMs: number; threshold: number; maxSeconds: number; maxCaptures: number; maxRetries: number; autoApply: boolean; keepPictures: boolean; profile: string; profiles: Calibration[] };
   shortcuts: Record<ShortcutId, string>;
   notify: { requirement: boolean; goalReady: boolean; allRaw: boolean; craftable: boolean; updated: boolean };
@@ -39,7 +39,7 @@ export const defaults = (): DesktopConfig => ({
     expandOn: 'click', autoCollapse: false, collapseDelay: 4, pinned: false, rememberGoal: true, goal: '', view: 'direct', missing: false,
   },
   live: { on: false },
-  buddy: { on: true, openAtStart: false, met: false, placed: false, left: 0, top: 0 },
+  buddy: { on: true, openAtStart: false, met: false, placed: false, left: 0, top: 0, talk: 'sometimes', since: 0 },
   scan: { start: 'auto', autoAllowed: false, notches: 2, delayMs: 180, threshold: 75, maxSeconds: 90, maxCaptures: 150, maxRetries: 3, autoApply: false, keepPictures: false, profile: '', profiles: [] },
   shortcuts: Object.fromEntries(SHORTCUTS.map(([id, , k]) => [id, k])) as Record<ShortcutId, string>,
   notify: { requirement: false, goalReady: true, allRaw: true, craftable: false, updated: true },
@@ -48,9 +48,9 @@ export const defaults = (): DesktopConfig => ({
 /** Allowed range for every number, so a damaged or imported file can never hide a window. */
 const RANGE: Record<string, [number, number]> = {
   opacity: [10, 100], background: [0, 100], text: [40, 100], border: [0, 100], tabOpacity: [20, 100], along: [0, 1], inset: [0, 400], x: [0, 1], y: [0, 1], width: [200, 900], height: [140, 1400], tabLength: [60, 260], tabWidth: [22, 80], scale: [50, 200],
-  fontSize: [10, 22], iconSize: [14, 56], radius: [0, 28], speed: [0, 500], collapseDelay: [1, 60], left: [-1e5, 1e5], top: [-1e5, 1e5], notches: [1, 8], delayMs: [80, 1500], threshold: [50, 95], maxSeconds: [15, 600], maxCaptures: [10, 1000], maxRetries: [0, 10],
+  fontSize: [10, 22], iconSize: [14, 56], radius: [0, 28], speed: [0, 500], collapseDelay: [1, 60], left: [-1e5, 1e5], top: [-1e5, 1e5], since: [0, 1e14], notches: [1, 8], delayMs: [80, 1500], threshold: [50, 95], maxSeconds: [15, 600], maxCaptures: [10, 1000], maxRetries: [0, 10],
 };
-const CHOICES: Record<string, readonly string[]> = { edge: ['left', 'right', 'top', 'bottom', 'free'], label: ['plan', 'bss', 'logo', 'custom', 'progress'], expandOn: ['click', 'hover'], start: ['assisted', 'auto'], view: ['direct', 'raw', 'process'] };
+const CHOICES: Record<string, readonly string[]> = { edge: ['left', 'right', 'top', 'bottom', 'free'], label: ['plan', 'bss', 'logo', 'custom', 'progress'], expandOn: ['click', 'hover'], start: ['assisted', 'auto'], talk: ['off', 'sometimes', 'often'], view: ['direct', 'raw', 'process'] };
 const COLOUR = /^(#[0-9a-f]{6})?$/i;
 type Obj = Record<string, unknown>;
 const obj = (v: unknown): Obj => (v && typeof v === 'object' && !Array.isArray(v) ? (v as Obj) : {});
