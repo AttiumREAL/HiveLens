@@ -5,8 +5,8 @@ import './buddy.css';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { buildSections, progressOf } from '../checklist/model';
-import { BEE } from '../components/art';
 import { Pic } from '../components/base';
+import { beeIn, outfitOn } from '../components/outfits';
 import { Safe } from '../components/Overlays';
 import { db, getItem } from '../data';
 import { init, useApp } from '../state/store';
@@ -23,6 +23,10 @@ function Buddy() {
   const [pop, setPop] = useState<{ item: string; n: number; key: number } | null>(null);
   const [news, setNews] = useState<string | null>(null);
   useEffect(() => on('update-note', setNews), []);
+  // HiveLens may run for days, so the date is looked at again now and then.
+  const [outfit, setOutfit] = useState(() => outfitOn(new Date()));
+  useEffect(() => { const t = setInterval(() => setOutfit(outfitOn(new Date())), 300_000); return () => clearInterval(t); }, []);
+  const look = useMemo(() => ({ __html: beeIn(outfit) }), [outfit]);
   const press = useRef<{ x: number; y: number } | null>(null);
   const plan = s.plans.find((p) => p.id === s.activePlan) ?? s.plans[0];
   const goals = plan.goals.filter((g) => !g.done).length;
@@ -43,7 +47,7 @@ function Buddy() {
         onPointerUp={() => { if (press.current) { press.current = null; void native.toggleMenu(); } }}
         onContextMenu={(e) => { e.preventDefault(); void native.buddyMenu(); }}>
         <svg viewBox="0 0 100 100" aria-hidden="true"><path className="glass-hex" d={HEX} /><path className="track" d={HEX} /><path className="ring" d={HEX} pathLength={100} strokeDasharray={`${goals ? Math.min(100, p) : 100} 100`} /></svg>
-        <svg className="beepic" viewBox="0 60 400 220" aria-hidden="true" dangerouslySetInnerHTML={{ __html: BEE }} />
+        <svg className="beepic" viewBox="0 60 400 220" aria-hidden="true" data-outfit={outfit ?? undefined} dangerouslySetInnerHTML={look} />
         {live.state === 'watching' && <i className="spark" />}
         {news && !pop && <span className="gained stay">New version</span>}
         {pop && <span key={pop.key} className="gained"><Pic id={pop.item} size={20} />+{full(pop.n)}<span className="sr"> {getItem(pop.item).name}</span></span>}

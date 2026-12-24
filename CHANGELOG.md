@@ -1,5 +1,8 @@
 # Changes
 
+## 1.7.0
+- The bee dresses up by itself: Santa hat and scarf (1 to 28 December), party hat (29 December to 2 January), leprechaun with a clover (10 to 17 March), pumpkin costume (17 to 31 October).
+
 ## 1.6.0
 - HiveLens tells you when a new version is out. You choose: update now, later, or skip it.
 - The code is on GitHub.

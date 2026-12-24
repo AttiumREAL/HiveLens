@@ -42,6 +42,7 @@ async function openPage(browser, page, size, o = {}) {
   }, o.seed ?? seed, { attached: false, title: '', exe: '', expanded: false, hidden: false, visible: false, clickThrough: false, scanning: false, fullscreen: false, ...o.status });
   if (o.update) await p.evaluateOnNewDocument((u) => { window.__test.reply.update_check = u; }, o.update);
   if (o.closed) await p.evaluateOnNewDocument(() => { window.__test.reply.menu_state = false; });
+  if (o.date) await p.evaluateOnNewDocument((d) => { const Real = Date; const by = new Real(d).getTime() - Real.now(); window.Date = class extends Real { constructor(...a) { if (a.length) super(...a); else super(Real.now() + by); } static now() { return Real.now() + by; } }; }, o.date);
   if (o.scene) await p.evaluateOnNewDocument(() => addEventListener('DOMContentLoaded', () => { document.documentElement.style.background = 'linear-gradient(#7fb7dd 0 38%, #6fa544 38% 62%, #d8b32c 62%)'; }));
   await p.goto(`${base}/${page}`); await p.waitForFunction(() => document.getElementById('root').childElementCount > 0);
   const click = (t) => p.waitForFunction((x) => { const e = [...document.querySelectorAll('button, a, label')].find((b) => b.getClientRects().length && !b.disabled && (b.innerText.trim() === x || b.getAttribute('aria-label') === x)); e?.click(); return !!e; }, { timeout: 6000 }, t);
@@ -140,6 +141,15 @@ const tests = {
     await t.emit('menu', { open: true, x: 0, y: 0 }); await t.p.waitForFunction(() => document.querySelector('.bee-button').getAttribute('aria-label') === 'Close the menu' && window.__test.store.desktop?.buddy.met === true); assert.equal(await t.p.$('.words'), null);
     await t.emit('bee-moved', { left: -300, top: 200 }); await t.p.waitForFunction(() => window.__test.store.desktop.buddy.left === -300 && window.__test.store.desktop.buddy.placed);
     await t.emit('live', { state: 'watching', gains: [{ id: 'blueberry', n: 3 }] }); await t.p.waitForSelector('.gained'); await new Promise((r) => setTimeout(r, 400)); await t.p.screenshot({ path: `${OUT}/page-bee-pickup.png` }); assert.equal(await t.p.$eval('.gained', (d) => { const r = d.getBoundingClientRect(); return r.bottom <= innerHeight && r.left >= 0 && Number(getComputedStyle(d).opacity) > 0.9; }), true, 'the drop is in view'); await t.p.waitForFunction(() => !document.querySelector('.gained'));
+    return t;
+  },
+  async 'the bee dresses up on holidays'(open) {
+    let t;
+    for (const [date, want] of [['2027-06-01T12:00', null], ['2026-12-25T12:00', 'christmas'], ['2027-01-01T12:00', 'newyear'], ['2027-03-17T12:00', 'patrick'], ['2027-10-31T12:00', 'halloween']]) {
+      if (t) await t.p.close();
+      t = await open('buddy.html', { width: 104, height: 104, deviceScaleFactor: 4 }, { scene: true, date }); await t.p.waitForSelector('.bee-button'); await t.shot(`bee-${want ?? 'plain'}`);
+      assert.equal(await t.p.$eval('.beepic', (e) => e.dataset.outfit ?? null), want); assert.deepEqual(t.errors, []);
+    }
     return t;
   },
   async 'the menu opens out of the bee and folds back'(open) {

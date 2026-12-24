@@ -1,6 +1,6 @@
 # Project status
 
-Version 1.6.0, 24 December 2026. The code is complete. Trying it in the real game is still open.
+Version 1.7.0, 24 December 2026. The code is complete. Trying it in the real game is still open.
 
 - [x] 1.0.0: database, calculator, planner, checklist, sharing
 - [x] Windows program: tray, saved window place, installer, portable version
@@ -13,6 +13,7 @@ Version 1.6.0, 24 December 2026. The code is complete. Trying it in the real gam
 - [x] 1.4.0: materials first with raw materials in dropdowns, automatic scan by default with a guided fallback, live tracking of pickups and honey, honey counts towards items, plainer menu
 - [x] 1.5.0: new name HiveLens and icon, the bee that opens the menu, loading screen, slim title bar by default
 - [x] 1.6.0: tells you about new versions and installs them when you agree; menu attached to the bee without a title bar or ghost frame; PLAN tab stays with the game; honey counter read by vote
+- [x] 1.7.0: holiday outfits for the bee, chosen by date
 - [x] Tests, documents and release files
 
 Open, because it needs something from outside the project:
