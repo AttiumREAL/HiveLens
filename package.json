@@ -1,0 +1,46 @@
+{
+  "name": "bss-crafting-planner",
+  "version": "1.6.0",
+  "private": true,
+  "type": "module",
+  "description": "Crafting planner for Bee Swarm Simulator with a Roblox overlay and inventory scanner, for Windows.",
+  "license": "MIT",
+  "scripts": {
+    "db:fetch": "node scripts/fetch-wiki.mjs",
+    "db:build": "node scripts/build-db.mjs",
+    "db:images": "node scripts/fetch-images.mjs",
+    "db:check": "node scripts/validate-db.mjs",
+    "db:report": "node scripts/crosscheck.mjs && node scripts/coverage.mjs",
+    "db:update": "npm run db:fetch && npm run db:build && npm run db:images && npm run db:check && npm run db:report",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "pages": "vite build && node scripts/licences.mjs",
+    "build": "node scripts/build.mjs",
+    "package": "node scripts/package.mjs",
+    "test:planner": "node tests/planner/run.mjs",
+    "test:scanner": "cargo test -p scanner --test reference",
+    "test:native": "cargo test -p bss-planner --lib",
+    "test:pages": "node tests/desktop/pages.mjs",
+    "test:desktop": "node tests/desktop/run.mjs",
+    "test:desktop:hidden": "node scripts/test-hidden.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/rubik": "^5.3.1",
+    "@fontsource/source-sans-3": "^5.3.2",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jszip": "^3.10.2",
+    "puppeteer-core": "^26.3.0",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

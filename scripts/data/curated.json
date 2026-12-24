@@ -1,0 +1,98 @@
+{
+  "scannerExtraNames": ["Sprinkler Builder","Basic Egg","Silver Egg","Gold Egg","Diamond Egg","Mythic Egg","Star Egg","Bumble Bee Egg","Rascal Bee Egg","Baby Bee Egg","Honey Bee Egg","Fuzzy Bee Egg","Tadpole Bee Egg","Bubble Bee Egg","Commander Bee Egg","Buoyant Bee Egg","Precise Bee Egg","Music Bee Egg","Gifted Bubble Bee Egg","Gifted Carpenter Bee Egg","Gifted Diamond Bee Egg","Gifted Exhausted Bee Egg","Gifted Frosty Bee Egg","Bear Bee Egg","Cobalt Bee Egg","Crimson Bee Egg","Digital Bee Egg","Festive Bee Egg","Gummy Bee Egg","Photon Bee Egg","Puppy Bee Egg","Tabby Bee Egg","Vicious Bee Egg","Windy Bee Egg","Balloon","Beequip","Critical Hits","Drives","Nectar Vial","Planter","Sprinklers","Sticker","Updates","Waxes"],
+  "_about": "Hand-entered facts that the wiki states in prose rather than in a parsable cost table. Every entry names its page and a text fragment; build-db.mjs fails if that fragment is no longer on the page.",
+  "locations": {
+    "Gummy Bee Egg Claim": { "where": "Beyond the Ant Gate, on a ledge near the Ant Challenge and the hives", "unlock": null, "page": "Gummy Bee Egg Claim", "assert": "located on a ledge near the [[Ant Challenge]]" },
+    "Vicious Bee Egg Claim": { "where": "Between the Spider Field and the Strawberry Field", "unlock": null, "page": "Vicious Bee Egg Claim", "assert": "found between the [[Spider Field]] and [[Strawberry Field]]" },
+    "Blender": { "where": "Badge Bearer's Guild, near the Pine Tree Forest", "unlock": "At least 15 badges of any rank past Junior", "page": "Badge Bearer's Guild", "assert": "at least 15 [[badges]]" },
+    "Noob Shop": { "where": "Starter Zone, next to the Dandelion Field", "unlock": null, "page": "Noob Shop", "assert": "next to the [[Dandelion Field]]" },
+    "Pro Shop": { "where": "Next to the Pineapple Patch", "unlock": "Past the Brave Bee Gate", "page": "Pro Shop", "assert": "[[Brave Bee Gate]]" },
+    "Mountain Top Shop": { "where": "Mountain top", "unlock": "Past the Lion Bee Gate", "page": "Mountain Top Shop", "assert": "[[Lion Bee Gate]]" },
+    "Blue HQ": { "where": "Far end of the Blue Flower Field", "unlock": "Discover 4 different blue bee types", "page": "Blue HQ", "assert": "4 different" },
+    "Red HQ": { "where": "Next to the Rose Field", "unlock": "Discover 4 different red bee types", "page": "Red HQ", "assert": "4 different" },
+    "Badge Bearer's Guild": { "where": "Near the Pine Tree Forest", "unlock": "At least 15 badges of any rank past Junior", "page": "Badge Bearer's Guild", "assert": "at least 15 [[badges]]" },
+    "Petal Shop": { "where": "In the cave near the Windy Bee Gate, under the Wind Shrine", "unlock": "Past the Windy Bee Gate", "page": "Petal Shop", "assert": "[[Windy Bee Gate]]" },
+    "Coconut Cave": { "where": "Next to the Coconut Field", "unlock": "Defeat the Coconut Crab whenever it has respawned", "page": "Coconut Cave", "assert": "defeat the [[Coconut Crab]]" },
+    "Dapper Bear's Shop": { "where": "Hilltop near the Stump Field, past the Brave Bee Gate", "unlock": "Wear the Propeller Hat and Hiking Boots, or better", "page": "Dapper Bear's Shop", "assert": "[[Propeller Hat]] and the [[Hiking Boots]]" },
+    "Gummy Bear's Lair": { "where": "Reached through the Gummy Bee Egg Claim", "unlock": "Goo Hotshot Badge or above", "page": "Gummy Bear's Lair", "assert": "Goo Hotshot Badge" },
+    "Hub Field Shop": { "where": "Hive Hub, next to the Hub Field", "unlock": null, "page": "Hub Field Shop", "assert": "[[Hive Hub]]" },
+    "Robo Bear's Shop": { "where": "Right of the Red HQ, next to the Rose Field", "unlock": null, "page": "Robo Bear's Shop", "assert": "right of the [[Red HQ]]" },
+    "Lava Obby": { "where": "Obstacle course behind the Honey Dispenser at the Noob Shop", "unlock": "Reach the end of the obstacle course", "page": "Noob Shop", "assert": "[[Demon Mask]] shop" },
+    "Cloud Obby": { "where": "Doorway near the end of the Cloud Obby", "unlock": "Finish the Cloud Obby and the moon-platform course after it", "page": "Diamond Mask", "assert": "Cloud Obby" },
+    "Moon Amulet Generator": { "where": "Between the Spider Field and the Bamboo Field", "unlock": null, "page": "Moon Amulet Generator", "assert": "located between [[Spider Field]] and [[Bamboo Field]]" },
+    "Star Hall": { "where": "Roof of the Noob Shop", "unlock": null, "page": "Star Hall", "assert": "on the roof of the [[Noob Shop]]" },
+    "Ticket Tent": { "where": "Behind the Red Cannon, near the hives", "unlock": null, "page": "Ticket Tent", "assert": "behind the [[Red Cannon]]" }
+  },
+  "requirements": {
+    "Tide Popper": { "text": "250 Gifted Bucko Bee quests completed", "page": "Tide Popper", "assert": "at least 250 [[Gifted Bucko Bee]] quests" },
+    "Dark Scythe": { "text": "250 Gifted Riley Bee quests completed", "page": "Dark Scythe", "assert": "at least 250 [[Gifted Riley Bee]] quests" },
+    "Heat-Treated Planter": { "text": "150 Gifted Riley Bee quests completed", "page": "Heat-Treated Planter", "assert": "150 [[Gifted Riley Bee]]" },
+    "Hydroponic Planter": { "text": "150 Gifted Bucko Bee quests completed", "page": "Hydroponic Planter", "assert": "150 [[Gifted Bucko Bee]]" },
+    "Basic Sprinkler": { "text": "10 different Cadet badges", "page": "Badge Bearer's Guild", "assert": "10 Cadet Badges" },
+    "Silver Soakers": { "text": "10 different Hotshot badges", "page": "Badge Bearer's Guild", "assert": "10 Hotshot Badges" },
+    "Golden Gushers": { "text": "10 different Ace badges", "page": "Badge Bearer's Guild", "assert": "10 Ace Badges" },
+    "Diamond Drenchers": { "text": "10 different Master badges", "page": "Badge Bearer's Guild", "assert": "10 Master Badges" },
+    "The Supreme Saturator": { "text": "10 different Grandmaster badges", "page": "Badge Bearer's Guild", "assert": "10 Grandmaster Badges" },
+    "Honey Mask": { "text": "1 Ace badge to enter the Ace Shop", "page": "Badge Bearer's Guild", "assert": "requires 1 Ace Badge" },
+    "Honeycomb Belt": { "text": "1 Ace badge to enter the Ace Shop", "page": "Badge Bearer's Guild", "assert": "requires 1 Ace Badge" },
+    "Cobalt Guard": { "text": "1 Ace badge to enter the Ace Shop", "page": "Badge Bearer's Guild", "assert": "requires 1 Ace Badge" },
+    "Crimson Guard": { "text": "1 Ace badge to enter the Ace Shop", "page": "Badge Bearer's Guild", "assert": "requires 1 Ace Badge" },
+    "Glitched Drive": { "text": "Gold Cog Amulet", "page": "Robo Bear's Shop", "assert": "|Gold Cog Amulet" },
+    "Digital Bee": { "text": "Diamond Cog Amulet", "page": "Robo Bear's Shop", "assert": "|Diamond Cog Amulet" }
+  },
+  "purchases": {
+    "Gumdrops": [{ "shop": "Gumdrop Shop", "currency": "ticket", "amount": 1, "per": 3, "note": "Sold in lots of 3, 30 and 300", "page": "Gumdrop Shop", "assert": "in increments of 3, 30, and 300" }],
+    "Stinger": [{ "shop": "Stinger Shop", "currency": "ticket", "amount": 10, "per": 1, "page": "Stinger Shop", "assert": "{{Cost|Ticket|10}} each" }],
+    "Magic Bean": [{ "shop": "Magic Bean Shop", "currency": "ticket", "amount": 20, "per": 1, "page": "Magic Bean Shop", "assert": "each bean being 20 tickets" }],
+    "Royal Jelly": [
+      { "shop": "Royal Jelly Shop", "currency": "honey", "amount": 1000000, "per": 1, "note": "Starts at 250,000 and rises by 10,000 per purchase to a 1,000,000 cap; the cap is used here", "page": "Royal Jelly Shop", "assert": "maximum of 1,000,000 honey per royal jelly" },
+      { "shop": "Royal Jelly Dispenser", "currency": "ticket", "amount": 6, "per": 1, "page": "Royal Jelly Dispenser", "assert": "6" }
+    ],
+    "Treat": [{ "shop": "Treat Shop", "currency": "honey", "amount": 10000, "per": 1, "note": "Starts at 100 and rises by 100 per purchase to a 10,000 cap; the cap is used here", "page": "Treat Shop", "assert": "capping at 10,000 honey for one treat" }],
+    "Ant Pass": [{ "shop": "Ant Pass Dispenser", "currency": "ticket", "amount": 10, "per": 1, "page": "Ant Pass", "assert": "for 10 [[ticket]]s with no cooldown" }],
+    "Robo Pass": [{ "shop": "Robo Pass Dispenser", "currency": "ticket", "amount": 50, "per": 1, "page": "Robo Pass", "assert": "{{Cost|Ticket|50}} with no cooldown" }],
+    "Star Treat": [{ "shop": "Ticket Tent", "currency": "ticket", "amount": 1000, "per": 1, "page": "Ticket Tent", "assert": "1000" }],
+    "Silver Egg": [{ "shop": "Ticket Tent", "currency": "ticket", "amount": 50, "per": 1, "page": "Ticket Tent", "assert": "{{Color|Silver Egg}}</div>\n{{!}}50" }],
+    "Gold Egg": [{ "shop": "Ticket Tent", "currency": "ticket", "amount": 100, "per": 1, "page": "Ticket Tent", "assert": "{{Color|Gold Egg}}</div>\n{{!}}100" }],
+    "Diamond Egg": [{ "shop": "Ticket Tent", "currency": "ticket", "amount": 400, "per": 1, "page": "Ticket Tent", "assert": "{{Color|Diamond Egg}}</div>\n{{!}}400" }],
+    "Mythic Egg": [{ "shop": "Ticket Tent", "currency": "ticket", "amount": 2500, "per": 1, "page": "Ticket Tent", "assert": "{{Color|Mythic Egg}}</div>\n{{!}}2500" }],
+    "Basic Egg": [{ "shop": "Basic Egg Shop", "currency": "honey", "amount": 10000000, "per": 1, "note": "Starts at 1,000 and reaches a 10,000,000 cap from the 22nd egg; the cap is used here", "page": "Basic Egg Shop", "assert": "capping off at 10,000,000 honey for the 22nd egg" }]
+  },
+  "items": {
+    "Gummy Bee Egg": { "category": "egg", "image": "Gummy Bee.png", "description": "Hatches into a Gummy Bee.", "page": "Gummy Bee Egg Claim", "assert": "in order to receive a {{Cost|Gummy Bee Egg|4=1}}, once" },
+    "Vicious Bee Egg": { "category": "egg", "image": "Vicious Bee.png", "description": "Hatches into a Vicious Bee.", "page": "Vicious Bee Egg Claim", "assert": "This exchange can only be done once per player" },
+    "Windy Bee Egg": { "category": "egg", "image": "Windy Bee.png", "description": "Hatches into a Windy Bee.", "page": "Windy Bee", "assert": "hatches from a {{Cost|Windy Bee Egg|4=0}}, which can be obtained from donating {{Cost|Cloud Vial}}",
+      "method": { "category": "shrine", "text": "Donate a Spirit Petal to the Wind Shrine, then donate a Cloud Vial for a chance to receive the egg. You cannot get it if you already own a Windy Bee.", "certainty": "chance" } }
+  },
+  "recipes": {
+    "Gummy Bee Egg": [{ "station": "Gummy Bee Egg Claim", "kind": "shop", "ingredients": { "Gumdrops": 2500 }, "unlock": "Not having claimed one before (one per player)", "page": "Gummy Bee Egg Claim", "assert": "The player can combine {{Cost|Gumdrops|2500}}" }],
+    "Vicious Bee Egg": [{ "station": "Vicious Bee Egg Claim", "kind": "shop", "ingredients": { "Stinger": 250 }, "unlock": "Not having claimed one before (one per player)", "page": "Vicious Bee Egg Claim", "assert": "exchange 250 [[stinger]]s" }],
+    "Moon Amulet": [{ "station": "Moon Amulet Generator", "kind": "generator", "ingredients": { "Moon Charm": 100 }, "page": "Moon Amulet Generator", "assert": "It costs {{Cost|Moon Charm|100}} to use" }],
+    "Star Amulet": [
+      { "label": "Bronze", "station": "Star Hall", "kind": "generator", "honey": 25000000, "unlock": "5 gifted bee types discovered", "page": "Star Hall", "assert": "It costs 25 million [[honey]] to generate a Bronze" },
+      { "label": "Silver", "station": "Star Hall", "kind": "generator", "honey": 50000000, "unlock": "10 gifted bee types discovered", "page": "Star Hall", "assert": "It costs 50 million honey to generate a Silver" },
+      { "label": "Gold", "station": "Star Hall", "kind": "generator", "honey": 250000000, "unlock": "20 gifted bee types discovered", "page": "Star Hall", "assert": "It costs 250 million honey to generate a Gold" },
+      { "label": "Diamond", "station": "Star Hall", "kind": "generator", "honey": 1000000000, "unlock": "30 gifted bee types discovered", "page": "Star Hall", "assert": "It costs 1 billion honey to generate a Diamond" },
+      { "label": "Supreme", "station": "Star Hall", "kind": "generator", "honey": 10000000000, "unlock": "40 gifted bee types discovered", "page": "Star Hall", "assert": "It costs 10 billion honey to generate a Supreme" },
+      { "label": "Supreme, two guaranteed passives", "station": "Star Hall", "kind": "generator", "honey": 500000000000, "unlock": "40 gifted bee types discovered", "page": "Star Hall", "assert": "spend 500 billion honey" }
+    ]
+  },
+  "scaling": {
+    "White Drive": { "type": "square", "note": "The nth White Drive you buy costs 250,000 × n² honey. Totals assume you have bought none before.", "page": "Drives", "assert": "P(n)=250{,}000\\cdot n^{2}" },
+    "Red Drive": { "type": "square", "note": "The nth Red Drive you buy costs 250,000 × n² honey. Totals assume you have bought none before.", "page": "Drives", "assert": "P(n)=250{,}000\\cdot n^{2}" },
+    "Blue Drive": { "type": "square", "note": "The nth Blue Drive you buy costs 250,000 × n² honey. Totals assume you have bought none before.", "page": "Drives", "assert": "P(n)=250{,}000\\cdot n^{2}" },
+    "Glitched Drive": { "type": "min", "note": "Honey price rises with each purchase, and two wiki pages give different formulas. The honey total is the first-purchase price per drive, so treat it as a minimum.", "page": "Drives", "assert": "P(n)=1{,}000{,}000\\cdot n^{2}" }
+  },
+  "abbreviations": {
+    "B.B.M. Mask": ["Bubble Bee Man Mask", "BBM Mask"], "Mondo B.B.M. Mask": ["Mondo Bubble Bee Man Mask"],
+    "Royal Jelly": ["RJ"], "Star Jelly": ["SJ"], "Super Smoothie": ["SS", "Smoothie"], "Purple Potion": ["PP", "Potion"], "Tropical Drink": ["TD"],
+    "Blue Extract": ["BE", "Blue Ext"], "Red Extract": ["RE", "Red Ext"], "Micro-Converter": ["MC", "Micro"], "Magic Bean": ["MB", "Bean"], "Moon Charm": ["Charm"],
+    "Sunflower Seed": ["Seed", "Seeds"], "Blueberry": ["BB", "Blueberries"], "Strawberry": ["Straw", "Strawberries"], "Pineapple": ["Pine"], "Neonberry": ["Neon"], "Bitterberry": ["Bitter"],
+    "Honeysuckle": ["Suckle"], "Whirligig": ["Whirl"], "Turpentine": ["Turp"], "Enzymes": ["Enzyme"], "Gumdrops": ["Gumdrop", "Gums"], "Jelly Beans": ["JB"],
+    "Tide Popper": ["TP", "Popper"], "Dark Scythe": ["DS"], "Gummyballer": ["GB", "Baller"], "Spark Staff": ["Staff"], "Porcelain Dipper": ["PD", "Porc Dipper"], "Petal Wand": ["PW"],
+    "Coconut Canister": ["CC", "Coco Canister"], "Coconut Clogs": ["Coco Clogs"], "Coconut Belt": ["Coco Belt"], "Porcelain Port-O-Hive": ["Porc", "PPOH"],
+    "Blue Port-O-Hive": ["BPOH"], "Red Port-O-Hive": ["RPOH"], "Port-O-Hive": ["POH"], "Diamond Mask": ["DM"], "Demon Mask": ["Demon"], "Gummy Mask": ["GM"],
+    "The Planter Of Plenty": ["POP", "Plenty Planter", "Planter of Plenty"], "The Supreme Saturator": ["Supreme Saturator", "Supreme"], "Hydroponic Planter": ["Hydro"], "Heat-Treated Planter": ["Heat"],
+    "Field Dice": ["FD"], "Smooth Dice": ["SD"], "Loaded Dice": ["LD"], "Soft Wax": ["SW"], "Hard Wax": ["HW"], "Caustic Wax": ["CW"], "Swirled Wax": ["Swirl"], "Ticket": ["Tix"], "Star Treat": ["ST"]
+  }
+}

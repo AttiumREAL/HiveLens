@@ -1,0 +1,9 @@
+node_modules/
+target/
+dist/
+release/
+wiki-cache/
+src-tauri/gen/
+tests/**/out/
+*.key
+tests/**/results*.json

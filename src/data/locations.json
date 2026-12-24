@@ -1,0 +1,102 @@
+{
+ "Gummy Bee Egg Claim": {
+  "where": "Beyond the Ant Gate, on a ledge near the Ant Challenge and the hives",
+  "unlock": null,
+  "page": "Gummy Bee Egg Claim"
+ },
+ "Vicious Bee Egg Claim": {
+  "where": "Between the Spider Field and the Strawberry Field",
+  "unlock": null,
+  "page": "Vicious Bee Egg Claim"
+ },
+ "Blender": {
+  "where": "Badge Bearer's Guild, near the Pine Tree Forest",
+  "unlock": "At least 15 badges of any rank past Junior",
+  "page": "Badge Bearer's Guild"
+ },
+ "Noob Shop": {
+  "where": "Starter Zone, next to the Dandelion Field",
+  "unlock": null,
+  "page": "Noob Shop"
+ },
+ "Pro Shop": {
+  "where": "Next to the Pineapple Patch",
+  "unlock": "Past the Brave Bee Gate",
+  "page": "Pro Shop"
+ },
+ "Mountain Top Shop": {
+  "where": "Mountain top",
+  "unlock": "Past the Lion Bee Gate",
+  "page": "Mountain Top Shop"
+ },
+ "Blue HQ": {
+  "where": "Far end of the Blue Flower Field",
+  "unlock": "Discover 4 different blue bee types",
+  "page": "Blue HQ"
+ },
+ "Red HQ": {
+  "where": "Next to the Rose Field",
+  "unlock": "Discover 4 different red bee types",
+  "page": "Red HQ"
+ },
+ "Badge Bearer's Guild": {
+  "where": "Near the Pine Tree Forest",
+  "unlock": "At least 15 badges of any rank past Junior",
+  "page": "Badge Bearer's Guild"
+ },
+ "Petal Shop": {
+  "where": "In the cave near the Windy Bee Gate, under the Wind Shrine",
+  "unlock": "Past the Windy Bee Gate",
+  "page": "Petal Shop"
+ },
+ "Coconut Cave": {
+  "where": "Next to the Coconut Field",
+  "unlock": "Defeat the Coconut Crab whenever it has respawned",
+  "page": "Coconut Cave"
+ },
+ "Dapper Bear's Shop": {
+  "where": "Hilltop near the Stump Field, past the Brave Bee Gate",
+  "unlock": "Wear the Propeller Hat and Hiking Boots, or better",
+  "page": "Dapper Bear's Shop"
+ },
+ "Gummy Bear's Lair": {
+  "where": "Reached through the Gummy Bee Egg Claim",
+  "unlock": "Goo Hotshot Badge or above",
+  "page": "Gummy Bear's Lair"
+ },
+ "Hub Field Shop": {
+  "where": "Hive Hub, next to the Hub Field",
+  "unlock": null,
+  "page": "Hub Field Shop"
+ },
+ "Robo Bear's Shop": {
+  "where": "Right of the Red HQ, next to the Rose Field",
+  "unlock": null,
+  "page": "Robo Bear's Shop"
+ },
+ "Lava Obby": {
+  "where": "Obstacle course behind the Honey Dispenser at the Noob Shop",
+  "unlock": "Reach the end of the obstacle course",
+  "page": "Noob Shop"
+ },
+ "Cloud Obby": {
+  "where": "Doorway near the end of the Cloud Obby",
+  "unlock": "Finish the Cloud Obby and the moon-platform course after it",
+  "page": "Diamond Mask"
+ },
+ "Moon Amulet Generator": {
+  "where": "Between the Spider Field and the Bamboo Field",
+  "unlock": null,
+  "page": "Moon Amulet Generator"
+ },
+ "Star Hall": {
+  "where": "Roof of the Noob Shop",
+  "unlock": null,
+  "page": "Star Hall"
+ },
+ "Ticket Tent": {
+  "where": "Behind the Red Cannon, near the hives",
+  "unlock": null,
+  "page": "Ticket Tent"
+ }
+}

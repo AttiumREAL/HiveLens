@@ -1,0 +1,19 @@
+# Changes
+
+## 1.6.0
+- HiveLens tells you when a new version is out. You choose: update now, later, or skip it.
+- The code is on GitHub.
+- The menu hangs on the bee. Click the bee to open or close it, drag the bee to move both.
+- No more title bar, and no empty frame left behind when the menu closes.
+- The PLAN tab stays on Roblox and no longer covers other apps.
+- The honey counter is read more reliably. A number only counts when several readings agree.
+
+## 1.5.0
+- New name and icon.
+- Click the bee to open the menu. Its ring fills up with your plan.
+- Loading screen.
+
+## 1.4.0
+- Materials first, with raw materials in dropdowns.
+- Automatic scan by default, guided scan as the fallback.
+- Live tracking of pickups and honey. Honey counts towards items.

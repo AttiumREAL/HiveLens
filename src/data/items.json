@@ -1,0 +1,5618 @@
+[
+ {
+  "id": "7-pronged-cog",
+  "name": "7-Pronged Cog",
+  "plural": "7-Pronged Cogs",
+  "aliases": [
+   "7-Pronged Cogs"
+  ],
+  "category": "other",
+  "equipment": false,
+  "role": "raw",
+  "description": "A component used in mysterious electronics.",
+  "removed": true,
+  "purchases": [],
+  "foundAt": "Redeeming certain Codes",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/7-Pronged_Cog",
+  "page": "7-Pronged Cog",
+  "revision": {
+   "id": 439089,
+   "date": "2025-11-18"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/7-pronged-cog.webp"
+ },
+ {
+  "id": "aged-gingerbread-bear",
+  "name": "Aged Gingerbread Bear",
+  "plural": "Aged Gingerbread Bears",
+  "aliases": [
+   "Aged Gingerbread Bears"
+  ],
+  "category": "treat",
+  "equipment": false,
+  "role": "none",
+  "description": "This cookie has aged an entire year or more! Gives 500 bond to the fed bee and has a 1.1% chance to turn that bee Gifted.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Aged_Gingerbread_Bear",
+  "page": "Aged Gingerbread Bear",
+  "revision": {
+   "id": 448313,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/aged-gingerbread-bear.webp"
+ },
+ {
+  "id": "ant-amulet",
+  "name": "Ant Amulet",
+  "plural": "Ant Amulet",
+  "aliases": [],
+  "category": "amulet",
+  "equipment": true,
+  "role": "none",
+  "description": "The Ant Amulet is an amulet that is always obtained from participating in the Ant Challenge. The amulet gives the player buffs and will always boost Convert Rate. There are five tiers of Ant Amulets, each awarded at a certain amount of points in the Ant Challenge.",
+  "purchases": [],
+  "foundAt": "By participating in the Ant Challenge",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Ant_Amulet",
+  "page": "Ant Amulet",
+  "revision": {
+   "id": 448574,
+   "date": "2026-07-28"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/ant-amulet.webp"
+ },
+ {
+  "id": "ant-pass",
+  "name": "Ant Pass",
+  "plural": "Ant Passes",
+  "aliases": [
+   "Ant Passes"
+  ],
+  "category": "pass",
+  "equipment": false,
+  "role": "none",
+  "description": "Grants you 1 admission to the Ant Challenge.",
+  "cap": 10,
+  "purchases": [
+   {
+    "shop": "Ant Pass Dispenser",
+    "currency": "ticket",
+    "amount": 10,
+    "per": 1,
+    "page": "Ant Pass"
+   }
+  ],
+  "foundAt": "Ant Pass Dispenser, Free Ant Pass Dispenser, Panda Bear Star Treat Quests",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Ant_Pass",
+  "page": "Ant Pass",
+  "revision": {
+   "id": 450299,
+   "date": "2026-11-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/ant-pass.webp"
+ },
+ {
+  "id": "atomic-treat",
+  "name": "Atomic Treat",
+  "plural": "Atomic Treats",
+  "aliases": [
+   "Atomic Treats"
+  ],
+  "category": "treat",
+  "equipment": false,
+  "role": "none",
+  "description": "Always causes a random Mutation in a bee! Mutations grant bonus stats.",
+  "purchases": [],
+  "foundAt": "Meteor shower, Robo Bear Challenge, Debug Sprouts",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Atomic_Treat",
+  "page": "Atomic Treat",
+  "revision": {
+   "id": 448319,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/atomic-treat.webp"
+ },
+ {
+  "id": "autumn-sunhat",
+  "name": "Autumn Sunhat",
+  "plural": "Autumn Sunhats",
+  "aliases": [
+   "Autumn Sunhats"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Autumn Sunhat is a level 16 Beequip. It has an equip limit of one.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Autumn_Sunhat",
+  "page": "Autumn Sunhat",
+  "revision": {
+   "id": 446609,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/autumn-sunhat.webp"
+ },
+ {
+  "id": "bbm-mask",
+  "name": "B.B.M. Mask",
+  "plural": "B.B.M. Mask",
+  "aliases": [
+   "Bubble Bee Man Mask",
+   "BBM Mask"
+  ],
+  "category": "mask",
+  "equipment": true,
+  "role": "none",
+  "description": "The B.B.M. Mask, or Bubble Bee Man Mask, is a mask that was obtainable by completing Bubble Bee Man's quest, \"Helping B.B.M.\" in Beesmas 2018.",
+  "stats": [
+   "+75,000 Capacity",
+   "+25 Convert Amount",
+   "+50% Honey From Tokens",
+   "+1 Blue Bee Attack"
+  ],
+  "removed": true,
+  "purchases": [],
+  "foundAt": "Bubble Bee Man",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/B.B.M._Mask",
+  "page": "B.B.M. Mask",
+  "revision": {
+   "id": 441405,
+   "date": "2025-12-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bbm-mask.webp"
+ },
+ {
+  "id": "backpack",
+  "name": "Backpack",
+  "plural": "Backpack",
+  "aliases": [],
+  "category": "container",
+  "equipment": true,
+  "role": "none",
+  "description": "A heavy-duty backpack.",
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Backpack",
+  "page": "Backpack",
+  "revision": {
+   "id": 448198,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/backpack.webp"
+ },
+ {
+  "id": "bandage",
+  "name": "Bandage",
+  "plural": "Bandages",
+  "aliases": [
+   "Bandages"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Bandage is a level 3 Beequip. It has an equip limit of three.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Bandage",
+  "page": "Bandage",
+  "revision": {
+   "id": 446610,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bandage.webp"
+ },
+ {
+  "id": "bang-snap",
+  "name": "Bang Snap",
+  "plural": "Bang Snaps",
+  "aliases": [
+   "Bang Snaps"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Bang Snap is a level 10 beequip. It has an equip limit of one.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Bang_Snap",
+  "page": "Bang Snap",
+  "revision": {
+   "id": 446611,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bang-snap.webp"
+ },
+ {
+  "id": "basic-boots",
+  "name": "Basic Boots",
+  "plural": "Basic Boots",
+  "aliases": [],
+  "category": "boots",
+  "equipment": true,
+  "role": "final",
+  "description": "Collect pollen as you walk through flowers!",
+  "stats": [
+   "+4 Player Movespeed",
+   "+2 Movement Collection"
+  ],
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Basic_Boots",
+  "page": "Basic Boots",
+  "revision": {
+   "id": 449509,
+   "date": "2026-09-14"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/basic-boots.webp"
+ },
+ {
+  "id": "basic-egg",
+  "name": "Basic Egg",
+  "plural": "Basic Eggs",
+  "aliases": [
+   "Basic Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "Usually hatches into a Basic Bee.",
+  "purchases": [
+   {
+    "shop": "Basic Egg Shop",
+    "currency": "honey",
+    "amount": 10000000,
+    "per": 1,
+    "note": "Starts at 1,000 and reaches a 10,000,000 cap from the 22nd egg; the cap is used here",
+    "page": "Basic Egg Shop"
+   }
+  ],
+  "foundAt": "Basic Egg Shop, joining the game for the first time",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Basic_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/basic-egg.webp"
+ },
+ {
+  "id": "basic-sprinkler",
+  "name": "Basic Sprinkler",
+  "plural": "Basic Sprinkler",
+  "aliases": [],
+  "category": "sprinkler",
+  "equipment": true,
+  "role": "none",
+  "description": "When planted in the ground, causes [sic] nearby flowers to regrow faster!",
+  "purchases": [],
+  "foundAt": "Badge Bearer's Guild",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Basic_Sprinkler",
+  "page": "Basic Sprinkler",
+  "revision": {
+   "id": 441761,
+   "date": "2026-01-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/basic-sprinkler.webp"
+ },
+ {
+  "id": "bbms-apology",
+  "name": "BBM's Apology",
+  "plural": "BBM's Apologies",
+  "aliases": [
+   "BBM's Apologies"
+  ],
+  "category": "other",
+  "equipment": false,
+  "role": "none",
+  "description": "Grants Honeyday and buffs because BBM is SORRY.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/BBM's_Apology",
+  "page": "BBM's Apology",
+  "revision": {
+   "id": 451062,
+   "date": "2026-12-23"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bbms-apology.webp"
+ },
+ {
+  "id": "bead-lizard",
+  "name": "Bead Lizard",
+  "plural": "Bead Lizards",
+  "aliases": [
+   "Bead Lizards"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Bead Lizard is a level 9 Beequip. It has an equip limit of one.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Bead_Lizard",
+  "page": "Bead Lizard",
+  "revision": {
+   "id": 446612,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bead-lizard.webp"
+ },
+ {
+  "id": "beekeepers-boots",
+  "name": "Beekeeper's Boots",
+  "plural": "Beekeeper's Boots",
+  "aliases": [],
+  "category": "boots",
+  "equipment": true,
+  "role": "final",
+  "description": "Practical and stylish boots that aid in the beekeeping process.",
+  "stats": [
+   "+25% Bee Gather Pollen",
+   "+6 Player Movespeed",
+   "+20 Jump Power",
+   "+10 Movement Collection",
+   "+1 Bee Attack"
+  ],
+  "purchases": [],
+  "foundAt": "Mountain Top Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Beekeeper's_Boots",
+  "page": "Beekeeper's Boots",
+  "revision": {
+   "id": 449510,
+   "date": "2026-09-14"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/beekeepers-boots.webp"
+ },
+ {
+  "id": "beekeepers-mask",
+  "name": "Beekeeper's Mask",
+  "plural": "Beekeeper's Mask",
+  "aliases": [],
+  "category": "mask",
+  "equipment": true,
+  "role": "final",
+  "description": "A veiled hat only worn by real-deal beekeepers.",
+  "stats": [
+   "+20% Pollen",
+   "+20% Bee Gather Pollen",
+   "+10% Bee Ability Rate",
+   "+25% Defense"
+  ],
+  "purchases": [],
+  "foundAt": "Mountain Top Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Beekeeper's_Mask",
+  "page": "Beekeeper's Mask",
+  "revision": {
+   "id": 441413,
+   "date": "2025-12-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/beekeepers-mask.webp"
+ },
+ {
+  "id": "beesmas-top",
+  "name": "Beesmas Top",
+  "plural": "Beesmas Tops",
+  "aliases": [
+   "Beesmas Tops"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Beesmas Top is a level 4 Beesmas beequip. It has an equip limit of three.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Beesmas_Top",
+  "page": "Beesmas Top",
+  "revision": {
+   "id": 448258,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/beesmas-top.webp"
+ },
+ {
+  "id": "beesmas-tree-hat",
+  "name": "Beesmas Tree Hat",
+  "plural": "Beesmas Tree Hats",
+  "aliases": [
+   "Beesmas Tree Hats"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Beesmas Tree Hat is a level 10 Beesmas beequip. It has an equip limit of three.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Beesmas_Tree_Hat",
+  "page": "Beesmas Tree Hat",
+  "revision": {
+   "id": 448259,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/beesmas-tree-hat.webp"
+ },
+ {
+  "id": "belt-bag",
+  "name": "Belt Bag",
+  "plural": "Belt Bag",
+  "aliases": [],
+  "category": "belt",
+  "equipment": true,
+  "role": "final",
+  "description": "A convenient pouch designed for easy access.",
+  "stats": [
+   "+25,000 Capacity",
+   "+20 Convert Amount",
+   "+50% Loot Luck"
+  ],
+  "purchases": [],
+  "foundAt": "Pro Shop or Sun Bear",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Belt_Bag",
+  "page": "Belt Bag",
+  "revision": {
+   "id": 448218,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/belt-bag.webp"
+ },
+ {
+  "id": "belt-pocket",
+  "name": "Belt Pocket",
+  "plural": "Belt Pocket",
+  "aliases": [],
+  "category": "belt",
+  "equipment": true,
+  "role": "final",
+  "description": "Attaches to your waist to expand the size of your container.",
+  "stats": [
+   "+5,000 Capacity",
+   "+10 Convert Amount",
+   "+25% Loot Luck"
+  ],
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Belt_Pocket",
+  "page": "Belt Pocket",
+  "revision": {
+   "id": 448331,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/belt-pocket.webp"
+ },
+ {
+  "id": "beret",
+  "name": "Beret",
+  "plural": "Berets",
+  "aliases": [
+   "Berets"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Beret is a level 11 Beequip. It has an equip limit of two.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Beret",
+  "page": "Beret",
+  "revision": {
+   "id": 446613,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/beret.webp"
+ },
+ {
+  "id": "bitterberry",
+  "name": "Bitterberry",
+  "plural": "Bitterberries",
+  "aliases": [
+   "Bitter",
+   "Bitterberries"
+  ],
+  "category": "treat",
+  "equipment": false,
+  "role": "raw",
+  "description": "Increases bond with a bee by 100. Small chance to cause Mutations.",
+  "purchases": [],
+  "foundAt": "Drops from certain mobs, certain quests, certain codes, Meteors, Debug Sprouts",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Bitterberry",
+  "page": "Bitterberry",
+  "revision": {
+   "id": 450797,
+   "date": "2026-12-14"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bitterberry.webp"
+ },
+ {
+  "id": "black-balloon",
+  "name": "Black Balloon",
+  "plural": "Black Balloons",
+  "aliases": [
+   "Black Balloons"
+  ],
+  "category": "balloon",
+  "equipment": false,
+  "role": "none",
+  "description": "Floats over the field for 5m. Stores up to x25 your capacity and increases pollen inside 4x.",
+  "cap": 25,
+  "purchases": [],
+  "foundAt": "Spider (Exceptionally Rare), Tunnel Bear (Exceptionally Rare), Dapper Bear's quests, Sticking Black Star Stickers to the Sticker Stack",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Black_Balloon",
+  "page": "Black Balloon",
+  "revision": {
+   "id": 442236,
+   "date": "2026-01-07"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/black-balloon.webp"
+ },
+ {
+  "id": "bloom-shaker",
+  "name": "Bloom Shaker",
+  "plural": "Bloom Shakers",
+  "aliases": [
+   "Bloom Shakers"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "none",
+  "description": "Grows Blooms in the field you're standing in. Catch their Petals for Honey and boosts.",
+  "cap": 100,
+  "purchases": [],
+  "foundAt": "Bee Bear Catalog",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Bloom_Shaker",
+  "page": "Bloom Shaker",
+  "revision": {
+   "id": 448333,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bloom-shaker.webp"
+ },
+ {
+  "id": "blue-clay-planter",
+  "name": "Blue Clay Planter",
+  "plural": "Blue Clay Planters",
+  "aliases": [
+   "Blue Clay Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "final",
+  "description": "Grows in about 6hrs, but faster near Blue flowers. Grants bonus Blue Extract, Micro-Converters, and x1.2 Refreshing and Comforting Nectar.",
+  "purchases": [],
+  "foundAt": "Blue HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Blue_Clay_Planter",
+  "page": "Blue Clay Planter",
+  "revision": {
+   "id": 449713,
+   "date": "2026-10-14"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/blue-clay-planter.webp"
+ },
+ {
+  "id": "blue-drive",
+  "name": "Blue Drive",
+  "plural": "Blue Drives",
+  "aliases": [
+   "Blue Drives"
+  ],
+  "category": "drive",
+  "equipment": false,
+  "role": "raw",
+  "description": "Grants the following boosts during a single round of Robo Bear's Challenge:",
+  "purchases": [],
+  "foundAt": "Robo Bear's Shop, Robo Bear Challenge",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Drives#Blue_Drive",
+  "page": "Drives",
+  "revision": {
+   "id": 448358,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/blue-drive.webp"
+ },
+ {
+  "id": "blue-extract",
+  "name": "Blue Extract",
+  "plural": "Blue Extracts",
+  "aliases": [
+   "BE",
+   "Blue Ext",
+   "Blue Extracts"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Grants x1.25 Blue Pollen for 10 minutes.",
+  "purchases": [],
+  "foundAt": "Blender, Memory Match, Gifted Bucko Bee's quests, Rhino Beetle (rare), Planters",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Blue_Extract",
+  "page": "Blue Extract",
+  "revision": {
+   "id": 444103,
+   "date": "2026-02-09"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/blue-extract.webp"
+ },
+ {
+  "id": "blue-guard",
+  "name": "Blue Guard",
+  "plural": "Blue Guard",
+  "aliases": [],
+  "category": "guard",
+  "equipment": true,
+  "role": "final",
+  "description": "A durable pad worn on the right shoulder of Blue Beekeepers.",
+  "stats": [
+   "+25,000 Capacity",
+   "+15% Blue Pollen",
+   "+5% Defense",
+   "+1 Blue Bee Attack"
+  ],
+  "purchases": [],
+  "foundAt": "Blue HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Blue_Guard",
+  "page": "Blue Guard",
+  "revision": {
+   "id": 448337,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/blue-guard.webp"
+ },
+ {
+  "id": "blue-port-o-hive",
+  "name": "Blue Port-O-Hive",
+  "plural": "Blue Port-O-Hive",
+  "aliases": [
+   "BPOH"
+  ],
+  "category": "container",
+  "equipment": true,
+  "role": "final",
+  "description": "A Port-O-Hive dipped in shiney [sic] blue paint.",
+  "stats": [
+   "+150% Convert Rate",
+   "+10% Blue Bee Convert Rate",
+   "+10% Instant Blue Conversion",
+   "+10% Blue Pollen"
+  ],
+  "purchases": [],
+  "foundAt": "Blue HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Blue_Port-O-Hive",
+  "page": "Blue Port-O-Hive",
+  "revision": {
+   "id": 448205,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/blue-port-o-hive.webp"
+ },
+ {
+  "id": "blueberry",
+  "name": "Blueberry",
+  "plural": "Blueberries",
+  "aliases": [
+   "BB",
+   "Blueberries"
+  ],
+  "category": "treat",
+  "equipment": false,
+  "role": "raw",
+  "description": "Increases your bond with a bee by 25.",
+  "purchases": [],
+  "foundAt": "Mobs, the Blueberry Dispenser, Memory Match, Sprouts, certain codes",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Blueberry",
+  "page": "Blueberry",
+  "revision": {
+   "id": 445518,
+   "date": "2026-03-17"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/blueberry.webp"
+ },
+ {
+  "id": "bomber-guard",
+  "name": "Bomber Guard",
+  "plural": "Bomber Guard",
+  "aliases": [],
+  "category": "guard",
+  "equipment": true,
+  "role": "final",
+  "description": "A left shoulder pad crafted by a Bomber Bee.",
+  "stats": [
+   "+15,000 Capacity",
+   "+5% White Pollen",
+   "+15% Bomb Pollen"
+  ],
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Bomber_Guard",
+  "page": "Bomber Guard",
+  "revision": {
+   "id": 441428,
+   "date": "2025-12-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bomber-guard.webp"
+ },
+ {
+  "id": "bottle-cap",
+  "name": "Bottle Cap",
+  "plural": "Bottle Caps",
+  "aliases": [
+   "Bottle Caps"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Bottle Cap is a level 4 Beequip. It has an equip limit of two.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Bottle_Cap",
+  "page": "Bottle Cap",
+  "revision": {
+   "id": 446614,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bottle-cap.webp"
+ },
+ {
+  "id": "box-o-frogs",
+  "name": "Box-O-Frogs",
+  "plural": "Boxes-O-Frogs",
+  "aliases": [
+   "Box O Frogs",
+   "Boxes-O-Frogs"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "none",
+  "description": "Summons 3 Frogs that last for 3 minutes.",
+  "cap": 15,
+  "purchases": [],
+  "foundAt": "Completing certain quests",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Box-O-Frogs",
+  "page": "Box-O-Frogs",
+  "revision": {
+   "id": 448338,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/box-o-frogs.webp"
+ },
+ {
+  "id": "brave-guard",
+  "name": "Brave Guard",
+  "plural": "Brave Guard",
+  "aliases": [],
+  "category": "guard",
+  "equipment": true,
+  "role": "final",
+  "description": "A right shoulder pad crafted by a Brave Bee.",
+  "stats": [
+   "+15,000 Capacity",
+   "+5% White Pollen",
+   "+1 Colorless Bee Attack"
+  ],
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Brave_Guard",
+  "page": "Brave Guard",
+  "revision": {
+   "id": 441429,
+   "date": "2025-12-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/brave-guard.webp"
+ },
+ {
+  "id": "brick",
+  "name": "Brick",
+  "plural": "Bricks",
+  "aliases": [
+   "Bricks"
+  ],
+  "category": "currency",
+  "equipment": false,
+  "role": "none",
+  "description": "Used for purchases during the Retro Challenge",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Brick",
+  "page": "Brick",
+  "revision": {
+   "id": 450355,
+   "date": "2026-11-19"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/brick.webp"
+ },
+ {
+  "id": "broken-drive",
+  "name": "Broken Drive",
+  "plural": "Broken Drives",
+  "aliases": [
+   "Broken Drives"
+  ],
+  "category": "drive",
+  "equipment": false,
+  "role": "none",
+  "description": "Looks like a poorly preserved computer part. Maybe someone can fix it...",
+  "purchases": [],
+  "foundAt": "Found behind the Robo Pass Dispensers in the 30 Bee Zone.",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Broken_Drive",
+  "page": "Broken Drive",
+  "revision": {
+   "id": 444963,
+   "date": "2026-03-06"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/broken-drive.webp"
+ },
+ {
+  "id": "bubble-light",
+  "name": "Bubble Light",
+  "plural": "Bubble Lights",
+  "aliases": [
+   "Bubble Lights"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Bubble Light is a level 8 Beesmas beequip. It has an equip limit of three.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Bubble_Light",
+  "page": "Bubble Light",
+  "revision": {
+   "id": 448260,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bubble-light.webp"
+ },
+ {
+  "id": "bubble-mask",
+  "name": "Bubble Mask",
+  "plural": "Bubble Mask",
+  "aliases": [],
+  "category": "mask",
+  "equipment": true,
+  "role": "final",
+  "description": "Harness the power of the sea to enhance your Blue pollen gathering.",
+  "stats": [
+   "x1.5 Blue Pollen",
+   "x1.5 Capacity",
+   "x1.25 Blue Field Capacity",
+   "x1.25 Bubble Pollen",
+   "+30% Defense",
+   "+15% Bee Ability Rate",
+   "+Passive: Bubble Bombs"
+  ],
+  "purchases": [],
+  "foundAt": "Blue HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Bubble_Mask",
+  "page": "Bubble Mask",
+  "revision": {
+   "id": 448341,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bubble-mask.webp"
+ },
+ {
+  "id": "bubble-wand",
+  "name": "Bubble Wand",
+  "plural": "Bubble Wand",
+  "aliases": [],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 240 pollen per second from blue flowers and 120 from white and red flowers.",
+  "purchases": [],
+  "foundAt": "Blue HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Bubble_Wand",
+  "page": "Bubble Wand",
+  "revision": {
+   "id": 448245,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bubble-wand.webp"
+ },
+ {
+  "id": "bucko-guard",
+  "name": "Bucko Guard",
+  "plural": "Bucko Guard",
+  "aliases": [],
+  "category": "guard",
+  "equipment": true,
+  "role": "final",
+  "description": "A piece of armor forged by the leader of Blue Bees!",
+  "stats": [
+   "+150,000 Capacity",
+   "+35% Blue Pollen",
+   "+10% Defense",
+   "+75% Critical Power",
+   "+2 Blue Bee Attack"
+  ],
+  "purchases": [],
+  "foundAt": "Blue HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Bucko_Guard",
+  "page": "Bucko Guard",
+  "revision": {
+   "id": 448343,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/bucko-guard.webp"
+ },
+ {
+  "id": "camo-bandana",
+  "name": "Camo Bandana",
+  "plural": "Camo Bandanas",
+  "aliases": [
+   "Camo Bandanas"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Camo Bandana is a level 8 Beequip. It has an equip limit of three.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Camo_Bandana",
+  "page": "Camo Bandana",
+  "revision": {
+   "id": 446615,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/camo-bandana.webp"
+ },
+ {
+  "id": "camphor-lip-balm",
+  "name": "Camphor Lip Balm",
+  "plural": "Camphor Lip Balms",
+  "aliases": [
+   "Camphor Lip Balms"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Camphor Lip Balm is a level 12 Beequip. It has an equip limit of one.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Camphor_Lip_Balm",
+  "page": "Camphor Lip Balm",
+  "revision": {
+   "id": 446616,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/camphor-lip-balm.webp"
+ },
+ {
+  "id": "candy-planter",
+  "name": "Candy Planter",
+  "plural": "Candy Planters",
+  "aliases": [
+   "Candy Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "final",
+  "description": "Alone, grows in about 4 hours and stores around 1 million Pollen. Grants bonus Gumdrops and Jelly Beans.",
+  "purchases": [],
+  "foundAt": "Dapper Bear's Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Candy_Planter",
+  "page": "Candy Planter",
+  "revision": {
+   "id": 450472,
+   "date": "2026-11-29"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/candy-planter.webp"
+ },
+ {
+  "id": "candy-ring",
+  "name": "Candy Ring",
+  "plural": "Candy Rings",
+  "aliases": [
+   "Candy Rings"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Candy Ring is a level 14 Beequip. It has an equip limit of one.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Candy_Ring",
+  "page": "Candy Ring",
+  "revision": {
+   "id": 446486,
+   "date": "2026-03-29"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/candy-ring.webp"
+ },
+ {
+  "id": "canister",
+  "name": "Canister",
+  "plural": "Canister",
+  "aliases": [
+   "Canister Bag"
+  ],
+  "category": "container",
+  "equipment": true,
+  "role": "none",
+  "description": "A high-tech container that improves conversion speed.",
+  "stats": [
+   "+30% Convert Rate"
+  ],
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Canister",
+  "page": "Canister",
+  "revision": {
+   "id": 448199,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/canister.webp"
+ },
+ {
+  "id": "caustic-wax",
+  "name": "Caustic Wax",
+  "plural": "Caustic Waxes",
+  "aliases": [
+   "CW",
+   "Caustic Waxes"
+  ],
+  "category": "wax",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "A glowing hunk of beeswax. Has a 25% chance to GREATLY improve a Beequip - but a 75% chance to DESTROY it!",
+  "purchases": [],
+  "foundAt": "Planters, Blender",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Caustic_Wax",
+  "page": "Caustic Wax",
+  "revision": {
+   "id": 448834,
+   "date": "2026-09-05"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/caustic-wax.webp"
+ },
+ {
+  "id": "charm-bracelet",
+  "name": "Charm Bracelet",
+  "plural": "Charm Bracelets",
+  "aliases": [
+   "Charm Bracelets"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Charm Bracelet is a level 12 Beequip. It has an equip limit of one.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Charm_Bracelet",
+  "page": "Charm Bracelet",
+  "revision": {
+   "id": 446617,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/charm-bracelet.webp"
+ },
+ {
+  "id": "choose-a-mythic-egg",
+  "name": "Choose-A-Mythic Egg",
+  "plural": "Choose-A-Mythic Eggs",
+  "aliases": [
+   "Choose-A-Mythic Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "Always hatches into a Mythic Bee of your choice!",
+  "purchases": [],
+  "foundAt": "Purchasing specific packs from the Robux Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Choose-A-Mythic_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/choose-a-mythic-egg.webp"
+ },
+ {
+  "id": "clippers",
+  "name": "Clippers",
+  "plural": "Clippers",
+  "aliases": [],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 13.85 pollen per second.",
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Clippers",
+  "page": "Clippers",
+  "revision": {
+   "id": 448247,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/clippers.webp"
+ },
+ {
+  "id": "cloud-vial",
+  "name": "Cloud Vial",
+  "plural": "Cloud Vials",
+  "aliases": [
+   "Wind Vials",
+   "Cloud Vials"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "none",
+  "description": "Summons a Cloud in the field you're standing in. Lasts for 3 minutes.",
+  "cap": 10,
+  "purchases": [],
+  "foundAt": "Around the 35 area, Wild Windy Bee, Memory Match and codes",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Cloud_Vial",
+  "page": "Cloud Vial",
+  "revision": {
+   "id": 450255,
+   "date": "2026-11-04"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/cloud-vial.webp"
+ },
+ {
+  "id": "cobalt-bee-egg",
+  "name": "Cobalt Bee Egg",
+  "plural": "Cobalt Bee Eggs",
+  "aliases": [
+   "Cobalt Bee Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "Defender of all things Blue! Excels in hives with many Blue Bees. Has enhanced abilities when working with Crimson Bee.",
+  "purchases": [
+   {
+    "shop": "Ticket Tent",
+    "currency": "ticket",
+    "amount": 250,
+    "per": 1,
+    "page": "Ticket Tent"
+   }
+  ],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Cobalt_Bee_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/cobalt-bee-egg.webp"
+ },
+ {
+  "id": "cobalt-guard",
+  "name": "Cobalt Guard",
+  "plural": "Cobalt Guard",
+  "aliases": [],
+  "category": "guard",
+  "equipment": true,
+  "role": "final",
+  "description": "A guard bestowed with the heroic power of Cobalt Bee - Defender of the Blue Bees.",
+  "stats": [
+   "+250,000 Capacity",
+   "+50% Blue Pollen",
+   "+20% Blue Bomb Pollen",
+   "+3 Blue Bee Attack",
+   "+10% Defense",
+   "+100% Critical Power",
+   "+Passive: Haste Pulser"
+  ],
+  "purchases": [],
+  "foundAt": "Badge Bearer's Guild",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Cobalt_Guard",
+  "page": "Cobalt Guard",
+  "revision": {
+   "id": 441437,
+   "date": "2025-12-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/cobalt-guard.webp"
+ },
+ {
+  "id": "coconut",
+  "name": "Coconut",
+  "plural": "Coconuts",
+  "aliases": [
+   "Coconuts"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "raw",
+  "description": "Drops a huge Coconut into the field. Catch it to convert Pollen to Honey Tokens.",
+  "cap": 500,
+  "purchases": [],
+  "foundAt": "Coconut Crab, Coconut Field, Coconut Dispenser, Memory Match, Cub Buddy, Sprouts, certain codes",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Coconut",
+  "page": "Coconut",
+  "revision": {
+   "id": 450767,
+   "date": "2026-12-13"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/coconut.webp"
+ },
+ {
+  "id": "coconut-belt",
+  "name": "Coconut Belt",
+  "plural": "Coconut Belt",
+  "aliases": [
+   "Coco Belt"
+  ],
+  "category": "belt",
+  "equipment": true,
+  "role": "final",
+  "description": "This cumberbund [sic] creates Combo Coconuts that can be juggled for massive boosts!",
+  "stats": [
+   "+350,000 Capacity",
+   "+75% Capacity",
+   "+120 Convert Amount",
+   "+102% Loot Luck",
+   "+100% Honey From Tokens",
+   "x1.1 Coconut Field Pollen",
+   "+10% Gifted Bee Pollen",
+   "+1 Bee Attack",
+   "+Passive: Petal Storm (Needs Petal Belt)",
+   "+Passive: Combo Coconuts"
+  ],
+  "purchases": [],
+  "foundAt": "Coconut Cave",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Coconut_Belt",
+  "page": "Coconut Belt",
+  "revision": {
+   "id": 446899,
+   "date": "2026-04-21"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/coconut-belt.webp"
+ },
+ {
+  "id": "coconut-canister",
+  "name": "Coconut Canister",
+  "plural": "Coconut Canister",
+  "aliases": [
+   "CC",
+   "Coco Canister"
+  ],
+  "category": "container",
+  "equipment": true,
+  "role": "final",
+  "description": "A back-mounted coconut that protects you during emergencies.",
+  "stats": [
+   "+400% Convert Rate",
+   "x1.5 Convert Rate At Hive",
+   "+10% Instant Conversion",
+   "+10% Instant White Conversion",
+   "+100% White Pollen",
+   "+Passive: Inspire Coconuts",
+   "+Passive: Emergency Coconut Shield"
+  ],
+  "purchases": [],
+  "foundAt": "Coconut Cave",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Coconut_Canister",
+  "page": "Coconut Canister",
+  "revision": {
+   "id": 450321,
+   "date": "2026-11-15"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/coconut-canister.webp"
+ },
+ {
+  "id": "coconut-clogs",
+  "name": "Coconut Clogs",
+  "plural": "Coconut Clogs",
+  "aliases": [
+   "Coco Clogs"
+  ],
+  "category": "boots",
+  "equipment": true,
+  "role": "final",
+  "description": "Kick around Coconuts with this pair of clunky kicks for a surge of speed.",
+  "stats": [
+   "+15% Pollen",
+   "x1.15 Coconut Field Pollen",
+   "+25% Honey From Tokens",
+   "+2 Bee Attack",
+   "+7 Player Movespeed",
+   "+22 Jump Power",
+   "+14 Movement Collection",
+   "+Passive: Coconut Haste"
+  ],
+  "purchases": [],
+  "foundAt": "Coconut Cave",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Coconut_Clogs",
+  "page": "Coconut Clogs",
+  "revision": {
+   "id": 450243,
+   "date": "2026-11-02"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/coconut-clogs.webp"
+ },
+ {
+  "id": "cog",
+  "name": "Cog",
+  "plural": "Cogs",
+  "aliases": [
+   "Cogs"
+  ],
+  "category": "currency",
+  "equipment": false,
+  "role": "none",
+  "description": "Used for purchases during Robo Bear's Challenge. Removed when the challenge ends.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Cog",
+  "page": "Cog",
+  "revision": {
+   "id": 440913,
+   "date": "2025-12-28"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/cog.webp"
+ },
+ {
+  "id": "cog-amulet",
+  "name": "Cog Amulet",
+  "plural": "Cog Amulet",
+  "aliases": [],
+  "category": "amulet",
+  "equipment": true,
+  "role": "none",
+  "description": "The Cog Amulet is an amulet that can be obtained from the Robo Bear Challenge. In order to obtain these amulets, the player will need to beat certain rounds during the Robo Bear Challenge. The more rounds the player beats, the higher the tier of the Cog Amulet. The average stats of the amulet also scale higher the more cogs you collect in a round.",
+  "purchases": [],
+  "foundAt": "Robo Bear Challenge",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Cog_Amulet",
+  "page": "Cog Amulet",
+  "revision": {
+   "id": 449497,
+   "date": "2026-09-13"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/cog-amulet.webp"
+ },
+ {
+  "id": "comforting-vial",
+  "name": "Comforting Vial",
+  "plural": "Comforting Vials",
+  "aliases": [
+   "Comforting Vials"
+  ],
+  "category": "vial",
+  "equipment": false,
+  "role": "raw",
+  "description": "Grants 4 hours of Comforting Nectar. (Boosts: Blue Pollen, Convert Rate, Convert Rate at hive.)",
+  "cap": 10,
+  "purchases": [],
+  "foundAt": "Dapper Bear's quests, Nectar Condenser",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Comforting_Vial",
+  "page": "Comforting Vial",
+  "revision": {
+   "id": 444107,
+   "date": "2026-02-09"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/comforting-vial.webp"
+ },
+ {
+  "id": "compressor",
+  "name": "Compressor",
+  "plural": "Compressor",
+  "aliases": [],
+  "category": "container",
+  "equipment": true,
+  "role": "none",
+  "description": "A machine which packs pollen to increase storage.",
+  "stats": [
+   "+55% Convert Rate"
+  ],
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Compressor",
+  "page": "Compressor",
+  "revision": {
+   "id": 448201,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/compressor.webp"
+ },
+ {
+  "id": "crimson-bee-egg",
+  "name": "Crimson Bee Egg",
+  "plural": "Crimson Bee Eggs",
+  "aliases": [
+   "Crimson Bee Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "Defender of all things Red! Excels in hives with many Red Bees. Has enhanced abilities when working with Cobalt Bee.",
+  "purchases": [
+   {
+    "shop": "Ticket Tent",
+    "currency": "ticket",
+    "amount": 250,
+    "per": 1,
+    "page": "Ticket Tent"
+   }
+  ],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Crimson_Bee_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/crimson-bee-egg.webp"
+ },
+ {
+  "id": "crimson-guard",
+  "name": "Crimson Guard",
+  "plural": "Crimson Guard",
+  "aliases": [],
+  "category": "guard",
+  "equipment": true,
+  "role": "final",
+  "description": "A guard bestowed with the heroic power of Crimson Bee - Defender of the Red Bees.",
+  "stats": [
+   "+250,000 Capacity",
+   "+50% Red Pollen",
+   "+20% Red Bomb Pollen",
+   "+3 Red Bee Attack",
+   "+10% Defense",
+   "+10% Critical Chance",
+   "+Passive: Focus Pulser"
+  ],
+  "purchases": [],
+  "foundAt": "Badge Bearer's Guild",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Crimson_Guard",
+  "page": "Crimson Guard",
+  "revision": {
+   "id": 441447,
+   "date": "2025-12-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/crimson-guard.webp"
+ },
+ {
+  "id": "dark-scythe",
+  "name": "Dark Scythe",
+  "plural": "Dark Scythe",
+  "aliases": [
+   "DS"
+  ],
+  "category": "collector",
+  "equipment": true,
+  "role": "final",
+  "description": "Harvest flames to unlock their Dark potential. Tend a violent field of violet fire to enhance your Super-Crit power and Red Ability Conversion.",
+  "purchases": [],
+  "foundAt": "Red HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Dark_Scythe",
+  "page": "Dark Scythe",
+  "revision": {
+   "id": 450347,
+   "date": "2026-11-18"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/dark-scythe.webp"
+ },
+ {
+  "id": "debug-wax",
+  "name": "Debug Wax",
+  "plural": "Debug Waxes",
+  "aliases": [
+   "Debug Waxes"
+  ],
+  "category": "wax",
+  "equipment": false,
+  "role": "none",
+  "description": "100% chance to greatly improve a Beequip.",
+  "removed": true,
+  "purchases": [],
+  "foundAt": "A reward for completing Bubble Bee Man's \"BBM's Naughty List\" during Beesmas 2024.",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Debug_Wax",
+  "page": "Debug Wax",
+  "revision": {
+   "id": 444158,
+   "date": "2026-02-10"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/debug-wax.webp"
+ },
+ {
+  "id": "demon-mask",
+  "name": "Demon Mask",
+  "plural": "Demon Mask",
+  "aliases": [
+   "Demon"
+  ],
+  "category": "mask",
+  "equipment": true,
+  "role": "final",
+  "description": "Embrace hate to take on the form of a Demon Bee. Become both extremely unpleasant and powerful.",
+  "stats": [
+   "x1.5 Red Pollen",
+   "+25% Pollen",
+   "x1.5 Capacity",
+   "x1.5 Red Field Capacity",
+   "+20% Instant Red Conversion",
+   "+50% Instant Flame Conversion",
+   "x1.25 Flame Pollen",
+   "+25% Bee Attack",
+   "+35% Defense",
+   "+20% Bee Ability Rate",
+   "+Passive: Ignite (Needs Fire Mask)",
+   "+Passive: X-Flame"
+  ],
+  "purchases": [],
+  "foundAt": "Lava Obby",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Demon_Mask",
+  "page": "Demon Mask",
+  "revision": {
+   "id": 450227,
+   "date": "2026-11-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/demon-mask.webp"
+ },
+ {
+  "id": "demon-talisman",
+  "name": "Demon Talisman",
+  "plural": "Demon Talismans",
+  "aliases": [
+   "Demon Talismans"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Demon Talisman is a level 13 beequip. It has an equip limit of one.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Demon_Talisman",
+  "page": "Demon Talisman",
+  "revision": {
+   "id": 449379,
+   "date": "2026-09-08"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/demon-talisman.webp"
+ },
+ {
+  "id": "diamond-drenchers",
+  "name": "Diamond Drenchers",
+  "plural": "Diamond Drenchers",
+  "aliases": [],
+  "category": "sprinkler",
+  "equipment": true,
+  "role": "none",
+  "description": "Four enhanced sprinklers made of durable artificial diamond!",
+  "purchases": [],
+  "foundAt": "Badge Bearer's Guild",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Diamond_Drenchers",
+  "page": "Diamond Drenchers",
+  "revision": {
+   "id": 441762,
+   "date": "2026-01-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/diamond-drenchers.webp"
+ },
+ {
+  "id": "diamond-egg",
+  "name": "Diamond Egg",
+  "plural": "Diamond Eggs",
+  "aliases": [
+   "Diamond Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "raw",
+  "description": "Hatches into a Legendary or Mythic Bee.",
+  "purchases": [
+   {
+    "shop": "Ticket Tent",
+    "currency": "ticket",
+    "amount": 400,
+    "per": 1,
+    "page": "Ticket Tent"
+   }
+  ],
+  "foundAt": "Ticket Tent, Drops from certain mobs, certain quests, Legendary and Supreme Sprouts, Memory Match",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Diamond_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/diamond-egg.webp"
+ },
+ {
+  "id": "diamond-mask",
+  "name": "Diamond Mask",
+  "plural": "Diamond Mask",
+  "aliases": [
+   "DM"
+  ],
+  "category": "mask",
+  "equipment": true,
+  "role": "final",
+  "description": "Proudly show your extreme wealth to the world. Shine so brightly that others will complain.",
+  "stats": [
+   "x1.5 Blue Pollen",
+   "+15% Instant Blue Conversion",
+   "+25% Pollen",
+   "x3 Capacity",
+   "x1.5 Bubble Pollen",
+   "+35% Defense",
+   "+20% Bee Ability Rate",
+   "+Passive: Bubble Bombs (Needs Bubble Mask)",
+   "+Passive: Diamond Drain"
+  ],
+  "purchases": [],
+  "foundAt": "Cloud Obby",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Diamond_Mask",
+  "page": "Diamond Mask",
+  "revision": {
+   "id": 450229,
+   "date": "2026-11-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/diamond-mask.webp"
+ },
+ {
+  "id": "digital-bee",
+  "name": "Digital Bee",
+  "plural": "Digital Bee",
+  "aliases": [],
+  "category": "bee",
+  "equipment": false,
+  "role": "final",
+  "description": "Digital Bee is a Colorless Event bee that hatches out of a Digital Bee egg, which is available in the Robo Bear's Shop for 7,777,777 Honey, 5 Red Drives, 5 Blue Drives, 5 White Drives, and 5 Glitched Drives.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Digital_Bee",
+  "page": "Digital Bee",
+  "revision": {
+   "id": 450642,
+   "date": "2026-12-07"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/digital-bee.webp"
+ },
+ {
+  "id": "electric-candle",
+  "name": "Electric Candle",
+  "plural": "Electric Candles",
+  "aliases": [
+   "Electric Candles"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "An Electric Candle is a level 6 Beesmas beequip. It has an equip limit of three.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Electric_Candle",
+  "page": "Electric Candle",
+  "revision": {
+   "id": 448360,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/electric-candle.webp"
+ },
+ {
+  "id": "electro-magnet",
+  "name": "Electro-Magnet",
+  "plural": "Electro-Magnet",
+  "aliases": [],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 72 pollen per second.",
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Electro-Magnet",
+  "page": "Electro-Magnet",
+  "revision": {
+   "id": 448248,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/electro-magnet.webp"
+ },
+ {
+  "id": "elf-cap",
+  "name": "Elf Cap",
+  "plural": "Elf Caps",
+  "aliases": [
+   "Elf Caps"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "An Elf Cap is a level 3 Beesmas beequip. It has an equip limit of two.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Elf_Cap",
+  "page": "Elf Cap",
+  "revision": {
+   "id": 448265,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/elf-cap.webp"
+ },
+ {
+  "id": "elite-barrel",
+  "name": "Elite Barrel",
+  "plural": "Elite Barrel",
+  "aliases": [
+   "Elite Barrel Bag"
+  ],
+  "category": "container",
+  "equipment": true,
+  "role": "none",
+  "description": "The worlds [sic] most advanced barrel. Increases pollen from certain fields.",
+  "stats": [
+   "+70% Convert Rate"
+  ],
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Elite_Barrel",
+  "page": "Elite Barrel",
+  "revision": {
+   "id": 448202,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/elite-barrel.webp"
+ },
+ {
+  "id": "elite-blue-guard",
+  "name": "Elite Blue Guard",
+  "plural": "Elite Blue Guard",
+  "aliases": [],
+  "category": "guard",
+  "equipment": true,
+  "role": "final",
+  "description": "A Blue Guard reserved for the most dedicated Blue Beekeepers.",
+  "stats": [
+   "+75,000 Capacity",
+   "+25% Blue Pollen",
+   "+7% Defense",
+   "+50% Critical Power",
+   "+1 Blue Bee Attack"
+  ],
+  "purchases": [],
+  "foundAt": "Blue HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Elite_Blue_Guard",
+  "page": "Elite Blue Guard",
+  "revision": {
+   "id": 448361,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/elite-blue-guard.webp"
+ },
+ {
+  "id": "elite-red-guard",
+  "name": "Elite Red Guard",
+  "plural": "Elite Red Guard",
+  "aliases": [],
+  "category": "guard",
+  "equipment": true,
+  "role": "final",
+  "description": "A Red Guard reserved for the most dedicated Red Beekeepers.",
+  "stats": [
+   "+75,000 Capacity",
+   "+25% Red Pollen",
+   "+7% Defense",
+   "+5% Critical Chance",
+   "+1 Red Bee Attack"
+  ],
+  "purchases": [],
+  "foundAt": "Red HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Elite_Red_Guard",
+  "page": "Elite Red Guard",
+  "revision": {
+   "id": 448362,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/elite-red-guard.webp"
+ },
+ {
+  "id": "enzymes",
+  "name": "Enzymes",
+  "plural": "Enzymes",
+  "aliases": [
+   "Enzyme"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Grants +10% Instant Conversion and x1.25 Convert Rate for 10 minutes.",
+  "purchases": [],
+  "foundAt": "Blender, Memory Match, Mobs, Sprouts",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Enzymes",
+  "page": "Enzymes",
+  "revision": {
+   "id": 449717,
+   "date": "2026-10-14"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/enzymes.webp"
+ },
+ {
+  "id": "eviction",
+  "name": "Eviction",
+  "plural": "Evictions",
+  "aliases": [
+   "Evictions"
+  ],
+  "category": "other",
+  "equipment": false,
+  "role": "none",
+  "description": "Removes a bee from the hive.",
+  "removed": true,
+  "purchases": [],
+  "foundAt": "Mountain Top Shop, one of Bubble Bee Man’s quests (Permanently Unobtainable)",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Eviction",
+  "page": "Eviction",
+  "revision": {
+   "id": 443342,
+   "date": "2026-01-24"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/eviction.webp"
+ },
+ {
+  "id": "festive-bean",
+  "name": "Festive Bean",
+  "plural": "Festive Beans",
+  "aliases": [
+   "Fbean",
+   "Festive Beans"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "none",
+  "description": "Plants a Festive Sprout in the field you're standing in.",
+  "purchases": [],
+  "foundAt": "Very rare chance from Festive Gift, certain Ornament Presents, gift boxes and packs during Beesmas.",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Festive_Bean",
+  "page": "Festive Bean",
+  "revision": {
+   "id": 450481,
+   "date": "2026-12-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/festive-bean.webp"
+ },
+ {
+  "id": "festive-bee-egg",
+  "name": "Festive Bee Egg",
+  "plural": "Festive Bee Eggs",
+  "aliases": [
+   "Festive Bee Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "A generous bee who hands out random gifts to every player on your server!",
+  "purchases": [
+   {
+    "shop": "Ticket Tent",
+    "currency": "ticket",
+    "amount": 500,
+    "per": 1,
+    "page": "Ticket Tent"
+   }
+  ],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Festive_Bee_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/festive-bee-egg.webp"
+ },
+ {
+  "id": "festive-planter",
+  "name": "Festive Planter",
+  "plural": "Festive Planters",
+  "aliases": [
+   "Festive Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "none",
+  "description": "Grows in about 4 hours of playtime. Grants many rewards and x3 Nectar!",
+  "cap": 100,
+  "removed": true,
+  "purchases": [],
+  "foundAt": "Completing certain quests of npcs during beesmas 2021, Bee Bear's Catalog.",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Festive_Planter",
+  "page": "Festive Planter",
+  "revision": {
+   "id": 448368,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/festive-planter.webp"
+ },
+ {
+  "id": "festive-wreath",
+  "name": "Festive Wreath",
+  "plural": "Festive Wreaths",
+  "aliases": [
+   "Festive Wreaths"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Festive Wreath is a level 10 Beesmas beequip. It has an equip limit of one.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Festive_Wreath",
+  "page": "Festive Wreath",
+  "revision": {
+   "id": 448267,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/festive-wreath.webp"
+ },
+ {
+  "id": "field-dice",
+  "name": "Field Dice",
+  "plural": "Field Dice",
+  "aliases": [
+   "FD"
+  ],
+  "category": "dice",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Boosts a random field, granting +100% pollen for 15 minutes.",
+  "purchases": [],
+  "foundAt": "Black Bear's quests, mobs, certain codes, Memory Match, Brown Bear's quests, Meteors, Mondo Chick, Blender",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Field_Dice",
+  "page": "Field Dice",
+  "revision": {
+   "id": 448370,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/field-dice.webp"
+ },
+ {
+  "id": "fire-mask",
+  "name": "Fire Mask",
+  "plural": "Fire Mask",
+  "aliases": [],
+  "category": "mask",
+  "equipment": true,
+  "role": "final",
+  "description": "Ignite your mind to enhance your Red Bees.",
+  "stats": [
+   "x1.5 Red Pollen",
+   "+15% Instant Red Conversion",
+   "x1.5 Capacity",
+   "+50% Instant Flame Conversion",
+   "+15% Bee Attack",
+   "+35% Defense",
+   "+15% Bee Ability Rate",
+   "+Passive: Ignite"
+  ],
+  "purchases": [],
+  "foundAt": "Red HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Fire_Mask",
+  "page": "Fire Mask",
+  "revision": {
+   "id": 448371,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/fire-mask.webp"
+ },
+ {
+  "id": "flight-of-the-bumble-egg",
+  "name": "Flight of the Bumble Egg",
+  "plural": "Flight of the Bumble Egg",
+  "aliases": [
+   "Flight of the Bumble Bee Egg"
+  ],
+  "category": "other",
+  "equipment": false,
+  "role": "none",
+  "description": "The Flight of the Bumble Egg is a cosmetic hat that could have been obtained by completing the quest from Egg Hunt Info, which was available during the Egg Hunt 2019 event.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Flight_of_the_Bumble_Egg",
+  "page": "Flight of the Bumble Egg",
+  "revision": {
+   "id": 450439,
+   "date": "2026-11-25"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/flight-of-the-bumble-egg.webp"
+ },
+ {
+  "id": "gifted-diamond-egg",
+  "name": "Gifted Diamond Egg",
+  "plural": "Gifted Diamond Eggs",
+  "aliases": [
+   "Gifted Diamond Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "Hatches into a Gifted Legendary, or Mythic Bee.",
+  "purchases": [],
+  "foundAt": "Rare drop from Tunnel Bear, Stump Snail, and Coconut Crab. Reward for some Quests.",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Gifted_Diamond_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/gifted-diamond-egg.webp"
+ },
+ {
+  "id": "gifted-gold-egg",
+  "name": "Gifted Gold Egg",
+  "plural": "Gifted Gold Eggs",
+  "aliases": [
+   "Gifted Gold Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "Hatches into a Gifted Epic, Legendary, or Mythic Bee.",
+  "purchases": [],
+  "foundAt": "Rare drop from Tunnel Bear, Stump Snail, Coconut Crab, and Mantises. Reward for some Quests.",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Gifted_Gold_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/gifted-gold-egg.webp"
+ },
+ {
+  "id": "gifted-mythic-egg",
+  "name": "Gifted Mythic Egg",
+  "plural": "Gifted Mythic Eggs",
+  "aliases": [
+   "Gifted Mythic Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "Hatches into a Gifted Mythic Bee.",
+  "purchases": [],
+  "foundAt": "Reward for some Quests, bought from Bee Bear's Catalog during Beesmas.",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Gifted_Mythic_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/gifted-mythic-egg.webp"
+ },
+ {
+  "id": "gifted-silver-egg",
+  "name": "Gifted Silver Egg",
+  "plural": "Gifted Silver Eggs",
+  "aliases": [
+   "Gifted Silver Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "Hatches into a Gifted Rare, Epic, Legendary, or Mythic Bee.",
+  "purchases": [],
+  "foundAt": "Rare drop from Tunnel Bear, Stump Snail, Werewolves, and Scorpions. Reward for some Quests.",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Gifted_Silver_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/gifted-silver-egg.webp"
+ },
+ {
+  "id": "gingerbread-bear",
+  "name": "Gingerbread Bear",
+  "plural": "Gingerbread Bears",
+  "aliases": [
+   "Gingerbread Bears"
+  ],
+  "category": "currency",
+  "equipment": false,
+  "role": "none",
+  "description": "A cookie shaped like a bear! Gives 250 bond to the fed bee and has a 1% chance to turn that bee Gifted.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Gingerbread_Bear",
+  "page": "Gingerbread Bear",
+  "revision": {
+   "id": 449786,
+   "date": "2026-10-25"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/gingerbread-bear.webp"
+ },
+ {
+  "id": "glider",
+  "name": "Glider",
+  "plural": "Glider",
+  "aliases": [],
+  "category": "accessory",
+  "equipment": true,
+  "role": "none",
+  "description": "Floats much faster than the Parachute, allowing you to fly through the sky! Press jump while in the air to open.",
+  "purchases": [],
+  "foundAt": "Mountain Top Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Glider",
+  "page": "Glider",
+  "revision": {
+   "id": 448372,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/glider.webp"
+ },
+ {
+  "id": "glitched-drive",
+  "name": "Glitched Drive",
+  "plural": "Glitched Drives",
+  "aliases": [
+   "Glitched Drives"
+  ],
+  "category": "drive",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Grants the following boosts during a single round of Robo Bear's Challenge:",
+  "purchases": [],
+  "foundAt": "Robo Bear's Shop, Robo Bear Challenge",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Drives#Glitched_Drive",
+  "page": "Drives",
+  "revision": {
+   "id": 448358,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/glitched-drive.webp"
+ },
+ {
+  "id": "glitter",
+  "name": "Glitter",
+  "plural": "Glitter",
+  "aliases": [],
+  "category": "consumable",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Boosts the field you're standing in, granting +100% pollen for 15 minutes.",
+  "purchases": [],
+  "foundAt": "Blender, Memory Match, Spirit Bear's Quests, Meteors, Mobs, Fireflies, Planters",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Glitter",
+  "page": "Glitter",
+  "revision": {
+   "id": 448743,
+   "date": "2026-08-28"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/glitter.webp"
+ },
+ {
+  "id": "glue",
+  "name": "Glue",
+  "plural": "Glues",
+  "aliases": [
+   "Glues"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Grants x1.25 Bee Gather Pollen and Tools for 10 minutes.",
+  "purchases": [],
+  "foundAt": "Blender, Glue Dispenser, Memory Match, Mobs, Gummy Sprout, Planters",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Glue",
+  "page": "Glue",
+  "revision": {
+   "id": 449736,
+   "date": "2026-10-17"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/glue.webp"
+ },
+ {
+  "id": "gold-egg",
+  "name": "Gold Egg",
+  "plural": "Gold Eggs",
+  "aliases": [
+   "Golden Egg",
+   "Gold Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "raw",
+  "description": "Hatches into an Epic, Legendary, or Mythic Bee.",
+  "purchases": [
+   {
+    "shop": "Ticket Tent",
+    "currency": "ticket",
+    "amount": 100,
+    "per": 1,
+    "page": "Ticket Tent"
+   }
+  ],
+  "foundAt": "Ticket Tent, drops from certain mobs, certain quests, Epic Sprouts, Memory Match",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Gold_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/gold-egg.webp"
+ },
+ {
+  "id": "golden-gushers",
+  "name": "Golden Gushers",
+  "plural": "Golden Gushers",
+  "aliases": [],
+  "category": "sprinkler",
+  "equipment": true,
+  "role": "none",
+  "description": "Three gorgeous sprinklers with enormous range.",
+  "purchases": [],
+  "foundAt": "Badge Bearer's Guild",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Golden_Gushers",
+  "page": "Golden Gushers",
+  "revision": {
+   "id": 441763,
+   "date": "2026-01-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/golden-gushers.webp"
+ },
+ {
+  "id": "golden-rake",
+  "name": "Golden Rake",
+  "plural": "Golden Rake",
+  "aliases": [],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 149.33 pollen per second (238.93 with supercharged scoop). Every 5th scoop is supercharged to reach further and collect more.",
+  "purchases": [],
+  "foundAt": "Mountain Top Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Golden_Rake",
+  "page": "Golden Rake",
+  "revision": {
+   "id": 448250,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/golden-rake.webp"
+ },
+ {
+  "id": "gumdrops",
+  "name": "Gumdrops",
+  "plural": "Gumdrops",
+  "aliases": [
+   "Gumdrop",
+   "Gums"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Use while standing in a field to cover flowers in goo. Goo grants bonus honey.",
+  "purchases": [
+   {
+    "shop": "Gumdrop Shop",
+    "currency": "ticket",
+    "amount": 1,
+    "per": 3,
+    "note": "Sold in lots of 3, 30 and 300",
+    "page": "Gumdrop Shop"
+   }
+  ],
+  "foundAt": "Gumdrop Shop, Blender, Memory Match, Meteors, Mobs",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Gumdrops",
+  "page": "Gumdrops",
+  "revision": {
+   "id": 449096,
+   "date": "2026-09-07"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/gumdrops.webp"
+ },
+ {
+  "id": "gummy-bee-egg",
+  "name": "Gummy Bee Egg",
+  "plural": "Gummy Bee Eggs",
+  "aliases": [
+   "Gummy Bee Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "final",
+  "description": "Hatches into a Gummy Bee.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Gummy_Bee_Egg_Claim",
+  "page": "Gummy Bee Egg Claim",
+  "revision": {
+   "id": 451049,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/gummy-bee-egg.webp"
+ },
+ {
+  "id": "gummy-boots",
+  "name": "Gummy Boots",
+  "plural": "Gummy Boots",
+  "aliases": [],
+  "category": "boots",
+  "equipment": true,
+  "role": "final",
+  "description": "Squishy boots that leave a trail of Goo wherever you go.",
+  "stats": [
+   "+25% Goo",
+   "+20% Pollen",
+   "+50% Honey From Tokens",
+   "+3 Bee Attack",
+   "+9 Player Movespeed",
+   "+22 Jump Power",
+   "+16 Movement Collection",
+   "+Passive: Coconut Haste",
+   "+Passive: Goo Trail"
+  ],
+  "purchases": [],
+  "foundAt": "Gummy Bear's Lair",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Gummy_Boots",
+  "page": "Gummy Boots",
+  "revision": {
+   "id": 450231,
+   "date": "2026-11-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/gummy-boots.webp"
+ },
+ {
+  "id": "gummy-mask",
+  "name": "Gummy Mask",
+  "plural": "Gummy Mask",
+  "aliases": [
+   "GM"
+  ],
+  "category": "mask",
+  "equipment": true,
+  "role": "final",
+  "description": "The official mask of a Gummy Soldier.",
+  "stats": [
+   "+75% Goo",
+   "+10% Goo Conversion",
+   "x1.25 White Pollen",
+   "+25% Pollen",
+   "x1.5 Capacity",
+   "x1.5 White Field Capacity",
+   "+30% Defense",
+   "+20% Bee Ability Rate",
+   "+Passive: Coin Scatter (Needs Honey Mask)",
+   "+Passive: Gummy Morph"
+  ],
+  "purchases": [],
+  "foundAt": "Gummy Bear's Lair",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Gummy_Mask",
+  "page": "Gummy Mask",
+  "revision": {
+   "id": 450228,
+   "date": "2026-11-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/gummy-mask.webp"
+ },
+ {
+  "id": "gummyballer",
+  "name": "Gummyballer",
+  "plural": "Gummyballer",
+  "aliases": [
+   "GB",
+   "Baller",
+   "Gummy Baller"
+  ],
+  "category": "collector",
+  "equipment": true,
+  "role": "final",
+  "description": "Conjures up a delectable arsenal of gummy wrecking balls. Bombard Marks and Honey Tokens for massive gooey gains.",
+  "purchases": [],
+  "foundAt": "Gummy Bear's Lair",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Gummyballer",
+  "page": "Gummyballer",
+  "revision": {
+   "id": 449620,
+   "date": "2026-10-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/gummyballer.webp"
+ },
+ {
+  "id": "hard-wax",
+  "name": "Hard Wax",
+  "plural": "Hard Waxes",
+  "aliases": [
+   "HW",
+   "Hard Waxes"
+  ],
+  "category": "wax",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "A firm hunk of beeswax. Has a 60% chance to improve a bee's Beequip.",
+  "purchases": [],
+  "foundAt": "Rare Puffshrooms, Blender",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Hard_Wax",
+  "page": "Hard Wax",
+  "revision": {
+   "id": 450272,
+   "date": "2026-11-08"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/hard-wax.webp"
+ },
+ {
+  "id": "hasty-guard",
+  "name": "Hasty Guard",
+  "plural": "Hasty Guard",
+  "aliases": [],
+  "category": "guard",
+  "equipment": true,
+  "role": "final",
+  "description": "A right shoulder pad crafted by a Hasty Bee.",
+  "stats": [
+   "+15,000 Capacity",
+   "+1% Bee Movespeed",
+   "x1.1 Player Movespeed"
+  ],
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Hasty_Guard",
+  "page": "Hasty Guard",
+  "revision": {
+   "id": 441480,
+   "date": "2025-12-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/hasty-guard.webp"
+ },
+ {
+  "id": "heat-treated-planter",
+  "name": "Heat-Treated Planter",
+  "plural": "Heat-Treated Planters",
+  "aliases": [
+   "Heat",
+   "Heat Treated Planter",
+   "Heat-Treated Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "final",
+  "description": "Alone, grows in about 12 hours. Stores around 10 [sic] billion Pollen. Grants Red Extracts and Enzymes.",
+  "purchases": [],
+  "foundAt": "Red HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Heat-Treated_Planter",
+  "page": "Heat-Treated Planter",
+  "revision": {
+   "id": 450697,
+   "date": "2026-12-10"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/heat-treated-planter.webp"
+ },
+ {
+  "id": "helmet",
+  "name": "Helmet",
+  "plural": "Helmet",
+  "aliases": [],
+  "category": "mask",
+  "equipment": true,
+  "role": "final",
+  "description": "A hard hat that grants bonus pollen and helps prevent head injuries.",
+  "stats": [
+   "+10% Pollen",
+   "+25% Defense"
+  ],
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Helmet",
+  "page": "Helmet",
+  "revision": {
+   "id": 448385,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/helmet.webp"
+ },
+ {
+  "id": "hiking-boots",
+  "name": "Hiking Boots",
+  "plural": "Hiking Boots",
+  "aliases": [],
+  "category": "boots",
+  "equipment": true,
+  "role": "final",
+  "description": "A durable pair of boots helpful for traversing the mountain.",
+  "stats": [
+   "+5 Player Movespeed",
+   "+10 Jump Power",
+   "+6 Movement Collection",
+   "+1 Bee Attack"
+  ],
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Hiking_Boots",
+  "page": "Hiking Boots",
+  "revision": {
+   "id": 441483,
+   "date": "2025-12-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/hiking-boots.webp"
+ },
+ {
+  "id": "hive-slot",
+  "name": "Hive Slot",
+  "plural": "Hive Slot",
+  "aliases": [
+   "Slot"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "none",
+  "description": "Increases the capacity of your hive, allowing you to hatch an additional bee!",
+  "purchases": [],
+  "foundAt": "Mountain Top Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Hive_Slot",
+  "page": "Hive Slot",
+  "revision": {
+   "id": 450977,
+   "date": "2026-12-20"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/hive-slot.webp"
+ },
+ {
+  "id": "honey",
+  "name": "Honey",
+  "plural": "Honey",
+  "aliases": [],
+  "category": "currency",
+  "equipment": false,
+  "role": "none",
+  "description": "Honey is the main currency in Bee Swarm Simulator.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Honey",
+  "page": "Honey",
+  "revision": {
+   "id": 447106,
+   "date": "2026-05-06"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/honey.webp"
+ },
+ {
+  "id": "honey-dipper",
+  "name": "Honey Dipper",
+  "plural": "Honey Dipper",
+  "aliases": [
+   "Honey Dipper Pollen Collecter"
+  ],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 108.89 pollen per second.",
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Honey_Dipper",
+  "page": "Honey Dipper",
+  "revision": {
+   "id": 448244,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/honey-dipper.webp"
+ },
+ {
+  "id": "honey-mask",
+  "name": "Honey Mask",
+  "plural": "Honey Mask",
+  "aliases": [],
+  "category": "mask",
+  "equipment": true,
+  "role": "final",
+  "description": "This handsome mask is guaranteed to bring satisfaction into your life.",
+  "stats": [
+   "+25% Pollen",
+   "+25% Bee Gather Pollen",
+   "x1.25 Capacity",
+   "+50% Honey From Tokens",
+   "+80 Convert Amount",
+   "+30% Defense",
+   "+15% Bee Ability Rate",
+   "+Passive: Coin Scatter"
+  ],
+  "purchases": [],
+  "foundAt": "Badge Bearer's Guild",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Honey_Mask",
+  "page": "Honey Mask",
+  "revision": {
+   "id": 441485,
+   "date": "2025-12-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/honey-mask.webp"
+ },
+ {
+  "id": "honeycomb-belt",
+  "name": "Honeycomb Belt",
+  "plural": "Honeycomb Belt",
+  "aliases": [],
+  "category": "belt",
+  "equipment": true,
+  "role": "final",
+  "description": "A luxurious faux honeycomb you can wear as a belt to greatly enhance your pollen capacity.",
+  "stats": [
+   "+150,000 Capacity",
+   "+25% Capacity",
+   "+75 Convert Amount",
+   "+100% Loot Luck",
+   "+20% Buzz Bomb Pollen",
+   "+50% Honey From Tokens",
+   "+1 Colorless Bee Attack"
+  ],
+  "purchases": [],
+  "foundAt": "Badge Bearer's Guild",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Honeycomb_Belt",
+  "page": "Honeycomb Belt",
+  "revision": {
+   "id": 450370,
+   "date": "2026-11-21"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/honeycomb-belt.webp"
+ },
+ {
+  "id": "honeysuckle",
+  "name": "Honeysuckle",
+  "plural": "Honeysuckles",
+  "aliases": [
+   "Suckle",
+   "Honeysuckles"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "raw",
+  "description": "Automatically makes bees instantly convert some Pollen into Honey when your bag becomes full. (Cooldown 30s)",
+  "purchases": [],
+  "foundAt": "Samovar, Ladybugs, Planters, Winter Memory Match",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Honeysuckle",
+  "page": "Honeysuckle",
+  "revision": {
+   "id": 449672,
+   "date": "2026-10-10"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/honeysuckle.webp"
+ },
+ {
+  "id": "how-to-program-basic",
+  "name": "How to Program BASIC",
+  "plural": "How to Program BASIC",
+  "aliases": [],
+  "category": "other",
+  "equipment": false,
+  "role": "none",
+  "description": "The How to Program BASIC is a Roblox cosmetic hat that was previously obtainable by solving all the puzzles from The Computer.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/How_to_Program_BASIC",
+  "page": "How to Program BASIC",
+  "revision": {
+   "id": 450435,
+   "date": "2026-11-24"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/how-to-program-basic.webp"
+ },
+ {
+  "id": "hydroponic-planter",
+  "name": "Hydroponic Planter",
+  "plural": "Hydroponic Planters",
+  "aliases": [
+   "Hydro",
+   "Hydroponic Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "final",
+  "description": "Alone, grows in about 12 hours. Stores around 10 [sic] billion Pollen. Grants bonus Blue Extract and Oils.",
+  "purchases": [],
+  "foundAt": "Blue HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Hydroponic_Planter",
+  "page": "Hydroponic Planter",
+  "revision": {
+   "id": 449598,
+   "date": "2026-09-29"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/hydroponic-planter.webp"
+ },
+ {
+  "id": "icicles",
+  "name": "Icicles",
+  "plural": "Icicles",
+  "aliases": [
+   "Icicle",
+   "Iceicles"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "Icicles are a level 10 Beesmas beequip. They have an equip limit of two.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Icicles",
+  "page": "Icicles",
+  "revision": {
+   "id": 448269,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/icicles.webp"
+ },
+ {
+  "id": "invigorating-vial",
+  "name": "Invigorating Vial",
+  "plural": "Invigorating Vials",
+  "aliases": [
+   "Invigorating Vials"
+  ],
+  "category": "vial",
+  "equipment": false,
+  "role": "raw",
+  "description": "Grants 4 hours of Invigorating Nectar. (Boosts: Red Pollen, Convert Rate, Bee Attack.)",
+  "cap": 10,
+  "purchases": [],
+  "foundAt": "Dapper Bear's quests, Nectar Condenser",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Invigorating_Vial",
+  "page": "Invigorating Vial",
+  "revision": {
+   "id": 450444,
+   "date": "2026-11-25"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/invigorating-vial.webp"
+ },
+ {
+  "id": "jar",
+  "name": "Jar",
+  "plural": "Jar",
+  "aliases": [
+   "Jar Bag"
+  ],
+  "category": "container",
+  "equipment": true,
+  "role": "none",
+  "description": "A durable plastic jar. Holds over twice as much as the Pouch!",
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Jar",
+  "page": "Jar",
+  "revision": {
+   "id": 448197,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/jar.webp"
+ },
+ {
+  "id": "jelly-beans",
+  "name": "Jelly Beans",
+  "plural": "Jelly Beans",
+  "aliases": [
+   "JB",
+   "Jelly Bean"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "raw",
+  "description": "Scatters various buff-granting beans on nearby flowers. Works best when shared.",
+  "cap": 100,
+  "purchases": [],
+  "foundAt": "Bears' Quests, Ant Challenge, Memory Match, Cub Buddy gifts, Planters",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Jelly_Beans",
+  "page": "Jelly Beans",
+  "revision": {
+   "id": 444707,
+   "date": "2026-02-26"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/jelly-beans.webp"
+ },
+ {
+  "id": "kazoo",
+  "name": "Kazoo",
+  "plural": "Kazoos",
+  "aliases": [
+   "Kazoos"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Kazoo is a level 9 Beequip. It has an equip limit of one.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Kazoo",
+  "page": "Kazoo",
+  "revision": {
+   "id": 446620,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/kazoo.webp"
+ },
+ {
+  "id": "king-beetle-amulet",
+  "name": "King Beetle Amulet",
+  "plural": "King Beetle Amulet",
+  "aliases": [],
+  "category": "amulet",
+  "equipment": true,
+  "role": "none",
+  "description": "The King Beetle Amulet is an amulet with a one in seven (or 14.287%) chance of dropping upon defeating the King Beetle (Loot Luck does not affect the probability or stats).",
+  "purchases": [],
+  "foundAt": "King Beetle",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/King_Beetle_Amulet",
+  "page": "King Beetle Amulet",
+  "revision": {
+   "id": 445120,
+   "date": "2026-03-07"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/king-beetle-amulet.webp"
+ },
+ {
+  "id": "lei",
+  "name": "Lei",
+  "plural": "Leis",
+  "aliases": [
+   "Leis"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Lei is a level 14 Beequip. It has an equip limit of one.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Lei",
+  "page": "Lei",
+  "revision": {
+   "id": 446621,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/lei.webp"
+ },
+ {
+  "id": "loaded-dice",
+  "name": "Loaded Dice",
+  "plural": "Loaded Dice",
+  "aliases": [
+   "LD"
+  ],
+  "category": "dice",
+  "equipment": false,
+  "role": "final",
+  "description": "Boosts 3 random fields with 300% pollen for 15 minutes. A bit biased towards the field you're in...",
+  "cap": 25,
+  "purchases": [],
+  "foundAt": "Werewolf, Tunnel Bear, Blender, Puffshrooms",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Loaded_Dice",
+  "page": "Loaded Dice",
+  "revision": {
+   "id": 449516,
+   "date": "2026-09-14"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/loaded-dice.webp"
+ },
+ {
+  "id": "looker-guard",
+  "name": "Looker Guard",
+  "plural": "Looker Guard",
+  "aliases": [],
+  "category": "guard",
+  "equipment": true,
+  "role": "final",
+  "description": "A left shoulder pad crafted by a Looker Bee.",
+  "stats": [
+   "+15,000 Capacity",
+   "+1% Critical Chance",
+   "+25% Critical Power"
+  ],
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Looker_Guard",
+  "page": "Looker Guard",
+  "revision": {
+   "id": 441498,
+   "date": "2025-12-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/looker-guard.webp"
+ },
+ {
+  "id": "lump-of-coal",
+  "name": "Lump Of Coal",
+  "plural": "Lumps Of Coal",
+  "aliases": [
+   "Lumps Of Coal"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Lump Of Coal is a level 13 Beesmas beequip. It has an equip limit of three.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Lump_Of_Coal",
+  "page": "Lump Of Coal",
+  "revision": {
+   "id": 448270,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/lump-of-coal.webp"
+ },
+ {
+  "id": "magic-bean",
+  "name": "Magic Bean",
+  "plural": "Magic Beans",
+  "aliases": [
+   "MB",
+   "Bean",
+   "Magic Beans"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "raw",
+  "description": "Plants a random Sprout in the field you're in",
+  "purchases": [
+   {
+    "shop": "Magic Bean Shop",
+    "currency": "ticket",
+    "amount": 20,
+    "per": 1,
+    "page": "Magic Bean Shop"
+   }
+  ],
+  "foundAt": "Magic Bean Shop, Robux Shop, Memory Match",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Magic_Bean",
+  "page": "Magic Bean",
+  "revision": {
+   "id": 449529,
+   "date": "2026-09-17"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/magic-bean.webp"
+ },
+ {
+  "id": "magnet",
+  "name": "Magnet",
+  "plural": "Magnet",
+  "aliases": [],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 18 pollen per second.",
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Magnet",
+  "page": "Magnet",
+  "revision": {
+   "id": 448458,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/magnet.webp"
+ },
+ {
+  "id": "marshmallow-bee",
+  "name": "Marshmallow Bee",
+  "plural": "Marshmallow Bees",
+  "aliases": [
+   "Marshmallow Bees"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "none",
+  "description": "+50% White Pollen, +50% Capacity, and +250% Convert Rate for 30 minutes.",
+  "cap": 25,
+  "purchases": [],
+  "foundAt": "Bears' Quests during the Egg Hunt 2019 event (Currently unobtainable), Mondo Chick, Codes",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Marshmallow_Bee",
+  "page": "Marshmallow Bee",
+  "revision": {
+   "id": 450484,
+   "date": "2026-12-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/marshmallow-bee.webp"
+ },
+ {
+  "id": "mega-jug",
+  "name": "Mega-Jug",
+  "plural": "Mega-Jug",
+  "aliases": [
+   "Mega-Jug Bag"
+  ],
+  "category": "container",
+  "equipment": true,
+  "role": "none",
+  "description": "A humongous jug!",
+  "stats": [
+   "+40% Convert Rate"
+  ],
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Mega-Jug",
+  "page": "Mega-Jug",
+  "revision": {
+   "id": 448200,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/mega-jug.webp"
+ },
+ {
+  "id": "micro-converter",
+  "name": "Micro-Converter",
+  "plural": "Micro-Converters",
+  "aliases": [
+   "MC",
+   "Micro",
+   "Micro Converter",
+   "Micro-Converters"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "raw",
+  "description": "Instantly converts all Pollen in your bag to Honey.",
+  "cap": 15,
+  "purchases": [],
+  "foundAt": "Quests, Mobs, Memory Match, certain codes, Mondo Chick",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Micro-Converter",
+  "page": "Micro-Converter",
+  "revision": {
+   "id": 448401,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/micro-converter.webp"
+ },
+ {
+  "id": "mondo-bbm-mask",
+  "name": "Mondo B.B.M. Mask",
+  "plural": "Mondo B.B.M. Mask",
+  "aliases": [
+   "Mondo Bubble Bee Man Mask",
+   "Mondo BBM Mask"
+  ],
+  "category": "mask",
+  "equipment": true,
+  "role": "none",
+  "description": "The Mondo B.B.M. Mask is a mask that is the bigger version of the B.B.M.",
+  "stats": [
+   "+250,000 Capacity",
+   "+50 Convert Amount",
+   "+100% Honey From Tokens",
+   "+1 Bee Attack"
+  ],
+  "removed": true,
+  "purchases": [],
+  "foundAt": "Bubble Bee Man",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Mondo_B.B.M._Mask",
+  "page": "Mondo B.B.M. Mask",
+  "revision": {
+   "id": 448403,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/mondo-bbm-mask.webp"
+ },
+ {
+  "id": "mondo-belt-bag",
+  "name": "Mondo Belt Bag",
+  "plural": "Mondo Belt Bag",
+  "aliases": [],
+  "category": "belt",
+  "equipment": true,
+  "role": "final",
+  "description": "A highly-embelished [sic] Belt Bag imported from a far away land.",
+  "stats": [
+   "+100,000 Capacity",
+   "+50 Convert Amount",
+   "+75% Loot Luck"
+  ],
+  "purchases": [],
+  "foundAt": "Mountain Top Shop or Sun Bear",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Mondo_Belt_Bag",
+  "page": "Mondo Belt Bag",
+  "revision": {
+   "id": 448219,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/mondo-belt-bag.webp"
+ },
+ {
+  "id": "moon-amulet",
+  "name": "Moon Amulet",
+  "plural": "Moon Amulet",
+  "aliases": [],
+  "category": "amulet",
+  "equipment": true,
+  "role": "final",
+  "description": "The Moon Amulet is an amulet created by spending 100 Moon Charms at the Moon Amulet Generator. This amulet gives a few buffs and allows the player to walk on the moon-shaped platforms (located at the back of Dapper Bear's Shop, in the Diamond Room, and at the 30 Bee Zone Obby) at night.",
+  "purchases": [],
+  "foundAt": "Moon Amulet Generator",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Moon_Amulet",
+  "page": "Moon Amulet",
+  "revision": {
+   "id": 448726,
+   "date": "2026-08-26"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/moon-amulet.webp"
+ },
+ {
+  "id": "moon-charm",
+  "name": "Moon Charm",
+  "plural": "Moon Charms",
+  "aliases": [
+   "Charm",
+   "Moon Charms"
+  ],
+  "category": "treat",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Increases your bond with a bee by 250.",
+  "purchases": [],
+  "foundAt": "Blender, mobs, Memory Match, Moon Sprouts, Meteors, Fireflies",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Moon_Charm",
+  "page": "Moon Charm",
+  "revision": {
+   "id": 449649,
+   "date": "2026-10-07"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/moon-charm.webp"
+ },
+ {
+  "id": "motivating-vial",
+  "name": "Motivating Vial",
+  "plural": "Motivating Vials",
+  "aliases": [
+   "Motivating Vials"
+  ],
+  "category": "vial",
+  "equipment": false,
+  "role": "raw",
+  "description": "Grants 4 hours of Motivating Nectar. (Boosts: Blue Pollen, Convert Rate, Bee Ability Rate)",
+  "cap": 10,
+  "purchases": [],
+  "foundAt": "Dapper Bear's quests, Nectar Condenser",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Motivating_Vial",
+  "page": "Motivating Vial",
+  "revision": {
+   "id": 443603,
+   "date": "2026-01-29"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/motivating-vial.webp"
+ },
+ {
+  "id": "mythic-egg",
+  "name": "Mythic Egg",
+  "plural": "Mythic Eggs",
+  "aliases": [
+   "Mythic Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "Always hatches into a Mythic Bee.",
+  "purchases": [
+   {
+    "shop": "Ticket Tent",
+    "currency": "ticket",
+    "amount": 2500,
+    "per": 1,
+    "page": "Ticket Tent"
+   }
+  ],
+  "foundAt": "Ticket Tent, Mythic Meteor Showers, drops from certain bosses, certain quests, Ornament Presents",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Mythic_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/mythic-egg.webp"
+ },
+ {
+  "id": "nectar-shower-vial",
+  "name": "Nectar Shower Vial",
+  "plural": "Nectar Shower Vials",
+  "aliases": [
+   "Nectar Shower Vials"
+  ],
+  "category": "vial",
+  "equipment": false,
+  "role": "none",
+  "description": "Grants 4 hours of all Nectar types to every player in the server!",
+  "cap": 10,
+  "purchases": [],
+  "foundAt": "Purchasing the Royal Winter Wonder Haul pack from the Robux Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Nectar_Shower_Vial",
+  "page": "Nectar Shower Vial",
+  "revision": {
+   "id": 444880,
+   "date": "2026-03-03"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/nectar-shower-vial.webp"
+ },
+ {
+  "id": "nectar-tester",
+  "name": "Nectar Tester",
+  "plural": "Nectar Testers",
+  "aliases": [
+   "Nectar Testers"
+  ],
+  "category": "vial",
+  "equipment": false,
+  "role": "none",
+  "description": "This test item grants 24 hours of all Nectars.",
+  "removed": true,
+  "purchases": [],
+  "foundAt": "A reward for completing Bubble Bee Man's \"BBM's Naughty List\" during Beesmas 2024.",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Nectar_Tester",
+  "page": "Nectar Tester",
+  "revision": {
+   "id": 440638,
+   "date": "2025-12-27"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/nectar-tester.webp"
+ },
+ {
+  "id": "neonberry",
+  "name": "Neonberry",
+  "plural": "Neonberries",
+  "aliases": [
+   "Neon",
+   "Neonberries"
+  ],
+  "category": "treat",
+  "equipment": false,
+  "role": "raw",
+  "description": "Increases bond with a bee by 500 and makes it Radioactive for a while.",
+  "purchases": [],
+  "foundAt": "Drops from certain mobs, certain quests, certain codes, Meteors, Specific Planters (Pesticide)",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Neonberry",
+  "page": "Neonberry",
+  "revision": {
+   "id": 450322,
+   "date": "2026-11-15"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/neonberry.webp"
+ },
+ {
+  "id": "night-bell",
+  "name": "Night Bell",
+  "plural": "Night Bells",
+  "aliases": [
+   "Night Bells"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "none",
+  "description": "Summons nighttime. A Moon Sprout and a Vicious Bee are guaranteed to appear.",
+  "purchases": [],
+  "foundAt": "Robux Shop, Mobs, Memory Match, Wind Shrine Badge reward",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Night_Bell",
+  "page": "Night Bell",
+  "revision": {
+   "id": 448564,
+   "date": "2026-07-27"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/night-bell.webp"
+ },
+ {
+  "id": "oil",
+  "name": "Oil",
+  "plural": "Oils",
+  "aliases": [
+   "Oils"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Grants x1.2 Bee and Player Movespeed for 10 minutes",
+  "purchases": [],
+  "foundAt": "Blender, Memory Match, Mobs, Sprouts",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Oil",
+  "page": "Oil",
+  "revision": {
+   "id": 444120,
+   "date": "2026-02-09"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/oil.webp"
+ },
+ {
+  "id": "paper-angel",
+  "name": "Paper Angel",
+  "plural": "Paper Angels",
+  "aliases": [
+   "Paper Angels"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Paper Angel is a level 8 Beesmas beequip. It has an equip limit of two.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Paper_Angel",
+  "page": "Paper Angel",
+  "revision": {
+   "id": 448271,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/paper-angel.webp"
+ },
+ {
+  "id": "paper-planter",
+  "name": "Paper Planter",
+  "plural": "Paper Planters",
+  "aliases": [
+   "Paper Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "final",
+  "description": "A biodegradable pot that grows in about 1hr. Harvest to collect pollen, items, and Nectar boosts!",
+  "cap": 100,
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Paper_Planter",
+  "page": "Paper Planter",
+  "revision": {
+   "id": 445484,
+   "date": "2026-03-17"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/paper-planter.webp"
+ },
+ {
+  "id": "paperclip",
+  "name": "Paperclip",
+  "plural": "Paperclips",
+  "aliases": [
+   "Paperclips"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Paperclip is a level 7 Beequip. It has an equip limit of two.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Paperclip",
+  "page": "Paperclip",
+  "revision": {
+   "id": 446622,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/paperclip.webp"
+ },
+ {
+  "id": "parachute",
+  "name": "Parachute",
+  "plural": "Parachute",
+  "aliases": [],
+  "category": "accessory",
+  "equipment": true,
+  "role": "none",
+  "description": "A parachute you can use to glide down the mountain and reach new places! Press jump while in the air to open.",
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Parachute",
+  "page": "Parachute",
+  "revision": {
+   "id": 422122,
+   "date": "2024-10-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/parachute.webp"
+ },
+ {
+  "id": "peppermint-antennas",
+  "name": "Peppermint Antennas",
+  "plural": "Peppermint Antennas",
+  "aliases": [],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Peppermint Antennas are a level 7 Beesmas beequip. They have an equip limit of three.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Peppermint_Antennas",
+  "page": "Peppermint Antennas",
+  "revision": {
+   "id": 448272,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/peppermint-antennas.webp"
+ },
+ {
+  "id": "pesticide-planter",
+  "name": "Pesticide Planter",
+  "plural": "Pesticide Planters",
+  "aliases": [
+   "Pesticide Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "final",
+  "description": "Alone, grows in about 10 hours (Playtime). Stores around 200m Pollen. Grants bonus Bitterberries and Neonberries.",
+  "purchases": [],
+  "foundAt": "Dapper Bear's Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Pesticide_Planter",
+  "page": "Pesticide Planter",
+  "revision": {
+   "id": 450703,
+   "date": "2026-12-10"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/pesticide-planter.webp"
+ },
+ {
+  "id": "petal-belt",
+  "name": "Petal Belt",
+  "plural": "Petal Belt",
+  "aliases": [],
+  "category": "belt",
+  "equipment": true,
+  "role": "final",
+  "description": "Drape these petals about your waist to harness unlimited flower power.",
+  "stats": [
+   "+250,000 Capacity",
+   "+50% Capacity",
+   "+100 Convert Amount",
+   "+101% Loot Luck",
+   "+75% Honey From Tokens",
+   "+30% Buzz Bomb Pollen",
+   "+1 Colorless Bee Attack",
+   "+Passive: Petal Storm"
+  ],
+  "purchases": [],
+  "foundAt": "Petal Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Petal_Belt",
+  "page": "Petal Belt",
+  "revision": {
+   "id": 450369,
+   "date": "2026-11-21"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/petal-belt.webp"
+ },
+ {
+  "id": "petal-planter",
+  "name": "Petal Planter",
+  "plural": "Petal Planters",
+  "aliases": [
+   "Petal Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "final",
+  "description": "Alone, grows in about 14 hours. Stores around 100 billion Pollen. Grants bonus Jelly Beans, Field Dice, and Glitter.",
+  "purchases": [],
+  "foundAt": "Petal Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Petal_Planter",
+  "page": "Petal Planter",
+  "revision": {
+   "id": 451072,
+   "date": "2026-12-23"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/petal-planter.webp"
+ },
+ {
+  "id": "petal-wand",
+  "name": "Petal Wand",
+  "plural": "Petal Wand",
+  "aliases": [
+   "PW"
+  ],
+  "category": "collector",
+  "equipment": true,
+  "role": "final",
+  "description": "Collects 528.57 pollen per second. Every 3rd swing fires a Petal Shuriken that causes bees to instantly convert pollen to honey.",
+  "purchases": [],
+  "foundAt": "Petal Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Petal_Wand",
+  "page": "Petal Wand",
+  "revision": {
+   "id": 450368,
+   "date": "2026-11-21"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/petal-wand.webp"
+ },
+ {
+  "id": "photon-bee-egg",
+  "name": "Photon Bee Egg",
+  "plural": "Photon Bee Eggs",
+  "aliases": [
+   "Photon Bee Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "An entity made of pure light! Fires beams from the sky to collect massive amounts of pollen at once.",
+  "purchases": [
+   {
+    "shop": "Ticket Tent",
+    "currency": "ticket",
+    "amount": 500,
+    "per": 1,
+    "page": "Ticket Tent"
+   }
+  ],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Photon_Bee_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/photon-bee-egg.webp"
+ },
+ {
+  "id": "pineapple",
+  "name": "Pineapple",
+  "plural": "Pineapples",
+  "aliases": [
+   "Pine",
+   "Pineapples"
+  ],
+  "category": "treat",
+  "equipment": false,
+  "role": "raw",
+  "description": "Increases your bond with a bee by 25.",
+  "purchases": [],
+  "foundAt": "Mobs, the Treat Dispenser, Memory Match, Sprouts, certain codes",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Pineapple",
+  "page": "Pineapple",
+  "revision": {
+   "id": 449525,
+   "date": "2026-09-15"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/pineapple.webp"
+ },
+ {
+  "id": "pinecone",
+  "name": "Pinecone",
+  "plural": "Pinecones",
+  "aliases": [
+   "Pinecones"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Pinecone is a level 9 Beesmas beequip. It has an equip limit of two.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Pinecone",
+  "page": "Pinecone",
+  "revision": {
+   "id": 448273,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/pinecone.webp"
+ },
+ {
+  "id": "pink-balloon",
+  "name": "Pink Balloon",
+  "plural": "Pink Balloons",
+  "aliases": [
+   "Pink Balloons"
+  ],
+  "category": "balloon",
+  "equipment": false,
+  "role": "none",
+  "description": "Floats on the field for 3 minutes, storing and doubling pollen you collect beneath it. Then it floats to your hive!",
+  "cap": 25,
+  "purchases": [],
+  "foundAt": "Retro Swarm Challenge, Mobs",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Pink_Balloon",
+  "page": "Pink Balloon",
+  "revision": {
+   "id": 443907,
+   "date": "2026-02-03"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/pink-balloon.webp"
+ },
+ {
+  "id": "pink-eraser",
+  "name": "Pink Eraser",
+  "plural": "Pink Erasers",
+  "aliases": [
+   "Pink Erasers"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Pink Eraser is a level 12 Beequip. It has an equip limit of one and has no color requirement.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Pink_Eraser",
+  "page": "Pink Eraser",
+  "revision": {
+   "id": 446623,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/pink-eraser.webp"
+ },
+ {
+  "id": "pink-shades",
+  "name": "Pink Shades",
+  "plural": "Pink Shades",
+  "aliases": [],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "Pink Shades are a level 10 Beequip. It has an equip limit of one.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Pink_Shades",
+  "page": "Pink Shades",
+  "revision": {
+   "id": 446967,
+   "date": "2026-04-25"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/pink-shades.webp"
+ },
+ {
+  "id": "plastic-egg",
+  "name": "Plastic Egg",
+  "plural": "Plastic Eggs",
+  "aliases": [
+   "Plastic Eggs"
+  ],
+  "category": "other",
+  "equipment": false,
+  "role": "none",
+  "description": "Turn in 3 to Brown Bear for a prize!",
+  "cap": 3,
+  "removed": true,
+  "purchases": [],
+  "foundAt": "Around the Starter Zone (Currently unobtainable)",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Plastic_Egg",
+  "page": "Plastic Egg",
+  "revision": {
+   "id": 448419,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/plastic-egg.webp"
+ },
+ {
+  "id": "plastic-planter",
+  "name": "Plastic Planter",
+  "plural": "Plastic Planters",
+  "aliases": [
+   "Plastic Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "final",
+  "description": "Grows in about 2 hours. Harvest to collect pollen, items, and Nectar boosts!",
+  "purchases": [],
+  "foundAt": "Dapper Bear's Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Plastic_Planter",
+  "page": "Plastic Planter",
+  "revision": {
+   "id": 449556,
+   "date": "2026-09-20"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/plastic-planter.webp"
+ },
+ {
+  "id": "poinsettia",
+  "name": "Poinsettia",
+  "plural": "Poinsettias",
+  "aliases": [
+   "Poinsettias"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Poinsettia is a level 6 Beesmas beequip. It has an equip limit of two.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Poinsettia",
+  "page": "Poinsettia",
+  "revision": {
+   "id": 448274,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/poinsettia.webp"
+ },
+ {
+  "id": "porcelain-dipper",
+  "name": "Porcelain Dipper",
+  "plural": "Porcelain Dipper",
+  "aliases": [
+   "PD",
+   "Porc Dipper"
+  ],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 324 pollen per second from white flowers and 216 from blue and red flowers. Every 10th scoop summons a pillar of light that collects massive pollen.",
+  "purchases": [],
+  "foundAt": "Mountain Top Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Porcelain_Dipper",
+  "page": "Porcelain Dipper",
+  "revision": {
+   "id": 448422,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/porcelain-dipper.webp"
+ },
+ {
+  "id": "porcelain-port-o-hive",
+  "name": "Porcelain Port-O-Hive",
+  "plural": "Porcelain Port-O-Hive",
+  "aliases": [
+   "Porc",
+   "PPOH"
+  ],
+  "category": "container",
+  "equipment": true,
+  "role": "final",
+  "description": "A rare and precious Port-O-Hive that boosts white pollen.",
+  "stats": [
+   "+250% Convert Rate",
+   "x1.25 Convert Rate at Hive",
+   "+10% Instant Conversion",
+   "+50% White Pollen"
+  ],
+  "purchases": [],
+  "foundAt": "Mountain Top Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Porcelain_Port-O-Hive",
+  "page": "Porcelain Port-O-Hive",
+  "revision": {
+   "id": 448423,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/porcelain-port-o-hive.webp"
+ },
+ {
+  "id": "port-o-hive",
+  "name": "Port-O-Hive",
+  "plural": "Port-O-Hive",
+  "aliases": [
+   "POH",
+   "Port-O-Hive Bag"
+  ],
+  "category": "container",
+  "equipment": true,
+  "role": "none",
+  "description": "A miniature hive you can wear on your back! Instantly converts some pollen to honey.",
+  "stats": [
+   "+100% Convert Rate",
+   "+5% Instant Conversion"
+  ],
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Port-O-Hive",
+  "page": "Port-O-Hive",
+  "revision": {
+   "id": 448203,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/port-o-hive.webp"
+ },
+ {
+  "id": "pouch",
+  "name": "Pouch",
+  "plural": "Pouch",
+  "aliases": [
+   "Pouch Bag"
+  ],
+  "category": "container",
+  "equipment": true,
+  "role": "none",
+  "description": "A small bag.",
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Pouch",
+  "page": "Pouch",
+  "revision": {
+   "id": 448237,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/pouch.webp"
+ },
+ {
+  "id": "present",
+  "name": "Present",
+  "plural": "Presents",
+  "aliases": [
+   "Presents"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "none",
+  "description": "A festively wrapped gift. Exchange it with an NPC for prizes!",
+  "removed": true,
+  "purchases": [],
+  "foundAt": "Bee Bear quests and other varied ways during the Beesmas event (Currently obtainable)",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Present",
+  "page": "Present",
+  "revision": {
+   "id": 450959,
+   "date": "2026-12-20"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/present.webp"
+ },
+ {
+  "id": "propeller-hat",
+  "name": "Propeller Hat",
+  "plural": "Propeller Hat",
+  "aliases": [],
+  "category": "mask",
+  "equipment": true,
+  "role": "final",
+  "description": "A playful hat that keeps the sun out of your eyes.",
+  "stats": [
+   "+15% Pollen",
+   "+5% Bee Ability Rate",
+   "+10% Defense",
+   "+10 Jump Power"
+  ],
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Propeller_Hat",
+  "page": "Propeller Hat",
+  "revision": {
+   "id": 441539,
+   "date": "2025-12-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/propeller-hat.webp"
+ },
+ {
+  "id": "pulsar",
+  "name": "Pulsar",
+  "plural": "Pulsar",
+  "aliases": [],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 58 pollen per second.",
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Pulsar",
+  "page": "Pulsar",
+  "revision": {
+   "id": 448460,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/pulsar.webp"
+ },
+ {
+  "id": "puppy-bee-egg",
+  "name": "Puppy Bee Egg",
+  "plural": "Puppy Bee Eggs",
+  "aliases": [
+   "Puppy Bee Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "This bee loves to play! Throw it's [sic] tennis ball around to collect pollen! Keep the ball going to win Treats!",
+  "purchases": [
+   {
+    "shop": "Ticket Tent",
+    "currency": "ticket",
+    "amount": 500,
+    "per": 1,
+    "page": "Ticket Tent"
+   }
+  ],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Puppy_Bee_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/puppy-bee-egg.webp"
+ },
+ {
+  "id": "purple-potion",
+  "name": "Purple Potion",
+  "plural": "Purple Potions",
+  "aliases": [
+   "PP",
+   "Potion",
+   "Purple Potions"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Grants x1.25 Capacity and the improved boosts of Red and Blue Extracts and Glue for 15 minutes.",
+  "purchases": [],
+  "foundAt": "Blender, Black Bear's \"Mountain Mix\" quest, Tunnel Bear, King Beetle, Mythic Meteors",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Purple_Potion",
+  "page": "Purple Potion",
+  "revision": {
+   "id": 449517,
+   "date": "2026-09-14"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/purple-potion.webp"
+ },
+ {
+  "id": "rake",
+  "name": "Rake",
+  "plural": "Rake",
+  "aliases": [],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 8 pollen per second.",
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Rake",
+  "page": "Rake",
+  "revision": {
+   "id": 448238,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/rake.webp"
+ },
+ {
+  "id": "red-balloon",
+  "name": "Red Balloon",
+  "plural": "Red Balloons",
+  "aliases": [
+   "Red Balloons"
+  ],
+  "category": "balloon",
+  "equipment": false,
+  "role": "none",
+  "description": "Floats over the field for 3 minutes. Stores up to 5x your capacity and works best with Red flowers.",
+  "cap": 25,
+  "purchases": [],
+  "foundAt": "Scorpion (Exceptionally Rare), Dapper Bear's quests, Sticker-Seeker Quest Machine",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Red_Balloon",
+  "page": "Red Balloon",
+  "revision": {
+   "id": 448426,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/red-balloon.webp"
+ },
+ {
+  "id": "red-clay-planter",
+  "name": "Red Clay Planter",
+  "plural": "Red Clay Planters",
+  "aliases": [
+   "Red Clay Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "final",
+  "description": "Alone, grows in about 6 hours. Stores around 3 million Pollen. Grants bonus Red Extract and Waxes",
+  "purchases": [],
+  "foundAt": "Red HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Red_Clay_Planter",
+  "page": "Red Clay Planter",
+  "revision": {
+   "id": 448843,
+   "date": "2026-09-06"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/red-clay-planter.webp"
+ },
+ {
+  "id": "red-drive",
+  "name": "Red Drive",
+  "plural": "Red Drives",
+  "aliases": [
+   "Red Drives"
+  ],
+  "category": "drive",
+  "equipment": false,
+  "role": "raw",
+  "description": "Grants the following boosts during a single round of Robo Bear's Challenge:",
+  "purchases": [],
+  "foundAt": "Robo Bear's Shop, Robo Bear Challenge",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Drives#Red_Drive",
+  "page": "Drives",
+  "revision": {
+   "id": 448358,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/red-drive.webp"
+ },
+ {
+  "id": "red-extract",
+  "name": "Red Extract",
+  "plural": "Red Extracts",
+  "aliases": [
+   "RE",
+   "Red Ext",
+   "Red Extracts"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Grants x1.25 Red Pollen for 10 minutes.",
+  "purchases": [],
+  "foundAt": "Blender, Memory Match, Gifted Riley Bee's quests, Ladybug (rare), Planters",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Red_Extract",
+  "page": "Red Extract",
+  "revision": {
+   "id": 449631,
+   "date": "2026-10-02"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/red-extract.webp"
+ },
+ {
+  "id": "red-guard",
+  "name": "Red Guard",
+  "plural": "Red Guard",
+  "aliases": [],
+  "category": "guard",
+  "equipment": true,
+  "role": "final",
+  "description": "A durable pad worn on the left shoulder of Red Beekeepers.",
+  "stats": [
+   "+25,000 Capacity",
+   "+15% Red Pollen",
+   "+5% Defense",
+   "+1 Red Bee Attack"
+  ],
+  "purchases": [],
+  "foundAt": "Red HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Red_Guard",
+  "page": "Red Guard",
+  "revision": {
+   "id": 441545,
+   "date": "2025-12-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/red-guard.webp"
+ },
+ {
+  "id": "red-port-o-hive",
+  "name": "Red Port-O-Hive",
+  "plural": "Red Port-O-Hive",
+  "aliases": [
+   "RPOH"
+  ],
+  "category": "container",
+  "equipment": true,
+  "role": "final",
+  "description": "A Port-O-Hive dipped in shiney [sic] red paint.",
+  "stats": [
+   "+150% Convert Rate",
+   "+10% Red Bee Convert Rate",
+   "+10% Instant Red Conversion",
+   "+10% Red Pollen"
+  ],
+  "purchases": [],
+  "foundAt": "Red HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Red_Port-O-Hive",
+  "page": "Red Port-O-Hive",
+  "revision": {
+   "id": 448206,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/red-port-o-hive.webp"
+ },
+ {
+  "id": "refreshing-vial",
+  "name": "Refreshing Vial",
+  "plural": "Refreshing Vials",
+  "aliases": [
+   "Refreshing Vials"
+  ],
+  "category": "vial",
+  "equipment": false,
+  "role": "raw",
+  "description": "Grants 4 hours of Refreshing Nectar. (Boosts: Red Pollen, Blue Convert Rate, Bee Ability Pollen)",
+  "cap": 10,
+  "purchases": [],
+  "foundAt": "Dapper Bear's quests, Nectar Condenser",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Refreshing_Vial",
+  "page": "Refreshing Vial",
+  "revision": {
+   "id": 448804,
+   "date": "2026-09-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/refreshing-vial.webp"
+ },
+ {
+  "id": "reindeer-antlers",
+  "name": "Reindeer Antlers",
+  "plural": "Reindeer Antlers",
+  "aliases": [],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Reindeer Antlers is a level 8 Beesmas beequip. It has an equip limit of one.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Reindeer_Antlers",
+  "page": "Reindeer Antlers",
+  "revision": {
+   "id": 448275,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/reindeer-antlers.webp"
+ },
+ {
+  "id": "riley-guard",
+  "name": "Riley Guard",
+  "plural": "Riley Guard",
+  "aliases": [],
+  "category": "guard",
+  "equipment": true,
+  "role": "final",
+  "description": "A piece of armor forged by the leader of Red Bees!",
+  "stats": [
+   "+150,000 Capacity",
+   "+35% Red Pollen",
+   "+10% Defense",
+   "+8% Critical Chance",
+   "+2 Red Bee Attack"
+  ],
+  "purchases": [],
+  "foundAt": "Red HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Riley_Guard",
+  "page": "Riley Guard",
+  "revision": {
+   "id": 448432,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/riley-guard.webp"
+ },
+ {
+  "id": "robo-pass",
+  "name": "Robo Pass",
+  "plural": "Robo Passes",
+  "aliases": [
+   "Robo Passes"
+  ],
+  "category": "pass",
+  "equipment": false,
+  "role": "none",
+  "description": "Used to activate Robo Bear's Challenge.",
+  "cap": 10,
+  "purchases": [
+   {
+    "shop": "Robo Pass Dispenser",
+    "currency": "ticket",
+    "amount": 50,
+    "per": 1,
+    "page": "Robo Pass"
+   }
+  ],
+  "foundAt": "Robo Pass Dispenser, Free Robo Pass Dispenser, Mobs, Ant Challenge, Puffshrooms",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Robo_Pass",
+  "page": "Robo Pass",
+  "revision": {
+   "id": 441842,
+   "date": "2026-01-02"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/robo-pass.webp"
+ },
+ {
+  "id": "rose-headband",
+  "name": "Rose Headband",
+  "plural": "Rose Headbands",
+  "aliases": [
+   "Rose Headbands"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Rose Headband is a level 13 Beequip. It has an equip limit of one.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Rose_Headband",
+  "page": "Rose Headband",
+  "revision": {
+   "id": 446625,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/rose-headband.webp"
+ },
+ {
+  "id": "royal-jelly",
+  "name": "Royal Jelly",
+  "plural": "Royal Jellies",
+  "aliases": [
+   "RJ",
+   "Jelly",
+   "Royal Jellies"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "raw",
+  "description": "Transforms a bee into a random Rare, Epic, Legendary or Mythic.",
+  "purchases": [
+   {
+    "shop": "Royal Jelly Shop",
+    "currency": "honey",
+    "amount": 1000000,
+    "per": 1,
+    "note": "Starts at 250,000 and rises by 10,000 per purchase to a 1,000,000 cap; the cap is used here",
+    "page": "Royal Jelly Shop"
+   },
+   {
+    "shop": "Royal Jelly Dispenser",
+    "currency": "ticket",
+    "amount": 6,
+    "per": 1,
+    "page": "Royal Jelly Dispenser"
+   }
+  ],
+  "foundAt": "Royal Jelly Shop, Royal Jelly Dispenser, Robux Shop, Memory Match, Meteors",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Royal_Jelly",
+  "page": "Royal Jelly",
+  "revision": {
+   "id": 450885,
+   "date": "2026-12-19"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/royal-jelly.webp"
+ },
+ {
+  "id": "satisfying-vial",
+  "name": "Satisfying Vial",
+  "plural": "Satisfying Vials",
+  "aliases": [
+   "Satisfying Vials"
+  ],
+  "category": "vial",
+  "equipment": false,
+  "role": "raw",
+  "description": "Grants 4 hours of Satisfying Nectar. (Boosts: White Pollen, Red Convert Rate, Honey at Hive)",
+  "cap": 10,
+  "purchases": [],
+  "foundAt": "Dapper Bear's quests, Nectar Condenser",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Satisfying_Vial",
+  "page": "Satisfying Vial",
+  "revision": {
+   "id": 444126,
+   "date": "2026-02-09"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/satisfying-vial.webp"
+ },
+ {
+  "id": "scissors",
+  "name": "Scissors",
+  "plural": "Scissors",
+  "aliases": [],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 120 pollen per second.",
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Scissors",
+  "page": "Scissors",
+  "revision": {
+   "id": 448243,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/scissors.webp"
+ },
+ {
+  "id": "scooper",
+  "name": "Scooper",
+  "plural": "Scooper",
+  "aliases": [],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 5 pollen per second.",
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Scooper",
+  "page": "Scooper",
+  "revision": {
+   "id": 448461,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/scooper.webp"
+ },
+ {
+  "id": "scythe",
+  "name": "Scythe",
+  "plural": "Scythe",
+  "aliases": [],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 238 pollen per second from red flowers and 119 from white and blue flowers.",
+  "purchases": [],
+  "foundAt": "Red HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Scythe",
+  "page": "Scythe",
+  "revision": {
+   "id": 442760,
+   "date": "2026-01-14"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/scythe.webp"
+ },
+ {
+  "id": "shell-amulet",
+  "name": "Shell Amulet",
+  "plural": "Shell Amulet",
+  "aliases": [
+   "Snail Amulet"
+  ],
+  "category": "amulet",
+  "equipment": true,
+  "role": "none",
+  "description": "The Shell Amulet is an amulet obtainable by defeating the Stump Snail in the Stump Field. Once the player's Stump Snail is defeated, the player is guaranteed to get a Shell Amulet.",
+  "purchases": [],
+  "foundAt": "Stump Snail",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Shell_Amulet",
+  "page": "Shell Amulet",
+  "revision": {
+   "id": 448575,
+   "date": "2026-07-28"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/shell-amulet.webp"
+ },
+ {
+  "id": "silver-egg",
+  "name": "Silver Egg",
+  "plural": "Silver Eggs",
+  "aliases": [
+   "Silver Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "Hatches into a Rare, Epic, Legendary, or Mythic Bee.",
+  "purchases": [
+   {
+    "shop": "Ticket Tent",
+    "currency": "ticket",
+    "amount": 50,
+    "per": 1,
+    "page": "Ticket Tent"
+   }
+  ],
+  "foundAt": "Ticket Tent, Drops from certain mobs, certain quests, certain codes, Rare Sprouts",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Silver_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/silver-egg.webp"
+ },
+ {
+  "id": "silver-soakers",
+  "name": "Silver Soakers",
+  "plural": "Silver Soakers",
+  "aliases": [],
+  "category": "sprinkler",
+  "equipment": true,
+  "role": "none",
+  "description": "Two sprinklers which fire faster!",
+  "purchases": [],
+  "foundAt": "Badge Bearer's Guild",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Silver_Soakers",
+  "page": "Silver Soakers",
+  "revision": {
+   "id": 441760,
+   "date": "2026-01-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/silver-soakers.webp"
+ },
+ {
+  "id": "single-mitten",
+  "name": "Single Mitten",
+  "plural": "Single Mittens",
+  "aliases": [
+   "Single Mittens"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Single Mitten is a level 6 Beesmas beequip. It has an equip limit of three.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Single_Mitten",
+  "page": "Single Mitten",
+  "revision": {
+   "id": 448278,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/single-mitten.webp"
+ },
+ {
+  "id": "smiley-sticker",
+  "name": "Smiley Sticker",
+  "plural": "Smiley Stickers",
+  "aliases": [
+   "Smiley Stickers"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Smiley Sticker is a level 7 Beequip. It has an equip limit of two.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Smiley_Sticker",
+  "page": "Smiley Sticker",
+  "revision": {
+   "id": 446626,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/smiley-sticker.webp"
+ },
+ {
+  "id": "smooth-dice",
+  "name": "Smooth Dice",
+  "plural": "Smooth Dice",
+  "aliases": [
+   "SD"
+  ],
+  "category": "dice",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Boosts 2 random fields for 200% pollen for 15 minutes.",
+  "purchases": [],
+  "foundAt": "Mantis, King Beetle, Blender",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Smooth_Dice",
+  "page": "Smooth Dice",
+  "revision": {
+   "id": 449520,
+   "date": "2026-09-14"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/smooth-dice.webp"
+ },
+ {
+  "id": "snow-tiara",
+  "name": "Snow Tiara",
+  "plural": "Snow Tiaras",
+  "aliases": [
+   "Snow Tiaras"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Snow Tiara is a level 12 Beesmas beequip. It has an equip limit of one.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Snow_Tiara",
+  "page": "Snow Tiara",
+  "revision": {
+   "id": 448279,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/snow-tiara.webp"
+ },
+ {
+  "id": "snowflake",
+  "name": "Snowflake",
+  "plural": "Snowflakes",
+  "aliases": [
+   "Snowflakes"
+  ],
+  "category": "currency",
+  "equipment": false,
+  "role": "none",
+  "description": "Sends a cool, soothing breeze to all the players on the server (Melts after Beesmas!).",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Snowflake",
+  "page": "Snowflake",
+  "revision": {
+   "id": 445711,
+   "date": "2026-03-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/snowflake.webp"
+ },
+ {
+  "id": "snowglobe",
+  "name": "Snowglobe",
+  "plural": "Snowglobes",
+  "aliases": [
+   "Snowglobes"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Snowglobe is a level 7 Beesmas beequip. It has an equip limit of two.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Snowglobe",
+  "page": "Snowglobe",
+  "revision": {
+   "id": 448280,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/snowglobe.webp"
+ },
+ {
+  "id": "soft-wax",
+  "name": "Soft Wax",
+  "plural": "Soft Waxes",
+  "aliases": [
+   "SW",
+   "Soft Waxes"
+  ],
+  "category": "wax",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "A squishy hunk of beeswax. Has a 100% chance to slightly improve a bee’s Beequip.",
+  "purchases": [],
+  "foundAt": "Puffshrooms, Blender",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Soft_Wax",
+  "page": "Soft Wax",
+  "revision": {
+   "id": 450264,
+   "date": "2026-11-07"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/soft-wax.webp"
+ },
+ {
+  "id": "spark-staff",
+  "name": "Spark Staff",
+  "plural": "Spark Staff",
+  "aliases": [
+   "Staff"
+  ],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 345 pollen per second at full potential.",
+  "purchases": [],
+  "foundAt": "Mountain Top Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Spark_Staff",
+  "page": "Spark Staff",
+  "revision": {
+   "id": 448251,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/spark-staff.webp"
+ },
+ {
+  "id": "spirit-petal",
+  "name": "Spirit Petal",
+  "plural": "Spirit Petals",
+  "aliases": [
+   "Spirit Petals"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "raw",
+  "description": "A delicate flower petal used in rituals.",
+  "purchases": [],
+  "foundAt": "Spirit Bear's quests.",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Spirit_Petal",
+  "page": "Spirit Petal",
+  "revision": {
+   "id": 448444,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/spirit-petal.webp"
+ },
+ {
+  "id": "star-amulet",
+  "name": "Star Amulet",
+  "plural": "Star Amulet",
+  "aliases": [
+   "Star Amulets"
+  ],
+  "category": "amulet",
+  "equipment": true,
+  "role": "none",
+  "description": "The Star Amulet is an amulet that can be purchased in five different tiers (Bronze, Silver, Gold, Diamond, and Supreme) from machines in the Star Hall. They grant buffs to the owner and always increase capacity as they go up a tier. Higher tier amulets grant more and better buffs. Diamond and Supreme Star Amulets also have additional Star Passive abilities. The more gifted bee types the player has discovered, the more likely the stats from the Star Amulets will be at maxed value.",
+  "purchases": [],
+  "foundAt": "Star Hall",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Star_Amulet",
+  "page": "Star Amulet",
+  "revision": {
+   "id": 448826,
+   "date": "2026-09-03"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/star-amulet.webp"
+ },
+ {
+  "id": "star-egg",
+  "name": "Star Egg",
+  "plural": "Star Eggs",
+  "aliases": [
+   "Star Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "Hatches into any non-owned gifted bee.",
+  "purchases": [],
+  "foundAt": "Exceptionally rare drop from Tunnel Bear, King Beetle, and Party Mechsquito. Reward from certain Quests.",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Star_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/star-egg.webp"
+ },
+ {
+  "id": "star-jelly",
+  "name": "Star Jelly",
+  "plural": "Star Jellies",
+  "aliases": [
+   "SJ",
+   "Star Jellies"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Transforms a bee into a random Gifted Rare, Epic, or Legendary.",
+  "purchases": [],
+  "foundAt": "Blender, Limited-Time Bundles, Memory Match, Mythic Meteor Showers",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Star_Jelly",
+  "page": "Star Jelly",
+  "revision": {
+   "id": 450908,
+   "date": "2026-12-20"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/star-jelly.webp"
+ },
+ {
+  "id": "star-treat",
+  "name": "Star Treat",
+  "plural": "Star Treats",
+  "aliases": [
+   "ST",
+   "Star Treats"
+  ],
+  "category": "treat",
+  "equipment": false,
+  "role": "none",
+  "description": "Turns a bee into a Gifted bee!",
+  "purchases": [
+   {
+    "shop": "Ticket Tent",
+    "currency": "ticket",
+    "amount": 1000,
+    "per": 1,
+    "page": "Ticket Tent"
+   }
+  ],
+  "foundAt": "Ticket Tent, certain quests, Memory Match, drops from certain mobs (extremely rare)",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Star_Treat",
+  "page": "Star Treat",
+  "revision": {
+   "id": 449578,
+   "date": "2026-09-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/star-treat.webp"
+ },
+ {
+  "id": "stick-bug-amulet",
+  "name": "Stick Bug Amulet",
+  "plural": "Stick Bug Amulet",
+  "aliases": [
+   "Stickbug Amulet"
+  ],
+  "category": "amulet",
+  "equipment": true,
+  "role": "none",
+  "description": "The Stick Bug Amulet is an amulet that can be obtained from the Stick Bug Challenge. In order to obtain these amulets, the player will need to get Stick Bug to a certain level as well as reach a certain score during the Stick Bug Challenge. Stick Bug Amulets will have at least four buffs, with a fifth and sixth possible buff. These buffs can include -% monster respawn time, red or blue bee attack, general bee attack, and bond from battle.",
+  "purchases": [],
+  "foundAt": "Stick Bug",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Stick_Bug_Amulet",
+  "page": "Stick Bug Amulet",
+  "revision": {
+   "id": 448576,
+   "date": "2026-07-28"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/stick-bug-amulet.webp"
+ },
+ {
+  "id": "sticker-planter",
+  "name": "Sticker Planter",
+  "plural": "Sticker Planters",
+  "aliases": [
+   "Sticker Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "none",
+  "description": "Grows in about 3 hours of playtime. Always grants some Stickers and spawns a Puffshroom (Rare+)!",
+  "cap": 25,
+  "purchases": [],
+  "foundAt": "Sticker-Seeker Quest Machine, Robux Shop, Sticker Sprout",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Sticker_Planter",
+  "page": "Sticker Planter",
+  "revision": {
+   "id": 450923,
+   "date": "2026-12-20"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/sticker-planter.webp"
+ },
+ {
+  "id": "sticker-seeker",
+  "name": "Sticker-Seeker",
+  "plural": "Sticker-Seeker",
+  "aliases": [
+   "Seeker stickers",
+   "Sticker Seeker"
+  ],
+  "category": "collector",
+  "equipment": true,
+  "role": "final",
+  "description": "Collects 130 pollen per second.",
+  "purchases": [],
+  "foundAt": "Hub Field Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Sticker-Seeker",
+  "page": "Sticker-Seeker",
+  "revision": {
+   "id": 451060,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/sticker-seeker.webp"
+ },
+ {
+  "id": "stinger",
+  "name": "Stinger",
+  "plural": "Stingers",
+  "aliases": [
+   "Stingers"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "raw",
+  "description": "Grants your bees x1.5 attack for 30 seconds.",
+  "purchases": [
+   {
+    "shop": "Stinger Shop",
+    "currency": "ticket",
+    "amount": 10,
+    "per": 1,
+    "page": "Stinger Shop"
+   }
+  ],
+  "foundAt": "Rogue Vicious Bee, Memory Match, Stinger Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Stinger",
+  "page": "Stinger",
+  "revision": {
+   "id": 449625,
+   "date": "2026-10-02"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/stinger.webp"
+ },
+ {
+  "id": "strange-goggles",
+  "name": "Strange Goggles",
+  "plural": "Strange Goggles",
+  "aliases": [],
+  "category": "mask",
+  "equipment": true,
+  "role": "final",
+  "description": "This futuristic looking headset doesn't seem to do very much...",
+  "stats": [
+   "+77 Capacity",
+   "+7% Defense"
+  ],
+  "removed": true,
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Strange_Goggles",
+  "page": "Strange Goggles",
+  "revision": {
+   "id": 448534,
+   "date": "2026-07-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/strange-goggles.webp"
+ },
+ {
+  "id": "strawberry",
+  "name": "Strawberry",
+  "plural": "Strawberries",
+  "aliases": [
+   "Straw",
+   "Strawberries"
+  ],
+  "category": "treat",
+  "equipment": false,
+  "role": "raw",
+  "description": "Increases your bond with a bee by 25.",
+  "purchases": [],
+  "foundAt": "Mobs, the Strawberry Dispenser, Memory Match, Sprouts, certain codes",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Strawberry",
+  "page": "Strawberry",
+  "revision": {
+   "id": 444131,
+   "date": "2026-02-09"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/strawberry.webp"
+ },
+ {
+  "id": "sunflower-seed",
+  "name": "Sunflower Seed",
+  "plural": "Sunflower Seeds",
+  "aliases": [
+   "Seed",
+   "Seeds",
+   "Sunflower Seeds"
+  ],
+  "category": "treat",
+  "equipment": false,
+  "role": "raw",
+  "description": "Increases your bond with a bee by 25.",
+  "purchases": [],
+  "foundAt": "Mobs, Memory Match, Sprouts, certain codes",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Sunflower_Seed",
+  "page": "Sunflower Seed",
+  "revision": {
+   "id": 450820,
+   "date": "2026-12-17"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/sunflower-seed.webp"
+ },
+ {
+  "id": "super-smoothie",
+  "name": "Super Smoothie",
+  "plural": "Super Smoothies",
+  "aliases": [
+   "SS",
+   "Smoothie",
+   "Super Smoothies"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Grants the improved boosts of many consumable items combined for 20 minutes!",
+  "purchases": [],
+  "foundAt": "Blender, Tunnel Bear, Meteors, Diamond Aphid",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Super_Smoothie",
+  "page": "Super Smoothie",
+  "revision": {
+   "id": 448673,
+   "date": "2026-08-15"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/super-smoothie.webp"
+ },
+ {
+  "id": "super-scooper",
+  "name": "Super-Scooper",
+  "plural": "Super-Scooper",
+  "aliases": [],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 40 pollen per second.",
+  "purchases": [],
+  "foundAt": "Pro Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Super-Scooper",
+  "page": "Super-Scooper",
+  "revision": {
+   "id": 448456,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/super-scooper.webp"
+ },
+ {
+  "id": "swarming-egg-of-the-hive",
+  "name": "Swarming Egg of the Hive",
+  "plural": "Swarming Egg of the Hive",
+  "aliases": [],
+  "category": "other",
+  "equipment": false,
+  "role": "none",
+  "description": "The Swarming Egg of the Hive is a cosmetic hat accessory that could have been obtained from completing Sun Bear's quest during the Egg Hunt 2020 event.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Swarming_Egg_of_the_Hive",
+  "page": "Swarming Egg of the Hive",
+  "revision": {
+   "id": 450440,
+   "date": "2026-11-25"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/swarming-egg-of-the-hive.webp"
+ },
+ {
+  "id": "sweatband",
+  "name": "Sweatband",
+  "plural": "Sweatbands",
+  "aliases": [
+   "Sweatbands"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Sweatband is a level 5 Beequip. It has an equip limit of three.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Sweatband",
+  "page": "Sweatband",
+  "revision": {
+   "id": 446627,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/sweatband.webp"
+ },
+ {
+  "id": "swirled-wax",
+  "name": "Swirled Wax",
+  "plural": "Swirled Waxes",
+  "aliases": [
+   "Swirl",
+   "Swirled Waxes"
+  ],
+  "category": "wax",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "A spiraled hunk of beeswax. Used to redetermine the stats of a Bee's Beequip.",
+  "purchases": [],
+  "foundAt": "Epic Puffshrooms, Planters, Blender",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Swirled_Wax",
+  "page": "Swirled Wax",
+  "revision": {
+   "id": 450526,
+   "date": "2026-12-02"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/swirled-wax.webp"
+ },
+ {
+  "id": "tabby-bee-egg",
+  "name": "Tabby Bee Egg",
+  "plural": "Tabby Bee Eggs",
+  "aliases": [
+   "Tabby Bee Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "An affectionate bee who becomes a harder worker as it warms up to you.",
+  "purchases": [
+   {
+    "shop": "Ticket Tent",
+    "currency": "ticket",
+    "amount": 500,
+    "per": 1,
+    "page": "Ticket Tent"
+   }
+  ],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Egg#Tabby_Bee_Egg",
+  "page": "Egg",
+  "revision": {
+   "id": 451053,
+   "date": "2026-12-22"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/tabby-bee-egg.webp"
+ },
+ {
+  "id": "tacky-planter",
+  "name": "Tacky Planter",
+  "plural": "Tacky Planters",
+  "aliases": [
+   "Tacky Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "final",
+  "description": "Grows in about 8hrs, but faster near the hives. Grants bonus Field Dice, Sunflower Seeds, and x1.25 Satisfying and Comforting Nectar.",
+  "purchases": [],
+  "foundAt": "Dapper Bear's Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Tacky_Planter",
+  "page": "Tacky Planter",
+  "revision": {
+   "id": 448846,
+   "date": "2026-09-06"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/tacky-planter.webp"
+ },
+ {
+  "id": "the-planter-of-plenty",
+  "name": "The Planter Of Plenty",
+  "plural": "Planters Of Plenty",
+  "aliases": [
+   "POP",
+   "Plenty Planter",
+   "Planter of Plenty",
+   "Planters Of Plenty"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "final",
+  "description": "Alone, grows in about 16 hours. Stores around 1 Trillion Pollen. Grants many bonus items, including Neonberries, Waxes, and Turpentine.",
+  "purchases": [],
+  "foundAt": "Dapper Bear's Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/The_Planter_Of_Plenty",
+  "page": "The Planter Of Plenty",
+  "revision": {
+   "id": 449687,
+   "date": "2026-10-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/the-planter-of-plenty.webp"
+ },
+ {
+  "id": "the-supreme-saturator",
+  "name": "The Supreme Saturator",
+  "plural": "The Supreme Saturator",
+  "aliases": [
+   "Supreme Saturator",
+   "Supreme"
+  ],
+  "category": "sprinkler",
+  "equipment": true,
+  "role": "none",
+  "description": "The ultimate sprinkler. Nobody knows how it works or where it came from.",
+  "purchases": [],
+  "foundAt": "Badge Bearer's Guild",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/The_Supreme_Saturator",
+  "page": "The Supreme Saturator",
+  "revision": {
+   "id": 441788,
+   "date": "2026-01-01"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/the-supreme-saturator.webp"
+ },
+ {
+  "id": "thimble",
+  "name": "Thimble",
+  "plural": "Thimbles",
+  "aliases": [
+   "Thimbles"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Thimble is a level 3 Beequip. It has an equip limit of three.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Thimble",
+  "page": "Thimble",
+  "revision": {
+   "id": 446628,
+   "date": "2026-03-30"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/thimble.webp"
+ },
+ {
+  "id": "thumbtack",
+  "name": "Thumbtack",
+  "plural": "Thumbtacks",
+  "aliases": [
+   "Thumbtacks"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Thumbtack is a level 6 Beequip. It has an equip limit of two.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Thumbtack",
+  "page": "Thumbtack",
+  "revision": {
+   "id": 448747,
+   "date": "2026-08-28"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/thumbtack.webp"
+ },
+ {
+  "id": "ticket",
+  "name": "Ticket",
+  "plural": "Tickets",
+  "aliases": [
+   "Tix",
+   "Tickets"
+  ],
+  "category": "currency",
+  "equipment": false,
+  "role": "none",
+  "description": "Used to activate and purchase special things!",
+  "purchases": [],
+  "foundAt": "Ticket Shop, Robux Shop, Memory Match, Meteors, Mobs, Honeystorm, Sprouts",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Ticket",
+  "page": "Ticket",
+  "revision": {
+   "id": 450334,
+   "date": "2026-11-17"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/ticket.webp"
+ },
+ {
+  "id": "ticket-planter",
+  "name": "Ticket Planter",
+  "plural": "Ticket Planters",
+  "aliases": [
+   "Ticket Planters"
+  ],
+  "category": "planter",
+  "equipment": true,
+  "role": "none",
+  "description": "Grows in about 2 hours of playtime. Grants Tickets and spawns a Puffshroom!",
+  "purchases": [],
+  "foundAt": "Using the Samovar, buying it for 100 Snowflakes in Bee Bear's Catalog, completing certain quests.",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Ticket_Planter",
+  "page": "Ticket Planter",
+  "revision": {
+   "id": 450431,
+   "date": "2026-11-23"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/ticket-planter.webp"
+ },
+ {
+  "id": "tide-popper",
+  "name": "Tide Popper",
+  "plural": "Tide Popper",
+  "aliases": [
+   "TP",
+   "Popper"
+  ],
+  "category": "collector",
+  "equipment": true,
+  "role": "final",
+  "description": "Pierce through flowers and bubbles with torriental waves. Ramps up the more you pop, then unleashes tidal waves in a violent surge. Splash Balloons with tall waves to earn Tide Blessing.",
+  "purchases": [],
+  "foundAt": "Blue HQ",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Tide_Popper",
+  "page": "Tide Popper",
+  "revision": {
+   "id": 448469,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/tide-popper.webp"
+ },
+ {
+  "id": "toy-drum",
+  "name": "Toy Drum",
+  "plural": "Toy Drums",
+  "aliases": [
+   "Toy Drums"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Toy Drum is a level 7 Beesmas beequip. It has an equip limit of two.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Toy_Drum",
+  "page": "Toy Drum",
+  "revision": {
+   "id": 448470,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/toy-drum.webp"
+ },
+ {
+  "id": "toy-horn",
+  "name": "Toy Horn",
+  "plural": "Toy Horns",
+  "aliases": [
+   "Horn Ornament",
+   "Toy Horns"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "A Toy Horn is a level 9 Beesmas beequip. It has an equip limit of two.",
+  "removed": true,
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Toy_Horn",
+  "page": "Toy Horn",
+  "revision": {
+   "id": 448285,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/toy-horn.webp"
+ },
+ {
+  "id": "translator",
+  "name": "Translator",
+  "plural": "Translators",
+  "aliases": [
+   "Translators"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "none",
+  "description": "A device used to decipher languages you don't understand.",
+  "purchases": [],
+  "foundAt": "Science Bear’s translator quests",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Translator",
+  "page": "Translator",
+  "revision": {
+   "id": 441056,
+   "date": "2025-12-28"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/translator.webp"
+ },
+ {
+  "id": "treat",
+  "name": "Treat",
+  "plural": "Treats",
+  "aliases": [
+   "Treats"
+  ],
+  "category": "treat",
+  "equipment": false,
+  "role": "raw",
+  "description": "Increases your bond with a bee by 10.",
+  "purchases": [
+   {
+    "shop": "Treat Shop",
+    "currency": "honey",
+    "amount": 10000,
+    "per": 1,
+    "note": "Starts at 100 and rises by 100 per purchase to a 10,000 cap; the cap is used here",
+    "page": "Treat Shop"
+   }
+  ],
+  "foundAt": "Treat Shop, certain Dispensers, certain packs from the Robux Shop, Mobs, Memory Match, Meteors",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Treat",
+  "page": "Treat",
+  "revision": {
+   "id": 447100,
+   "date": "2026-05-05"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/treat.webp"
+ },
+ {
+  "id": "tropical-drink",
+  "name": "Tropical Drink",
+  "plural": "Tropical Drinks",
+  "aliases": [
+   "TD",
+   "Tropical Drinks"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "Grants x1.25 White Pollen, +10% Instant Conversion and +5% Critical Chance for 10 minutes.",
+  "purchases": [],
+  "foundAt": "Coconut Crab, Coconut Field, Memory Match, Blender, Sprout (in Coconut Field)",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Tropical_Drink",
+  "page": "Tropical Drink",
+  "revision": {
+   "id": 448473,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/tropical-drink.webp"
+ },
+ {
+  "id": "turpentine",
+  "name": "Turpentine",
+  "plural": "Turpentines",
+  "aliases": [
+   "Turp",
+   "Turpentines"
+  ],
+  "category": "wax",
+  "equipment": false,
+  "role": "intermediate",
+  "description": "A strong solvent that can remove all Waxes from a bee's Beequip.",
+  "cap": 25,
+  "purchases": [],
+  "foundAt": "Epic, Legendary, and Mythic Puffshrooms, Blender, Robo Bear Challenge",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Turpentine",
+  "page": "Turpentine",
+  "revision": {
+   "id": 450288,
+   "date": "2026-11-09"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/turpentine.webp"
+ },
+ {
+  "id": "vacuum",
+  "name": "Vacuum",
+  "plural": "Vacuum",
+  "aliases": [],
+  "category": "collector",
+  "equipment": true,
+  "role": "none",
+  "description": "Collects 32.5 pollen per second.",
+  "purchases": [],
+  "foundAt": "Noob Shop",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Vacuum",
+  "page": "Vacuum",
+  "revision": {
+   "id": 448459,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/vacuum.webp"
+ },
+ {
+  "id": "vicious-bee-egg",
+  "name": "Vicious Bee Egg",
+  "plural": "Vicious Bee Eggs",
+  "aliases": [
+   "Vicious Bee Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "final",
+  "description": "Hatches into a Vicious Bee.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Vicious_Bee_Egg_Claim",
+  "page": "Vicious Bee Egg Claim",
+  "revision": {
+   "id": 450964,
+   "date": "2026-12-20"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/vicious-bee-egg.webp"
+ },
+ {
+  "id": "warm-scarf",
+  "name": "Warm Scarf",
+  "plural": "Warm Scarfs",
+  "aliases": [
+   "Warm Scarfs"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Warm Scarf is a level 5 Beesmas beequip. It has an equip limit of three.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Warm_Scarf",
+  "page": "Warm Scarf",
+  "revision": {
+   "id": 448286,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/warm-scarf.webp"
+ },
+ {
+  "id": "whirligig",
+  "name": "Whirligig",
+  "plural": "Whirligigs",
+  "aliases": [
+   "Whirl",
+   "Whirligigs"
+  ],
+  "category": "consumable",
+  "equipment": false,
+  "role": "raw",
+  "description": "Teleports you and your bees back to your hive and briefly increases Convert Rate.",
+  "cap": 100,
+  "purchases": [],
+  "foundAt": "Planters, Rhino Beetle",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Whirligig",
+  "page": "Whirligig",
+  "revision": {
+   "id": 450261,
+   "date": "2026-11-06"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/whirligig.webp"
+ },
+ {
+  "id": "whistle",
+  "name": "Whistle",
+  "plural": "Whistles",
+  "aliases": [
+   "Whistles"
+  ],
+  "category": "beequip",
+  "equipment": false,
+  "role": "none",
+  "description": "The Whistle is a level 8 Beequip. It has an equip limit of one.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Whistle",
+  "page": "Whistle",
+  "revision": {
+   "id": 449678,
+   "date": "2026-10-11"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/whistle.webp"
+ },
+ {
+  "id": "white-balloon",
+  "name": "White Balloon",
+  "plural": "White Balloons",
+  "aliases": [
+   "White Balloons"
+  ],
+  "category": "balloon",
+  "equipment": false,
+  "role": "none",
+  "description": "Floats over the field for 5m. Stores up to 10x your capacity and works best with White flowers.",
+  "cap": 25,
+  "purchases": [],
+  "foundAt": "Spider (Very Rare), Robo Bear Challenge, Dapper Bear's quests",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/White_Balloon",
+  "page": "White Balloon",
+  "revision": {
+   "id": 448480,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/white-balloon.webp"
+ },
+ {
+  "id": "white-drive",
+  "name": "White Drive",
+  "plural": "White Drives",
+  "aliases": [
+   "White Drives"
+  ],
+  "category": "drive",
+  "equipment": false,
+  "role": "raw",
+  "description": "Grants the following boosts during a single round of Robo Bear's Challenge:",
+  "purchases": [],
+  "foundAt": "Robo Bear's Shop, Robo Bear Challenge",
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Drives#White_Drive",
+  "page": "Drives",
+  "revision": {
+   "id": 448358,
+   "date": "2026-07-12"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/white-drive.webp"
+ },
+ {
+  "id": "windy-bee-egg",
+  "name": "Windy Bee Egg",
+  "plural": "Windy Bee Eggs",
+  "aliases": [
+   "Windy Bee Eggs"
+  ],
+  "category": "egg",
+  "equipment": false,
+  "role": "none",
+  "description": "Hatches into a Windy Bee.",
+  "purchases": [],
+  "wiki": "https://bee-swarm-simulator.fandom.com/wiki/Windy_Bee",
+  "page": "Windy Bee",
+  "revision": {
+   "id": 449722,
+   "date": "2026-10-16"
+  },
+  "verified": "2026-12-24",
+  "image": "assets/items/windy-bee-egg.webp"
+ }
+]

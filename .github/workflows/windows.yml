@@ -1,0 +1,29 @@
+name: Windows build
+on:
+  push:
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: rustup toolchain install stable --profile minimal --target x86_64-pc-windows-msvc
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run pages
+      - run: npm run test:pages
+      - run: npm run test:planner
+      - run: cargo test --release -p scanner --test reference
+      - run: npx tauri build --config src-tauri/unsigned.json
+      - run: npm run test:native
+      - run: npm run package
+      - uses: actions/upload-artifact@v4
+        with: { name: HiveLens, path: release/* }

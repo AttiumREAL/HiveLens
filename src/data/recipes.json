@@ -1,0 +1,3137 @@
+[
+ {
+  "id": "backpack",
+  "item": "backpack",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Noob Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 5500
+  },
+  "sources": [
+   "Noob Shop",
+   "Backpack",
+   "Items"
+  ]
+ },
+ {
+  "id": "basic-boots",
+  "item": "basic-boots",
+  "output": 1,
+  "kind": "shop",
+  "station": "Noob Shop",
+  "ingredients": [
+   {
+    "item": "sunflower-seed",
+    "qty": 3
+   },
+   {
+    "item": "blueberry",
+    "qty": 3
+   }
+  ],
+  "currencies": {
+   "honey": 4400
+  },
+  "sources": [
+   "Noob Shop",
+   "Basic Boots",
+   "Items",
+   "Sunflower Seed",
+   "Blueberry"
+  ]
+ },
+ {
+  "id": "basic-sprinkler",
+  "item": "basic-sprinkler",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Badge Bearer's Guild",
+  "ingredients": [],
+  "currencies": {
+   "honey": 1111111
+  },
+  "requirement": "10 different Cadet badges",
+  "sources": [
+   "Badge Bearer's Guild",
+   "Items"
+  ]
+ },
+ {
+  "id": "beekeepers-boots",
+  "item": "beekeepers-boots",
+  "output": 1,
+  "kind": "shop",
+  "station": "Mountain Top Shop",
+  "ingredients": [
+   {
+    "item": "oil",
+    "qty": 5
+   },
+   {
+    "item": "blue-extract",
+    "qty": 3
+   },
+   {
+    "item": "red-extract",
+    "qty": 3
+   }
+  ],
+  "currencies": {
+   "honey": 15000000
+  },
+  "sources": [
+   "Mountain Top Shop",
+   "Beekeeper's Boots",
+   "Items",
+   "Red Extract",
+   "Blue Extract",
+   "Oil"
+  ]
+ },
+ {
+  "id": "beekeepers-mask",
+  "item": "beekeepers-mask",
+  "output": 1,
+  "kind": "shop",
+  "station": "Mountain Top Shop",
+  "ingredients": [
+   {
+    "item": "enzymes",
+    "qty": 5
+   },
+   {
+    "item": "glue",
+    "qty": 3
+   },
+   {
+    "item": "glitter",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 20000000
+  },
+  "sources": [
+   "Mountain Top Shop",
+   "Beekeeper's Mask",
+   "Items",
+   "Glitter",
+   "Glue",
+   "Enzymes"
+  ]
+ },
+ {
+  "id": "belt-bag",
+  "item": "belt-bag",
+  "output": 1,
+  "kind": "shop",
+  "station": "Pro Shop",
+  "ingredients": [
+   {
+    "item": "pineapple",
+    "qty": 50
+   },
+   {
+    "item": "sunflower-seed",
+    "qty": 50
+   },
+   {
+    "item": "stinger",
+    "qty": 3
+   }
+  ],
+  "currencies": {
+   "honey": 440000
+  },
+  "sources": [
+   "Pro Shop",
+   "Belt Bag",
+   "Items",
+   "Stinger",
+   "Sunflower Seed",
+   "Pineapple"
+  ]
+ },
+ {
+  "id": "belt-pocket",
+  "item": "belt-pocket",
+  "output": 1,
+  "kind": "shop",
+  "station": "Noob Shop",
+  "ingredients": [
+   {
+    "item": "sunflower-seed",
+    "qty": 10
+   }
+  ],
+  "currencies": {
+   "honey": 14000
+  },
+  "sources": [
+   "Noob Shop",
+   "Belt Pocket",
+   "Items",
+   "Sunflower Seed"
+  ]
+ },
+ {
+  "id": "blue-clay-planter",
+  "item": "blue-clay-planter",
+  "output": 1,
+  "kind": "shop",
+  "station": "Blue HQ",
+  "ingredients": [
+   {
+    "item": "magic-bean",
+    "qty": 5
+   },
+   {
+    "item": "blue-extract",
+    "qty": 15
+   },
+   {
+    "item": "soft-wax",
+    "qty": 20
+   }
+  ],
+  "currencies": {
+   "honey": 10000000
+  },
+  "sources": [
+   "Blue HQ",
+   "Blue Clay Planter",
+   "Items",
+   "Blue Extract",
+   "Magic Bean",
+   "Soft Wax"
+  ]
+ },
+ {
+  "id": "blue-drive",
+  "item": "blue-drive",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Robo Bear's Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 250000,
+   "cog": 50
+  },
+  "scaling": {
+   "type": "square",
+   "note": "The nth Blue Drive you buy costs 250,000 × n² honey. Totals assume you have bought none before."
+  },
+  "sources": [
+   "Robo Bear's Shop",
+   "Items"
+  ]
+ },
+ {
+  "id": "blue-extract",
+  "item": "blue-extract",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "royal-jelly",
+    "qty": 10
+   },
+   {
+    "item": "blueberry",
+    "qty": 50
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Blueberry"
+  ]
+ },
+ {
+  "id": "blue-guard",
+  "item": "blue-guard",
+  "output": 1,
+  "kind": "shop",
+  "station": "Blue HQ",
+  "ingredients": [
+   {
+    "item": "blueberry",
+    "qty": 50
+   },
+   {
+    "item": "royal-jelly",
+    "qty": 1
+   },
+   {
+    "item": "moon-charm",
+    "qty": 3
+   }
+  ],
+  "currencies": {
+   "honey": 1000000
+  },
+  "sources": [
+   "Blue HQ",
+   "Blue Guard",
+   "Items",
+   "Blueberry",
+   "Moon Charm"
+  ]
+ },
+ {
+  "id": "blue-port-o-hive",
+  "item": "blue-port-o-hive",
+  "output": 1,
+  "kind": "shop",
+  "station": "Blue HQ",
+  "ingredients": [
+   {
+    "item": "blue-extract",
+    "qty": 2
+   },
+   {
+    "item": "soft-wax",
+    "qty": 2
+   }
+  ],
+  "currencies": {
+   "honey": 12500000
+  },
+  "sources": [
+   "Blue HQ",
+   "Blue Port-O-Hive",
+   "Items",
+   "Blue Extract",
+   "Soft Wax"
+  ]
+ },
+ {
+  "id": "bomber-guard",
+  "item": "bomber-guard",
+  "output": 1,
+  "kind": "shop",
+  "station": "Pro Shop",
+  "ingredients": [
+   {
+    "item": "sunflower-seed",
+    "qty": 25
+   }
+  ],
+  "currencies": {
+   "honey": 300000
+  },
+  "sources": [
+   "Pro Shop",
+   "Bomber Guard",
+   "Items",
+   "Sunflower Seed"
+  ]
+ },
+ {
+  "id": "brave-guard",
+  "item": "brave-guard",
+  "output": 1,
+  "kind": "shop",
+  "station": "Pro Shop",
+  "ingredients": [
+   {
+    "item": "stinger",
+    "qty": 3
+   }
+  ],
+  "currencies": {
+   "honey": 300000
+  },
+  "sources": [
+   "Pro Shop",
+   "Brave Guard",
+   "Items",
+   "Stinger"
+  ]
+ },
+ {
+  "id": "bubble-mask",
+  "item": "bubble-mask",
+  "output": 1,
+  "kind": "shop",
+  "station": "Blue HQ",
+  "ingredients": [
+   {
+    "item": "blue-extract",
+    "qty": 50
+   },
+   {
+    "item": "blueberry",
+    "qty": 500
+   },
+   {
+    "item": "oil",
+    "qty": 25
+   },
+   {
+    "item": "glitter",
+    "qty": 15
+   }
+  ],
+  "currencies": {
+   "honey": 100000000
+  },
+  "sources": [
+   "Blue HQ",
+   "Bubble Mask",
+   "Items",
+   "Blue Extract",
+   "Glitter",
+   "Oil",
+   "Blueberry"
+  ]
+ },
+ {
+  "id": "bubble-wand",
+  "item": "bubble-wand",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Blue HQ",
+  "ingredients": [],
+  "currencies": {
+   "honey": 3500000
+  },
+  "sources": [
+   "Blue HQ",
+   "Bubble Wand",
+   "Items"
+  ]
+ },
+ {
+  "id": "bucko-guard",
+  "item": "bucko-guard",
+  "output": 1,
+  "kind": "shop",
+  "station": "Blue HQ",
+  "ingredients": [
+   {
+    "item": "blue-extract",
+    "qty": 10
+   },
+   {
+    "item": "blueberry",
+    "qty": 100
+   },
+   {
+    "item": "glue",
+    "qty": 5
+   },
+   {
+    "item": "moon-charm",
+    "qty": 75
+   }
+  ],
+  "currencies": {
+   "honey": 30000000
+  },
+  "sources": [
+   "Blue HQ",
+   "Bucko Guard",
+   "Items",
+   "Glue",
+   "Moon Charm"
+  ]
+ },
+ {
+  "id": "candy-planter",
+  "item": "candy-planter",
+  "output": 1,
+  "kind": "shop",
+  "station": "Dapper Bear's Shop",
+  "ingredients": [
+   {
+    "item": "magic-bean",
+    "qty": 5
+   },
+   {
+    "item": "gumdrops",
+    "qty": 30
+   },
+   {
+    "item": "jelly-beans",
+    "qty": 3
+   },
+   {
+    "item": "soft-wax",
+    "qty": 5
+   }
+  ],
+  "currencies": {
+   "honey": 5000000
+  },
+  "sources": [
+   "Dapper Bear's Shop",
+   "Candy Planter",
+   "Items",
+   "Magic Bean",
+   "Soft Wax"
+  ]
+ },
+ {
+  "id": "canister",
+  "item": "canister",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Noob Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 22000
+  },
+  "sources": [
+   "Noob Shop",
+   "Canister",
+   "Items"
+  ]
+ },
+ {
+  "id": "caustic-wax",
+  "item": "caustic-wax",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "hard-wax",
+    "qty": 5
+   },
+   {
+    "item": "enzymes",
+    "qty": 5
+   },
+   {
+    "item": "neonberry",
+    "qty": 25
+   },
+   {
+    "item": "royal-jelly",
+    "qty": 5252
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Enzymes",
+   "Neonberry",
+   "Hard Wax"
+  ]
+ },
+ {
+  "id": "clippers",
+  "item": "clippers",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Noob Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 2200
+  },
+  "sources": [
+   "Noob Shop",
+   "Clippers",
+   "Items"
+  ]
+ },
+ {
+  "id": "cobalt-guard",
+  "item": "cobalt-guard",
+  "output": 1,
+  "kind": "shop",
+  "station": "Badge Bearer's Guild",
+  "ingredients": [
+   {
+    "item": "blue-extract",
+    "qty": 100
+   },
+   {
+    "item": "stinger",
+    "qty": 100
+   },
+   {
+    "item": "enzymes",
+    "qty": 50
+   },
+   {
+    "item": "glitter",
+    "qty": 25
+   }
+  ],
+  "currencies": {
+   "honey": 200000000
+  },
+  "requirement": "1 Ace badge to enter the Ace Shop",
+  "sources": [
+   "Badge Bearer's Guild",
+   "Cobalt Guard",
+   "Items",
+   "Stinger",
+   "Blue Extract",
+   "Glitter",
+   "Enzymes"
+  ]
+ },
+ {
+  "id": "coconut-belt",
+  "item": "coconut-belt",
+  "output": 1,
+  "kind": "shop",
+  "station": "Coconut Cave",
+  "ingredients": [
+   {
+    "item": "coconut",
+    "qty": 500
+   },
+   {
+    "item": "tropical-drink",
+    "qty": 1500
+   },
+   {
+    "item": "purple-potion",
+    "qty": 200
+   },
+   {
+    "item": "hard-wax",
+    "qty": 200
+   },
+   {
+    "item": "turpentine",
+    "qty": 3
+   },
+   {
+    "item": "refreshing-vial",
+    "qty": 3
+   }
+  ],
+  "currencies": {
+   "honey": 7500000000000
+  },
+  "sources": [
+   "Coconut Cave",
+   "Coconut Belt",
+   "Items",
+   "Coconut",
+   "Tropical Drink",
+   "Purple Potion",
+   "Refreshing Vial",
+   "Hard Wax",
+   "Turpentine"
+  ]
+ },
+ {
+  "id": "coconut-canister",
+  "item": "coconut-canister",
+  "output": 1,
+  "kind": "shop",
+  "station": "Coconut Cave",
+  "ingredients": [
+   {
+    "item": "tropical-drink",
+    "qty": 150
+   },
+   {
+    "item": "coconut",
+    "qty": 250
+   },
+   {
+    "item": "red-extract",
+    "qty": 150
+   },
+   {
+    "item": "blue-extract",
+    "qty": 150
+   },
+   {
+    "item": "refreshing-vial",
+    "qty": 2
+   }
+  ],
+  "currencies": {
+   "honey": 25000000000
+  },
+  "sources": [
+   "Coconut Cave",
+   "Coconut Canister",
+   "Items",
+   "Tropical Drink"
+  ]
+ },
+ {
+  "id": "coconut-clogs",
+  "item": "coconut-clogs",
+  "output": 1,
+  "kind": "shop",
+  "station": "Coconut Cave",
+  "ingredients": [
+   {
+    "item": "coconut",
+    "qty": 150
+   },
+   {
+    "item": "tropical-drink",
+    "qty": 50
+   },
+   {
+    "item": "glue",
+    "qty": 100
+   },
+   {
+    "item": "oil",
+    "qty": 100
+   },
+   {
+    "item": "refreshing-vial",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 10000000000
+  },
+  "sources": [
+   "Coconut Cave",
+   "Coconut Clogs",
+   "Items",
+   "Tropical Drink",
+   "Refreshing Vial"
+  ]
+ },
+ {
+  "id": "compressor",
+  "item": "compressor",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Pro Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 160000
+  },
+  "sources": [
+   "Pro Shop",
+   "Compressor",
+   "Items"
+  ]
+ },
+ {
+  "id": "crimson-guard",
+  "item": "crimson-guard",
+  "output": 1,
+  "kind": "shop",
+  "station": "Badge Bearer's Guild",
+  "ingredients": [
+   {
+    "item": "red-extract",
+    "qty": 100
+   },
+   {
+    "item": "stinger",
+    "qty": 100
+   },
+   {
+    "item": "oil",
+    "qty": 50
+   },
+   {
+    "item": "glitter",
+    "qty": 25
+   }
+  ],
+  "currencies": {
+   "honey": 200000000
+  },
+  "requirement": "1 Ace badge to enter the Ace Shop",
+  "sources": [
+   "Badge Bearer's Guild",
+   "Crimson Guard",
+   "Items",
+   "Stinger",
+   "Red Extract",
+   "Glitter",
+   "Oil"
+  ]
+ },
+ {
+  "id": "dark-scythe",
+  "item": "dark-scythe",
+  "output": 1,
+  "kind": "shop",
+  "station": "Red HQ",
+  "ingredients": [
+   {
+    "item": "red-extract",
+    "qty": 1500
+   },
+   {
+    "item": "stinger",
+    "qty": 150
+   },
+   {
+    "item": "hard-wax",
+    "qty": 100
+   },
+   {
+    "item": "caustic-wax",
+    "qty": 50
+   },
+   {
+    "item": "super-smoothie",
+    "qty": 50
+   },
+   {
+    "item": "invigorating-vial",
+    "qty": 3
+   }
+  ],
+  "currencies": {
+   "honey": 2500000000000
+  },
+  "requirement": "250 Gifted Riley Bee quests completed",
+  "sources": [
+   "Dark Scythe",
+   "Items",
+   "Stinger",
+   "Red Extract",
+   "Invigorating Vial",
+   "Hard Wax",
+   "Caustic Wax"
+  ]
+ },
+ {
+  "id": "demon-mask",
+  "item": "demon-mask",
+  "output": 1,
+  "kind": "shop",
+  "station": "Lava Obby",
+  "ingredients": [
+   {
+    "item": "stinger",
+    "qty": 500
+   },
+   {
+    "item": "red-extract",
+    "qty": 250
+   },
+   {
+    "item": "enzymes",
+    "qty": 150
+   },
+   {
+    "item": "glue",
+    "qty": 100
+   },
+   {
+    "item": "invigorating-vial",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 5000000000
+  },
+  "sources": [
+   "Demon Mask",
+   "Items",
+   "Stinger",
+   "Red Extract",
+   "Invigorating Vial"
+  ]
+ },
+ {
+  "id": "diamond-drenchers",
+  "item": "diamond-drenchers",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Badge Bearer's Guild",
+  "ingredients": [],
+  "currencies": {
+   "honey": 4444444444
+  },
+  "requirement": "10 different Master badges",
+  "sources": [
+   "Badge Bearer's Guild",
+   "Items"
+  ]
+ },
+ {
+  "id": "diamond-mask",
+  "item": "diamond-mask",
+  "output": 1,
+  "kind": "shop",
+  "station": "Cloud Obby",
+  "ingredients": [
+   {
+    "item": "blue-extract",
+    "qty": 250
+   },
+   {
+    "item": "oil",
+    "qty": 150
+   },
+   {
+    "item": "glitter",
+    "qty": 100
+   },
+   {
+    "item": "diamond-egg",
+    "qty": 5
+   },
+   {
+    "item": "comforting-vial",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 5000000000
+  },
+  "sources": [
+   "Diamond Mask",
+   "Items",
+   "Blue Extract",
+   "Comforting Vial"
+  ]
+ },
+ {
+  "id": "digital-bee",
+  "item": "digital-bee",
+  "output": 1,
+  "kind": "shop",
+  "station": "Robo Bear's Shop",
+  "ingredients": [
+   {
+    "item": "red-drive",
+    "qty": 5
+   },
+   {
+    "item": "blue-drive",
+    "qty": 5
+   },
+   {
+    "item": "white-drive",
+    "qty": 5
+   },
+   {
+    "item": "glitched-drive",
+    "qty": 5
+   }
+  ],
+  "currencies": {
+   "honey": 7777777
+  },
+  "requirement": "Diamond Cog Amulet",
+  "sources": [
+   "Robo Bear's Shop"
+  ]
+ },
+ {
+  "id": "electro-magnet",
+  "item": "electro-magnet",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Pro Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 300000
+  },
+  "sources": [
+   "Pro Shop",
+   "Electro-Magnet",
+   "Items"
+  ]
+ },
+ {
+  "id": "elite-barrel",
+  "item": "elite-barrel",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Pro Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 650000
+  },
+  "sources": [
+   "Pro Shop",
+   "Elite Barrel",
+   "Items"
+  ]
+ },
+ {
+  "id": "elite-blue-guard",
+  "item": "elite-blue-guard",
+  "output": 1,
+  "kind": "shop",
+  "station": "Blue HQ",
+  "ingredients": [
+   {
+    "item": "blue-extract",
+    "qty": 3
+   },
+   {
+    "item": "blueberry",
+    "qty": 50
+   },
+   {
+    "item": "royal-jelly",
+    "qty": 5
+   },
+   {
+    "item": "moon-charm",
+    "qty": 15
+   }
+  ],
+  "currencies": {
+   "honey": 5000000
+  },
+  "sources": [
+   "Blue HQ",
+   "Elite Blue Guard",
+   "Items",
+   "Blue Extract",
+   "Blueberry",
+   "Moon Charm"
+  ]
+ },
+ {
+  "id": "elite-red-guard",
+  "item": "elite-red-guard",
+  "output": 1,
+  "kind": "shop",
+  "station": "Red HQ",
+  "ingredients": [
+   {
+    "item": "red-extract",
+    "qty": 3
+   },
+   {
+    "item": "strawberry",
+    "qty": 50
+   },
+   {
+    "item": "royal-jelly",
+    "qty": 5
+   },
+   {
+    "item": "stinger",
+    "qty": 5
+   }
+  ],
+  "currencies": {
+   "honey": 5000000
+  },
+  "sources": [
+   "Red HQ",
+   "Elite Red Guard",
+   "Items",
+   "Stinger",
+   "Red Extract",
+   "Strawberry"
+  ]
+ },
+ {
+  "id": "enzymes",
+  "item": "enzymes",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "royal-jelly",
+    "qty": 10
+   },
+   {
+    "item": "pineapple",
+    "qty": 50
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Pineapple"
+  ]
+ },
+ {
+  "id": "eviction",
+  "item": "eviction",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Mountain Top Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 50000
+  },
+  "sources": [
+   "Mountain Top Shop"
+  ]
+ },
+ {
+  "id": "field-dice",
+  "item": "field-dice",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "soft-wax",
+    "qty": 1
+   },
+   {
+    "item": "whirligig",
+    "qty": 1
+   },
+   {
+    "item": "red-extract",
+    "qty": 1
+   },
+   {
+    "item": "blue-extract",
+    "qty": 1
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Whirligig",
+   "Soft Wax"
+  ]
+ },
+ {
+  "id": "fire-mask",
+  "item": "fire-mask",
+  "output": 1,
+  "kind": "shop",
+  "station": "Red HQ",
+  "ingredients": [
+   {
+    "item": "strawberry",
+    "qty": 500
+   },
+   {
+    "item": "red-extract",
+    "qty": 50
+   },
+   {
+    "item": "enzymes",
+    "qty": 25
+   },
+   {
+    "item": "glue",
+    "qty": 15
+   }
+  ],
+  "currencies": {
+   "honey": 100000000
+  },
+  "sources": [
+   "Red HQ",
+   "Fire Mask",
+   "Items",
+   "Red Extract",
+   "Glue",
+   "Enzymes",
+   "Strawberry"
+  ]
+ },
+ {
+  "id": "glider",
+  "item": "glider",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Mountain Top Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 5000000
+  },
+  "sources": [
+   "Mountain Top Shop",
+   "Glider",
+   "Items"
+  ]
+ },
+ {
+  "id": "glitched-drive",
+  "item": "glitched-drive",
+  "output": 1,
+  "kind": "shop",
+  "station": "Robo Bear's Shop",
+  "ingredients": [
+   {
+    "item": "red-drive",
+    "qty": 5
+   },
+   {
+    "item": "white-drive",
+    "qty": 5
+   },
+   {
+    "item": "blue-drive",
+    "qty": 5
+   }
+  ],
+  "currencies": {
+   "honey": 1000000,
+   "cog": 100
+  },
+  "scaling": {
+   "type": "min",
+   "note": "Honey price rises with each purchase, and two wiki pages give different formulas. The honey total is the first-purchase price per drive, so treat it as a minimum."
+  },
+  "requirement": "Gold Cog Amulet",
+  "sources": [
+   "Robo Bear's Shop",
+   "Items"
+  ]
+ },
+ {
+  "id": "glitter",
+  "item": "glitter",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "moon-charm",
+    "qty": 25
+   },
+   {
+    "item": "magic-bean",
+    "qty": 1
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Magic Bean",
+   "Moon Charm"
+  ]
+ },
+ {
+  "id": "glue",
+  "item": "glue",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "royal-jelly",
+    "qty": 10
+   },
+   {
+    "item": "gumdrops",
+    "qty": 50
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Gumdrops"
+  ]
+ },
+ {
+  "id": "golden-gushers",
+  "item": "golden-gushers",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Badge Bearer's Guild",
+  "ingredients": [],
+  "currencies": {
+   "honey": 333333333
+  },
+  "requirement": "10 different Ace badges",
+  "sources": [
+   "Badge Bearer's Guild",
+   "Items"
+  ]
+ },
+ {
+  "id": "golden-rake",
+  "item": "golden-rake",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Mountain Top Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 20000000
+  },
+  "sources": [
+   "Mountain Top Shop",
+   "Golden Rake",
+   "Items"
+  ]
+ },
+ {
+  "id": "gumdrops",
+  "item": "gumdrops",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "pineapple",
+    "qty": 3
+   },
+   {
+    "item": "strawberry",
+    "qty": 3
+   },
+   {
+    "item": "blueberry",
+    "qty": 3
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Strawberry",
+   "Pineapple",
+   "Blueberry"
+  ]
+ },
+ {
+  "id": "gummy-bee-egg",
+  "item": "gummy-bee-egg",
+  "output": 1,
+  "kind": "shop",
+  "station": "Gummy Bee Egg Claim",
+  "ingredients": [
+   {
+    "item": "gumdrops",
+    "qty": 2500
+   }
+  ],
+  "currencies": {},
+  "requirement": "Not having claimed one before (one per player)",
+  "sources": [
+   "Gummy Bee Egg Claim"
+  ]
+ },
+ {
+  "id": "gummy-boots",
+  "item": "gummy-boots",
+  "output": 1,
+  "kind": "shop",
+  "station": "Gummy Bear's Lair",
+  "ingredients": [
+   {
+    "item": "glue",
+    "qty": 500
+   },
+   {
+    "item": "glitter",
+    "qty": 250
+   },
+   {
+    "item": "red-extract",
+    "qty": 250
+   },
+   {
+    "item": "blue-extract",
+    "qty": 250
+   },
+   {
+    "item": "satisfying-vial",
+    "qty": 1
+   },
+   {
+    "item": "motivating-vial",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 100000000000
+  },
+  "sources": [
+   "Gummy Bear's Lair",
+   "Gummy Boots",
+   "Items",
+   "Red Extract",
+   "Blue Extract",
+   "Glitter",
+   "Glue",
+   "Motivating Vial",
+   "Satisfying Vial"
+  ]
+ },
+ {
+  "id": "gummy-mask",
+  "item": "gummy-mask",
+  "output": 1,
+  "kind": "shop",
+  "station": "Gummy Bear's Lair",
+  "ingredients": [
+   {
+    "item": "glue",
+    "qty": 250
+   },
+   {
+    "item": "enzymes",
+    "qty": 100
+   },
+   {
+    "item": "oil",
+    "qty": 100
+   },
+   {
+    "item": "glitter",
+    "qty": 100
+   },
+   {
+    "item": "satisfying-vial",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 5000000000
+  },
+  "sources": [
+   "Gummy Bear's Lair",
+   "Gummy Mask",
+   "Items",
+   "Satisfying Vial"
+  ]
+ },
+ {
+  "id": "gummyballer",
+  "item": "gummyballer",
+  "output": 1,
+  "kind": "shop",
+  "station": "Gummy Bear's Lair",
+  "ingredients": [
+   {
+    "item": "glue",
+    "qty": 1500
+   },
+   {
+    "item": "gumdrops",
+    "qty": 2000
+   },
+   {
+    "item": "caustic-wax",
+    "qty": 50
+   },
+   {
+    "item": "super-smoothie",
+    "qty": 50
+   },
+   {
+    "item": "turpentine",
+    "qty": 5
+   },
+   {
+    "item": "satisfying-vial",
+    "qty": 3
+   }
+  ],
+  "currencies": {
+   "honey": 10000000000000
+  },
+  "sources": [
+   "Gummy Bear's Lair",
+   "Gummyballer",
+   "Items",
+   "Glue",
+   "Super Smoothie",
+   "Satisfying Vial",
+   "Caustic Wax",
+   "Turpentine"
+  ]
+ },
+ {
+  "id": "hard-wax",
+  "item": "hard-wax",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "soft-wax",
+    "qty": 3
+   },
+   {
+    "item": "enzymes",
+    "qty": 3
+   },
+   {
+    "item": "bitterberry",
+    "qty": 33
+   },
+   {
+    "item": "royal-jelly",
+    "qty": 33
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Enzymes",
+   "Bitterberry",
+   "Soft Wax"
+  ]
+ },
+ {
+  "id": "hasty-guard",
+  "item": "hasty-guard",
+  "output": 1,
+  "kind": "shop",
+  "station": "Pro Shop",
+  "ingredients": [
+   {
+    "item": "moon-charm",
+    "qty": 5
+   }
+  ],
+  "currencies": {
+   "honey": 300000
+  },
+  "sources": [
+   "Pro Shop",
+   "Hasty Guard",
+   "Items",
+   "Moon Charm"
+  ]
+ },
+ {
+  "id": "heat-treated-planter",
+  "item": "heat-treated-planter",
+  "output": 1,
+  "kind": "shop",
+  "station": "Red HQ",
+  "ingredients": [
+   {
+    "item": "magic-bean",
+    "qty": 75
+   },
+   {
+    "item": "red-extract",
+    "qty": 750
+   },
+   {
+    "item": "hard-wax",
+    "qty": 150
+   },
+   {
+    "item": "swirled-wax",
+    "qty": 25
+   },
+   {
+    "item": "turpentine",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 750000000000
+  },
+  "requirement": "150 Gifted Riley Bee quests completed",
+  "sources": [
+   "Red HQ",
+   "Heat-Treated Planter",
+   "Items",
+   "Red Extract",
+   "Magic Bean",
+   "Hard Wax",
+   "Turpentine"
+  ]
+ },
+ {
+  "id": "helmet",
+  "item": "helmet",
+  "output": 1,
+  "kind": "shop",
+  "station": "Noob Shop",
+  "ingredients": [
+   {
+    "item": "pineapple",
+    "qty": 5
+   },
+   {
+    "item": "moon-charm",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 30000
+  },
+  "sources": [
+   "Noob Shop",
+   "Helmet",
+   "Items",
+   "Pineapple",
+   "Moon Charm"
+  ]
+ },
+ {
+  "id": "hiking-boots",
+  "item": "hiking-boots",
+  "output": 1,
+  "kind": "shop",
+  "station": "Pro Shop",
+  "ingredients": [
+   {
+    "item": "blueberry",
+    "qty": 50
+   },
+   {
+    "item": "strawberry",
+    "qty": 50
+   }
+  ],
+  "currencies": {
+   "honey": 2200000
+  },
+  "sources": [
+   "Pro Shop",
+   "Hiking Boots",
+   "Items",
+   "Strawberry",
+   "Blueberry"
+  ]
+ },
+ {
+  "id": "honey-dipper",
+  "item": "honey-dipper",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Pro Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 1500000
+  },
+  "sources": [
+   "Pro Shop",
+   "Honey Dipper",
+   "Items"
+  ]
+ },
+ {
+  "id": "honey-mask",
+  "item": "honey-mask",
+  "output": 1,
+  "kind": "shop",
+  "station": "Badge Bearer's Guild",
+  "ingredients": [
+   {
+    "item": "treat",
+    "qty": 9999
+   },
+   {
+    "item": "oil",
+    "qty": 50
+   },
+   {
+    "item": "enzymes",
+    "qty": 25
+   },
+   {
+    "item": "gold-egg",
+    "qty": 5
+   }
+  ],
+  "currencies": {
+   "honey": 100000000
+  },
+  "requirement": "1 Ace badge to enter the Ace Shop",
+  "sources": [
+   "Badge Bearer's Guild",
+   "Honey Mask",
+   "Items",
+   "Oil",
+   "Enzymes",
+   "Treat"
+  ]
+ },
+ {
+  "id": "honeycomb-belt",
+  "item": "honeycomb-belt",
+  "output": 1,
+  "kind": "shop",
+  "station": "Badge Bearer's Guild",
+  "ingredients": [
+   {
+    "item": "enzymes",
+    "qty": 50
+   },
+   {
+    "item": "glue",
+    "qty": 50
+   },
+   {
+    "item": "oil",
+    "qty": 25
+   }
+  ],
+  "currencies": {
+   "honey": 75000000
+  },
+  "requirement": "1 Ace badge to enter the Ace Shop",
+  "sources": [
+   "Badge Bearer's Guild",
+   "Honeycomb Belt",
+   "Items",
+   "Glue",
+   "Oil",
+   "Enzymes"
+  ]
+ },
+ {
+  "id": "hydroponic-planter",
+  "item": "hydroponic-planter",
+  "output": 1,
+  "kind": "shop",
+  "station": "Blue HQ",
+  "ingredients": [
+   {
+    "item": "magic-bean",
+    "qty": 75
+   },
+   {
+    "item": "blue-extract",
+    "qty": 750
+   },
+   {
+    "item": "soft-wax",
+    "qty": 500
+   },
+   {
+    "item": "caustic-wax",
+    "qty": 25
+   },
+   {
+    "item": "turpentine",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 750000000000
+  },
+  "requirement": "150 Gifted Bucko Bee quests completed",
+  "sources": [
+   "Blue HQ",
+   "Hydroponic Planter",
+   "Items",
+   "Blue Extract",
+   "Magic Bean",
+   "Soft Wax",
+   "Caustic Wax",
+   "Turpentine"
+  ]
+ },
+ {
+  "id": "jar",
+  "item": "jar",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Noob Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 650
+  },
+  "sources": [
+   "Noob Shop",
+   "Jar",
+   "Items"
+  ]
+ },
+ {
+  "id": "loaded-dice",
+  "item": "loaded-dice",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "smooth-dice",
+    "qty": 3
+   },
+   {
+    "item": "hard-wax",
+    "qty": 3
+   },
+   {
+    "item": "oil",
+    "qty": 3
+   },
+   {
+    "item": "glue",
+    "qty": 1
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Oil",
+   "Smooth Dice",
+   "Hard Wax"
+  ]
+ },
+ {
+  "id": "looker-guard",
+  "item": "looker-guard",
+  "output": 1,
+  "kind": "shop",
+  "station": "Pro Shop",
+  "ingredients": [
+   {
+    "item": "sunflower-seed",
+    "qty": 25
+   }
+  ],
+  "currencies": {
+   "honey": 300000
+  },
+  "sources": [
+   "Pro Shop",
+   "Looker Guard",
+   "Items",
+   "Sunflower Seed"
+  ]
+ },
+ {
+  "id": "magnet",
+  "item": "magnet",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Noob Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 5500
+  },
+  "sources": [
+   "Noob Shop",
+   "Magnet",
+   "Items"
+  ]
+ },
+ {
+  "id": "mega-jug",
+  "item": "mega-jug",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Pro Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 50000
+  },
+  "sources": [
+   "Pro Shop",
+   "Mega-Jug",
+   "Items"
+  ]
+ },
+ {
+  "id": "mondo-belt-bag",
+  "item": "mondo-belt-bag",
+  "output": 1,
+  "kind": "shop",
+  "station": "Mountain Top Shop",
+  "ingredients": [
+   {
+    "item": "pineapple",
+    "qty": 150
+   },
+   {
+    "item": "sunflower-seed",
+    "qty": 150
+   },
+   {
+    "item": "stinger",
+    "qty": 10
+   },
+   {
+    "item": "soft-wax",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 12400000
+  },
+  "sources": [
+   "Mountain Top Shop",
+   "Mondo Belt Bag",
+   "Items",
+   "Stinger",
+   "Sunflower Seed",
+   "Soft Wax"
+  ]
+ },
+ {
+  "id": "moon-amulet",
+  "item": "moon-amulet",
+  "output": 1,
+  "kind": "generator",
+  "station": "Moon Amulet Generator",
+  "ingredients": [
+   {
+    "item": "moon-charm",
+    "qty": 100
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Moon Amulet Generator"
+  ]
+ },
+ {
+  "id": "moon-charm",
+  "item": "moon-charm",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "royal-jelly",
+    "qty": 1
+   },
+   {
+    "item": "pineapple",
+    "qty": 5
+   },
+   {
+    "item": "gumdrops",
+    "qty": 5
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Gumdrops",
+   "Pineapple"
+  ]
+ },
+ {
+  "id": "oil",
+  "item": "oil",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "royal-jelly",
+    "qty": 10
+   },
+   {
+    "item": "sunflower-seed",
+    "qty": 50
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Sunflower Seed"
+  ]
+ },
+ {
+  "id": "paper-planter",
+  "item": "paper-planter",
+  "output": 1,
+  "kind": "shop",
+  "station": "Pro Shop",
+  "ingredients": [
+   {
+    "item": "sunflower-seed",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 25000
+  },
+  "sources": [
+   "Pro Shop",
+   "Items",
+   "Sunflower Seed"
+  ]
+ },
+ {
+  "id": "parachute",
+  "item": "parachute",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Pro Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 500000
+  },
+  "sources": [
+   "Pro Shop",
+   "Parachute",
+   "Items"
+  ]
+ },
+ {
+  "id": "pesticide-planter",
+  "item": "pesticide-planter",
+  "output": 1,
+  "kind": "shop",
+  "station": "Dapper Bear's Shop",
+  "ingredients": [
+   {
+    "item": "magic-bean",
+    "qty": 25
+   },
+   {
+    "item": "neonberry",
+    "qty": 25
+   },
+   {
+    "item": "glue",
+    "qty": 15
+   },
+   {
+    "item": "caustic-wax",
+    "qty": 3
+   },
+   {
+    "item": "hard-wax",
+    "qty": 10
+   }
+  ],
+  "currencies": {
+   "honey": 750000000
+  },
+  "sources": [
+   "Dapper Bear's Shop",
+   "Pesticide Planter",
+   "Items",
+   "Magic Bean",
+   "Neonberry",
+   "Hard Wax",
+   "Caustic Wax"
+  ]
+ },
+ {
+  "id": "petal-belt",
+  "item": "petal-belt",
+  "output": 1,
+  "kind": "shop",
+  "station": "Petal Shop",
+  "ingredients": [
+   {
+    "item": "star-jelly",
+    "qty": 25
+   },
+   {
+    "item": "glitter",
+    "qty": 50
+   },
+   {
+    "item": "glue",
+    "qty": 100
+   },
+   {
+    "item": "spirit-petal",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 15000000000
+  },
+  "sources": [
+   "Petal Shop",
+   "Petal Belt",
+   "Items",
+   "Glitter",
+   "Glue",
+   "Spirit Petal"
+  ]
+ },
+ {
+  "id": "petal-planter",
+  "item": "petal-planter",
+  "output": 1,
+  "kind": "shop",
+  "station": "Petal Shop",
+  "ingredients": [
+   {
+    "item": "magic-bean",
+    "qty": 100
+   },
+   {
+    "item": "glitter",
+    "qty": 100
+   },
+   {
+    "item": "soft-wax",
+    "qty": 250
+   },
+   {
+    "item": "swirled-wax",
+    "qty": 50
+   },
+   {
+    "item": "super-smoothie",
+    "qty": 25
+   }
+  ],
+  "currencies": {
+   "honey": 5000000000000
+  },
+  "sources": [
+   "Petal Shop",
+   "Petal Planter",
+   "Items",
+   "Glitter",
+   "Super Smoothie",
+   "Magic Bean",
+   "Soft Wax",
+   "Swirled Wax"
+  ]
+ },
+ {
+  "id": "petal-wand",
+  "item": "petal-wand",
+  "output": 1,
+  "kind": "shop",
+  "station": "Petal Shop",
+  "ingredients": [
+   {
+    "item": "spirit-petal",
+    "qty": 1
+   },
+   {
+    "item": "star-jelly",
+    "qty": 10
+   },
+   {
+    "item": "glitter",
+    "qty": 25
+   },
+   {
+    "item": "enzymes",
+    "qty": 75
+   }
+  ],
+  "currencies": {
+   "honey": 1500000000
+  },
+  "sources": [
+   "Petal Shop",
+   "Petal Wand",
+   "Items",
+   "Glitter",
+   "Enzymes",
+   "Spirit Petal"
+  ]
+ },
+ {
+  "id": "plastic-planter",
+  "item": "plastic-planter",
+  "output": 1,
+  "kind": "shop",
+  "station": "Dapper Bear's Shop",
+  "ingredients": [
+   {
+    "item": "magic-bean",
+    "qty": 3
+   },
+   {
+    "item": "soft-wax",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 750000
+  },
+  "sources": [
+   "Dapper Bear's Shop",
+   "Plastic Planter",
+   "Items",
+   "Soft Wax"
+  ]
+ },
+ {
+  "id": "porcelain-dipper",
+  "item": "porcelain-dipper",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Mountain Top Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 150000000
+  },
+  "sources": [
+   "Mountain Top Shop",
+   "Porcelain Dipper",
+   "Items"
+  ]
+ },
+ {
+  "id": "porcelain-port-o-hive",
+  "item": "porcelain-port-o-hive",
+  "output": 1,
+  "kind": "shop",
+  "station": "Mountain Top Shop",
+  "ingredients": [
+   {
+    "item": "glitter",
+    "qty": 3
+   },
+   {
+    "item": "soft-wax",
+    "qty": 3
+   },
+   {
+    "item": "moon-charm",
+    "qty": 10
+   }
+  ],
+  "currencies": {
+   "honey": 250000000
+  },
+  "sources": [
+   "Mountain Top Shop",
+   "Porcelain Port-O-Hive",
+   "Items",
+   "Moon Charm",
+   "Soft Wax"
+  ]
+ },
+ {
+  "id": "port-o-hive",
+  "item": "port-o-hive",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Pro Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 1250000
+  },
+  "sources": [
+   "Pro Shop",
+   "Port-O-Hive",
+   "Items"
+  ]
+ },
+ {
+  "id": "propeller-hat",
+  "item": "propeller-hat",
+  "output": 1,
+  "kind": "shop",
+  "station": "Pro Shop",
+  "ingredients": [
+   {
+    "item": "gumdrops",
+    "qty": 25
+   },
+   {
+    "item": "pineapple",
+    "qty": 100
+   },
+   {
+    "item": "moon-charm",
+    "qty": 5
+   }
+  ],
+  "currencies": {
+   "honey": 2500000
+  },
+  "sources": [
+   "Pro Shop",
+   "Propeller Hat",
+   "Items",
+   "Gumdrops",
+   "Pineapple",
+   "Moon Charm"
+  ]
+ },
+ {
+  "id": "pulsar",
+  "item": "pulsar",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Pro Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 125000
+  },
+  "sources": [
+   "Pro Shop",
+   "Pulsar",
+   "Items"
+  ]
+ },
+ {
+  "id": "purple-potion",
+  "item": "purple-potion",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "neonberry",
+    "qty": 3
+   },
+   {
+    "item": "red-extract",
+    "qty": 3
+   },
+   {
+    "item": "blue-extract",
+    "qty": 3
+   },
+   {
+    "item": "glue",
+    "qty": 3
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Red Extract",
+   "Blue Extract",
+   "Glue",
+   "Neonberry"
+  ]
+ },
+ {
+  "id": "rake",
+  "item": "rake",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Noob Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 800
+  },
+  "sources": [
+   "Noob Shop",
+   "Rake",
+   "Items"
+  ]
+ },
+ {
+  "id": "red-clay-planter",
+  "item": "red-clay-planter",
+  "output": 1,
+  "kind": "shop",
+  "station": "Red HQ",
+  "ingredients": [
+   {
+    "item": "magic-bean",
+    "qty": 5
+   },
+   {
+    "item": "red-extract",
+    "qty": 15
+   },
+   {
+    "item": "soft-wax",
+    "qty": 20
+   }
+  ],
+  "currencies": {
+   "honey": 10000000
+  },
+  "sources": [
+   "Red HQ",
+   "Red Clay Planter",
+   "Items",
+   "Red Extract",
+   "Magic Bean",
+   "Soft Wax"
+  ]
+ },
+ {
+  "id": "red-drive",
+  "item": "red-drive",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Robo Bear's Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 250000,
+   "cog": 50
+  },
+  "scaling": {
+   "type": "square",
+   "note": "The nth Red Drive you buy costs 250,000 × n² honey. Totals assume you have bought none before."
+  },
+  "sources": [
+   "Robo Bear's Shop",
+   "Items"
+  ]
+ },
+ {
+  "id": "red-extract",
+  "item": "red-extract",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "royal-jelly",
+    "qty": 10
+   },
+   {
+    "item": "strawberry",
+    "qty": 50
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Strawberry"
+  ]
+ },
+ {
+  "id": "red-guard",
+  "item": "red-guard",
+  "output": 1,
+  "kind": "shop",
+  "station": "Red HQ",
+  "ingredients": [
+   {
+    "item": "strawberry",
+    "qty": 50
+   },
+   {
+    "item": "royal-jelly",
+    "qty": 1
+   },
+   {
+    "item": "stinger",
+    "qty": 1
+   }
+  ],
+  "currencies": {
+   "honey": 750000
+  },
+  "sources": [
+   "Red HQ",
+   "Red Guard",
+   "Items",
+   "Stinger",
+   "Strawberry"
+  ]
+ },
+ {
+  "id": "red-port-o-hive",
+  "item": "red-port-o-hive",
+  "output": 1,
+  "kind": "shop",
+  "station": "Red HQ",
+  "ingredients": [
+   {
+    "item": "red-extract",
+    "qty": 2
+   },
+   {
+    "item": "soft-wax",
+    "qty": 2
+   }
+  ],
+  "currencies": {
+   "honey": 12500000
+  },
+  "sources": [
+   "Red HQ",
+   "Red Port-O-Hive",
+   "Items",
+   "Red Extract",
+   "Soft Wax"
+  ]
+ },
+ {
+  "id": "riley-guard",
+  "item": "riley-guard",
+  "output": 1,
+  "kind": "shop",
+  "station": "Red HQ",
+  "ingredients": [
+   {
+    "item": "red-extract",
+    "qty": 10
+   },
+   {
+    "item": "strawberry",
+    "qty": 100
+   },
+   {
+    "item": "glue",
+    "qty": 5
+   },
+   {
+    "item": "stinger",
+    "qty": 25
+   }
+  ],
+  "currencies": {
+   "honey": 30000000
+  },
+  "sources": [
+   "Red HQ",
+   "Riley Guard",
+   "Items",
+   "Stinger",
+   "Red Extract",
+   "Glue",
+   "Strawberry"
+  ]
+ },
+ {
+  "id": "scissors",
+  "item": "scissors",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Pro Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 850000
+  },
+  "sources": [
+   "Pro Shop",
+   "Scissors",
+   "Items"
+  ]
+ },
+ {
+  "id": "scythe",
+  "item": "scythe",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Red HQ",
+  "ingredients": [],
+  "currencies": {
+   "honey": 3500000
+  },
+  "sources": [
+   "Red HQ",
+   "Scythe",
+   "Items"
+  ]
+ },
+ {
+  "id": "silver-soakers",
+  "item": "silver-soakers",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Badge Bearer's Guild",
+  "ingredients": [],
+  "currencies": {
+   "honey": 22222222
+  },
+  "requirement": "10 different Hotshot badges",
+  "sources": [
+   "Badge Bearer's Guild",
+   "Items"
+  ]
+ },
+ {
+  "id": "smooth-dice",
+  "item": "smooth-dice",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "field-dice",
+    "qty": 3
+   },
+   {
+    "item": "soft-wax",
+    "qty": 3
+   },
+   {
+    "item": "whirligig",
+    "qty": 3
+   },
+   {
+    "item": "oil",
+    "qty": 3
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Whirligig",
+   "Oil",
+   "Field Dice",
+   "Soft Wax"
+  ]
+ },
+ {
+  "id": "soft-wax",
+  "item": "soft-wax",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "honeysuckle",
+    "qty": 5
+   },
+   {
+    "item": "oil",
+    "qty": 1
+   },
+   {
+    "item": "enzymes",
+    "qty": 1
+   },
+   {
+    "item": "royal-jelly",
+    "qty": 10
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Honeysuckle",
+   "Oil",
+   "Enzymes"
+  ]
+ },
+ {
+  "id": "spark-staff",
+  "item": "spark-staff",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Mountain Top Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 60000000
+  },
+  "sources": [
+   "Mountain Top Shop",
+   "Spark Staff",
+   "Items"
+  ]
+ },
+ {
+  "id": "star-amulet-bronze",
+  "item": "star-amulet",
+  "label": "Bronze",
+  "output": 1,
+  "kind": "generator",
+  "station": "Star Hall",
+  "ingredients": [],
+  "currencies": {
+   "honey": 25000000
+  },
+  "requirement": "5 gifted bee types discovered",
+  "sources": [
+   "Star Hall"
+  ]
+ },
+ {
+  "id": "star-amulet-diamond",
+  "item": "star-amulet",
+  "label": "Diamond",
+  "output": 1,
+  "kind": "generator",
+  "station": "Star Hall",
+  "ingredients": [],
+  "currencies": {
+   "honey": 1000000000
+  },
+  "requirement": "30 gifted bee types discovered",
+  "sources": [
+   "Star Hall"
+  ]
+ },
+ {
+  "id": "star-amulet-gold",
+  "item": "star-amulet",
+  "label": "Gold",
+  "output": 1,
+  "kind": "generator",
+  "station": "Star Hall",
+  "ingredients": [],
+  "currencies": {
+   "honey": 250000000
+  },
+  "requirement": "20 gifted bee types discovered",
+  "sources": [
+   "Star Hall"
+  ]
+ },
+ {
+  "id": "star-amulet-silver",
+  "item": "star-amulet",
+  "label": "Silver",
+  "output": 1,
+  "kind": "generator",
+  "station": "Star Hall",
+  "ingredients": [],
+  "currencies": {
+   "honey": 50000000
+  },
+  "requirement": "10 gifted bee types discovered",
+  "sources": [
+   "Star Hall"
+  ]
+ },
+ {
+  "id": "star-amulet-supreme",
+  "item": "star-amulet",
+  "label": "Supreme",
+  "output": 1,
+  "kind": "generator",
+  "station": "Star Hall",
+  "ingredients": [],
+  "currencies": {
+   "honey": 10000000000
+  },
+  "requirement": "40 gifted bee types discovered",
+  "sources": [
+   "Star Hall"
+  ]
+ },
+ {
+  "id": "star-amulet-supreme-two-guaranteed-passives",
+  "item": "star-amulet",
+  "label": "Supreme, two guaranteed passives",
+  "output": 1,
+  "kind": "generator",
+  "station": "Star Hall",
+  "ingredients": [],
+  "currencies": {
+   "honey": 500000000000
+  },
+  "requirement": "40 gifted bee types discovered",
+  "sources": [
+   "Star Hall"
+  ]
+ },
+ {
+  "id": "star-jelly",
+  "item": "star-jelly",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "royal-jelly",
+    "qty": 100
+   },
+   {
+    "item": "glitter",
+    "qty": 3
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Glitter"
+  ]
+ },
+ {
+  "id": "sticker-seeker",
+  "item": "sticker-seeker",
+  "output": 1,
+  "kind": "shop",
+  "station": "Hub Field Shop",
+  "ingredients": [
+   {
+    "item": "glue",
+    "qty": 1
+   },
+   {
+    "item": "oil",
+    "qty": 1
+   },
+   {
+    "item": "soft-wax",
+    "qty": 5
+   },
+   {
+    "item": "neonberry",
+    "qty": 5
+   },
+   {
+    "item": "micro-converter",
+    "qty": 10
+   }
+  ],
+  "currencies": {
+   "honey": 7000000
+  },
+  "sources": [
+   "Hub Field Shop",
+   "Sticker-Seeker",
+   "Items",
+   "Micro-Converter",
+   "Glue",
+   "Oil",
+   "Neonberry",
+   "Soft Wax"
+  ]
+ },
+ {
+  "id": "strange-goggles",
+  "item": "strange-goggles",
+  "output": 1,
+  "kind": "shop",
+  "station": "Noob Shop",
+  "ingredients": [
+   {
+    "item": "micro-converter",
+    "qty": 1
+   },
+   {
+    "item": "7-pronged-cog",
+    "qty": 7
+   }
+  ],
+  "currencies": {
+   "honey": 77
+  },
+  "sources": [
+   "Noob Shop",
+   "Strange Goggles",
+   "Items"
+  ]
+ },
+ {
+  "id": "super-scooper",
+  "item": "super-scooper",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Pro Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 40000
+  },
+  "sources": [
+   "Pro Shop",
+   "Super-Scooper",
+   "Items"
+  ]
+ },
+ {
+  "id": "super-smoothie",
+  "item": "super-smoothie",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "neonberry",
+    "qty": 3
+   },
+   {
+    "item": "star-jelly",
+    "qty": 3
+   },
+   {
+    "item": "purple-potion",
+    "qty": 3
+   },
+   {
+    "item": "tropical-drink",
+    "qty": 6
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Tropical Drink",
+   "Purple Potion",
+   "Neonberry"
+  ]
+ },
+ {
+  "id": "swirled-wax",
+  "item": "swirled-wax",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "hard-wax",
+    "qty": 3
+   },
+   {
+    "item": "soft-wax",
+    "qty": 9
+   },
+   {
+    "item": "purple-potion",
+    "qty": 6
+   },
+   {
+    "item": "royal-jelly",
+    "qty": 3333
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Purple Potion",
+   "Soft Wax",
+   "Hard Wax"
+  ]
+ },
+ {
+  "id": "tacky-planter",
+  "item": "tacky-planter",
+  "output": 1,
+  "kind": "shop",
+  "station": "Dapper Bear's Shop",
+  "ingredients": [
+   {
+    "item": "magic-bean",
+    "qty": 10
+   },
+   {
+    "item": "purple-potion",
+    "qty": 1
+   },
+   {
+    "item": "hard-wax",
+    "qty": 5
+   },
+   {
+    "item": "soft-wax",
+    "qty": 20
+   }
+  ],
+  "currencies": {
+   "honey": 50000000
+  },
+  "sources": [
+   "Dapper Bear's Shop",
+   "Tacky Planter",
+   "Items",
+   "Magic Bean",
+   "Soft Wax",
+   "Hard Wax"
+  ]
+ },
+ {
+  "id": "the-planter-of-plenty",
+  "item": "the-planter-of-plenty",
+  "output": 1,
+  "kind": "shop",
+  "station": "Dapper Bear's Shop",
+  "ingredients": [
+   {
+    "item": "magic-bean",
+    "qty": 500
+   },
+   {
+    "item": "super-smoothie",
+    "qty": 100
+   },
+   {
+    "item": "swirled-wax",
+    "qty": 100
+   },
+   {
+    "item": "caustic-wax",
+    "qty": 100
+   },
+   {
+    "item": "turpentine",
+    "qty": 25
+   }
+  ],
+  "currencies": {
+   "honey": 100000000000000
+  },
+  "sources": [
+   "Dapper Bear's Shop",
+   "The Planter Of Plenty",
+   "Items",
+   "Super Smoothie",
+   "Magic Bean",
+   "Caustic Wax",
+   "Swirled Wax",
+   "Turpentine"
+  ]
+ },
+ {
+  "id": "the-supreme-saturator",
+  "item": "the-supreme-saturator",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Badge Bearer's Guild",
+  "ingredients": [],
+  "currencies": {
+   "honey": 55555555555
+  },
+  "requirement": "10 different Grandmaster badges",
+  "sources": [
+   "Badge Bearer's Guild",
+   "Items"
+  ]
+ },
+ {
+  "id": "tide-popper",
+  "item": "tide-popper",
+  "output": 1,
+  "kind": "shop",
+  "station": "Blue HQ",
+  "ingredients": [
+   {
+    "item": "blue-extract",
+    "qty": 1500
+   },
+   {
+    "item": "stinger",
+    "qty": 150
+   },
+   {
+    "item": "tropical-drink",
+    "qty": 150
+   },
+   {
+    "item": "swirled-wax",
+    "qty": 75
+   },
+   {
+    "item": "super-smoothie",
+    "qty": 50
+   },
+   {
+    "item": "comforting-vial",
+    "qty": 3
+   }
+  ],
+  "currencies": {
+   "honey": 2500000000000
+  },
+  "requirement": "250 Gifted Bucko Bee quests completed",
+  "sources": [
+   "Blue HQ",
+   "Tide Popper",
+   "Items",
+   "Stinger",
+   "Blue Extract",
+   "Tropical Drink",
+   "Comforting Vial",
+   "Swirled Wax"
+  ]
+ },
+ {
+  "id": "tropical-drink",
+  "item": "tropical-drink",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "coconut",
+    "qty": 10
+   },
+   {
+    "item": "enzymes",
+    "qty": 2
+   },
+   {
+    "item": "oil",
+    "qty": 2
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Coconut",
+   "Oil",
+   "Enzymes"
+  ]
+ },
+ {
+  "id": "turpentine",
+  "item": "turpentine",
+  "output": 1,
+  "kind": "blender",
+  "station": "Blender",
+  "ingredients": [
+   {
+    "item": "super-smoothie",
+    "qty": 10
+   },
+   {
+    "item": "caustic-wax",
+    "qty": 10
+   },
+   {
+    "item": "star-jelly",
+    "qty": 100
+   },
+   {
+    "item": "honeysuckle",
+    "qty": 1000
+   }
+  ],
+  "currencies": {},
+  "sources": [
+   "Blender",
+   "Items",
+   "Honeysuckle",
+   "Super Smoothie",
+   "Caustic Wax"
+  ]
+ },
+ {
+  "id": "vacuum",
+  "item": "vacuum",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Noob Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 14000
+  },
+  "sources": [
+   "Noob Shop",
+   "Vacuum",
+   "Items"
+  ]
+ },
+ {
+  "id": "vicious-bee-egg",
+  "item": "vicious-bee-egg",
+  "output": 1,
+  "kind": "shop",
+  "station": "Vicious Bee Egg Claim",
+  "ingredients": [
+   {
+    "item": "stinger",
+    "qty": 250
+   }
+  ],
+  "currencies": {},
+  "requirement": "Not having claimed one before (one per player)",
+  "sources": [
+   "Vicious Bee Egg Claim"
+  ]
+ },
+ {
+  "id": "white-drive",
+  "item": "white-drive",
+  "output": 1,
+  "kind": "purchase",
+  "station": "Robo Bear's Shop",
+  "ingredients": [],
+  "currencies": {
+   "honey": 250000,
+   "cog": 50
+  },
+  "scaling": {
+   "type": "square",
+   "note": "The nth White Drive you buy costs 250,000 × n² honey. Totals assume you have bought none before."
+  },
+  "sources": [
+   "Robo Bear's Shop",
+   "Items"
+  ]
+ }
+]

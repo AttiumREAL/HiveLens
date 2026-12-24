@@ -1,0 +1,13 @@
+/* The loading screen. It is in the page itself, so it shows before any code has loaded. */
+#honey, #splash { position: fixed; inset: 0; z-index: 200; }
+#honey { display: none; background: radial-gradient(circle at 40% 30%, #ffdf6b, #ffb91a 55%, #e79400); }
+#splash { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; background: #151a16 radial-gradient(circle at 50% 42%, #2a3326, #151a16 60%); color: #f3f0e4; font: 400 15px/1.4 "Rubik Variable", "Segoe UI", system-ui, sans-serif; text-align: center; }
+#splash img { animation: hover 2.6s ease-in-out infinite; } #splash b { font-size: 34px; font-weight: 650; line-height: 1.2; } #splash span { color: #ffc93c; font-size: 17px; }
+#splash i { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.cells { width: 132px; margin-top: 22px; } .cells path { fill: #ffc93c; stroke: #ffc93c; stroke-width: 2; stroke-linejoin: round; fill-opacity: .08; animation: fill 1.2s calc(var(--i) * .18s) ease-in-out infinite; }
+@keyframes fill { 0%, 70%, 100% { fill-opacity: .08; } 30% { fill-opacity: 1; } }
+@keyframes hover { 50% { transform: translateY(-9px); } }
+/* While the menu opens or folds, only the moving parts are painted. The window behind them is see-through. */
+.staging body { background: none !important; } .staging #honey { display: block; } .staging #root { position: relative; z-index: 202; background: var(--bg, #151a16); }
+.folded body { background: none !important; } .folded :is(#root, #splash, #honey) { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) { #splash img, .cells path { animation: none; } }
