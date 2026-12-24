@@ -1,29 +1,78 @@
 name: Windows build
+# A release tag points at a commit of main, so testing main once is enough. Its cache also serves the next run.
 on:
   push:
-    tags: ['v*']
+    branches: [main]
   pull_request:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  CARGO_INCREMENTAL: 0
+defaults:
+  run:
+    shell: bash
 jobs:
-  build:
+  pages:
     runs-on: windows-latest
-    timeout-minutes: 60
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npx vite build
+      - run: npm run test:pages
+      - run: npm run test:planner
+  program:
+    runs-on: windows-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm }
       - run: rustup toolchain install stable --profile minimal --target x86_64-pc-windows-msvc
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            target/release/.fingerprint
+            target/release/build
+            target/release/deps
+          key: program-${{ runner.os }}-${{ hashFiles('Cargo.lock', 'Cargo.toml') }}
+          restore-keys: program-${{ runner.os }}-
       - run: npm ci
-      - run: npm run typecheck
-      - run: npm test
       - run: npm run pages
-      - run: npm run test:pages
-      - run: npm run test:planner
       - run: cargo test --release -p scanner --test reference
       - run: npx tauri build --config src-tauri/unsigned.json
-      - run: npm run test:native
       - run: npm run package
       - uses: actions/upload-artifact@v4
         with: { name: HiveLens, path: release/* }
+  native:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: rustup toolchain install stable --profile minimal --target x86_64-pc-windows-msvc
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            target/debug/.fingerprint
+            target/debug/build
+            target/debug/deps
+          key: native-${{ runner.os }}-${{ hashFiles('Cargo.lock', 'Cargo.toml') }}
+          restore-keys: native-${{ runner.os }}-
+      - run: npm ci
+      - run: npx vite build
+      # These tests do no image work, so the libraries need no slow optimisation here.
+      - run: cargo test -p bss-planner --lib --config 'profile.dev.package."*".opt-level=0' --config 'profile.dev.debug=false'
