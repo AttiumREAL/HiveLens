@@ -1,0 +1,415 @@
+{
+ "basic-bee": {
+  "file": "assets/guide/basic-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/7/76/Basic_Bee.png/revision/latest?cb=20200403233713",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Basic_Bee.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-03"
+ },
+ "cool-bee": {
+  "file": "assets/guide/cool-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/8/8b/Cool_Bee.png/revision/latest?cb=20200403235805",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Cool_Bee.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-03"
+ },
+ "hasty-bee": {
+  "file": "assets/guide/hasty-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/b/be/Hasty_Bee.png/revision/latest?cb=20200403235822",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Hasty_Bee.png",
+  "uploader": "Cbkguy",
+  "uploaded": "2020-04-03"
+ },
+ "rad-bee": {
+  "file": "assets/guide/rad-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/8/8d/Rad_Bee.png/revision/latest?cb=20200403235554",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Rad_Bee.png",
+  "uploader": "Cbkguy",
+  "uploaded": "2020-04-03"
+ },
+ "bucko-bee": {
+  "file": "assets/guide/bucko-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/3/30/Bucko_Bee.png/revision/latest?cb=20200403235749",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Bucko_Bee.png",
+  "uploader": "JesseTheBeast",
+  "uploaded": "2020-04-03"
+ },
+ "exhausted-bee": {
+  "file": "assets/guide/exhausted-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/d/d2/Exhausted_Bee.png/revision/latest?cb=20200403235905",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Exhausted_Bee.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-03"
+ },
+ "frosty-bee": {
+  "file": "assets/guide/frosty-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/f/fb/Frosty_Bee.png/revision/latest?cb=20200403235930",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Frosty_Bee.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-03"
+ },
+ "rage-bee": {
+  "file": "assets/guide/rage-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/7/7b/Rage_Bee.png/revision/latest?cb=20200404000023",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Rage_Bee.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-04"
+ },
+ "riley-bee": {
+  "file": "assets/guide/riley-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/6/64/Riley_Bee.png/revision/latest?cb=20200404000004",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Riley_Bee.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-04"
+ },
+ "shocked-bee": {
+  "file": "assets/guide/shocked-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/c/c0/Shocked_Bee.png/revision/latest?cb=20200404000019",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Shocked_Bee.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-04"
+ },
+ "baby-bee": {
+  "file": "assets/guide/baby-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/1/1f/Baby_Bee.png/revision/latest?cb=20200403235158",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Baby_Bee.png",
+  "uploader": "Cbkguy",
+  "uploaded": "2020-04-03"
+ },
+ "diamond-bee": {
+  "file": "assets/guide/diamond-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/0/0a/Diamond_Bee.png/revision/latest?cb=20200403234546",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Diamond_Bee.png",
+  "uploader": "Cbkguy",
+  "uploaded": "2020-04-03"
+ },
+ "ninja-bee": {
+  "file": "assets/guide/ninja-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/9/97/Ninja_Bee.png/revision/latest?cb=20200403235002",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Ninja_Bee.png",
+  "uploader": "Cbkguy",
+  "uploaded": "2020-04-03"
+ },
+ "shy-bee": {
+  "file": "assets/guide/shy-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/e/e8/Shy_Bee.png/revision/latest?cb=20200403235237",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Shy_Bee.png",
+  "uploader": "Cbkguy",
+  "uploaded": "2020-04-03"
+ },
+ "looker-bee": {
+  "file": "assets/guide/looker-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/5/5d/Looker_Bee.png/revision/latest?cb=20200403235630",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Looker_Bee.png",
+  "uploader": "Cbkguy",
+  "uploaded": "2020-04-03"
+ },
+ "commander-bee": {
+  "file": "assets/guide/commander-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/0/0e/Commander_Bee.png/revision/latest?cb=20200403235837",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Commander_Bee.png",
+  "uploader": "JesseTheBeast",
+  "uploaded": "2020-04-03"
+ },
+ "music-bee": {
+  "file": "assets/guide/music-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/3/38/Music_Bee.png/revision/latest?cb=20200403234902",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Music_Bee.png",
+  "uploader": "Cbkguy",
+  "uploaded": "2020-04-03"
+ },
+ "photon-bee": {
+  "file": "assets/guide/photon-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/a/a6/Photon_Bee.png/revision/latest?cb=20200404000039",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Photon_Bee.png",
+  "uploader": "DvH2",
+  "uploaded": "2020-04-04"
+ },
+ "tabby-bee": {
+  "file": "assets/guide/tabby-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/b/b2/Tabby_Bee.png/revision/latest?cb=20200404000127",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Tabby_Bee.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-04"
+ },
+ "crimson-bee": {
+  "file": "assets/guide/crimson-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/5/5f/Crimson_Bee.png/revision/latest?cb=20200404000015",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Crimson_Bee.png",
+  "uploader": "DvH2",
+  "uploaded": "2020-04-04"
+ },
+ "cobalt-bee": {
+  "file": "assets/guide/cobalt-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/5/5c/Cobalt_Bee.png/revision/latest?cb=20200403235949",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Cobalt_Bee.png",
+  "uploader": "DvH2",
+  "uploaded": "2020-04-03"
+ },
+ "puppy-bee": {
+  "file": "assets/guide/puppy-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/0/01/Puppy_Bee.png/revision/latest?cb=20200404000127",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Puppy_Bee.png",
+  "uploader": "DvH2",
+  "uploaded": "2020-04-04"
+ },
+ "vicious-bee": {
+  "file": "assets/guide/vicious-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/1/1f/Vicious_Bee.png/revision/latest?cb=20200404000135",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Vicious_Bee.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-04"
+ },
+ "carpenter-bee": {
+  "file": "assets/guide/carpenter-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/7/75/Carpenter_Bee.png/revision/latest?cb=20200403235126",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Carpenter_Bee.png",
+  "uploader": "Cbkguy",
+  "uploaded": "2020-04-03"
+ },
+ "festive-bee": {
+  "file": "assets/guide/festive-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/2/23/Festive_Bee.png/revision/latest?cb=20200404000059",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Festive_Bee.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-04"
+ },
+ "bear-bee": {
+  "file": "assets/guide/bear-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/a/a9/Bear_Bee.png/revision/latest?cb=20190402203940",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Bear_Bee.png",
+  "uploader": "RolledOut34",
+  "uploaded": "2019-04-02"
+ },
+ "science-bear": {
+  "file": "assets/guide/science-bear.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/a/a5/Science.png/revision/latest?cb=20200403234044",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Science.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-03"
+ },
+ "brown-bear": {
+  "file": "assets/guide/brown-bear.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/0/06/Brown.png/revision/latest?cb=20190402221124",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Brown.png",
+  "uploader": "RolledOut34",
+  "uploaded": "2019-04-02"
+ },
+ "panda-bear": {
+  "file": "assets/guide/panda-bear.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/0/00/Panda.png/revision/latest?cb=20190402221743",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Panda.png",
+  "uploader": "RolledOut34",
+  "uploaded": "2019-04-02"
+ },
+ "polar-bear": {
+  "file": "assets/guide/polar-bear.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/2/23/Polar.png/revision/latest?cb=20190402221344",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Polar.png",
+  "uploader": "RolledOut34",
+  "uploaded": "2019-04-02"
+ },
+ "black-bear": {
+  "file": "assets/guide/black-bear.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/7/71/Black.png/revision/latest?cb=20190506153911",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Black.png",
+  "uploader": "Wolfman5580",
+  "uploaded": "2019-05-06"
+ },
+ "king-beetle": {
+  "file": "assets/guide/king-beetle.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/1/13/King_Beetle.png/revision/latest?cb=20200819021637",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:King_Beetle.png",
+  "uploader": "Demraw",
+  "uploaded": "2020-08-19"
+ },
+ "gummy-bear": {
+  "file": "assets/guide/gummy-bear.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/3/32/Gummy_Bear.png/revision/latest?cb=20260503163757",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Gummy_Bear.png",
+  "uploader": "Sdddddddddddddddddddddddddd",
+  "uploaded": "2026-05-03"
+ },
+ "gummy-bee": {
+  "file": "assets/guide/gummy-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/1/17/Gummy_Bee.png/revision/latest?cb=20200404000103",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Gummy_Bee.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-04"
+ },
+ "mother-bear": {
+  "file": "assets/guide/mother-bear.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/a/af/MotherBearTrans.png/revision/latest?cb=20190402221234",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:MotherBearTrans.png",
+  "uploader": "RolledOut34",
+  "uploaded": "2019-04-02"
+ },
+ "tunnel-bear": {
+  "file": "assets/guide/tunnel-bear.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/2/27/TunnelBear.png/revision/latest?cb=20240531053126",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:TunnelBear.png",
+  "uploader": "Dirty Bru Guy",
+  "uploaded": "2024-05-31"
+ },
+ "wealth-clock": {
+  "file": "assets/guide/wealth-clock.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/e/e0/Wealth_Clock.png/revision/latest?cb=20261208175534",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Wealth_Clock.png",
+  "uploader": "Verbotenn",
+  "uploaded": "2026-12-08"
+ },
+ "stump-snail": {
+  "file": "assets/guide/stump-snail.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/4/4e/Stump_Snail_GeplagtesSkelett.png/revision/latest?cb=20200714103759",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Stump_Snail_GeplagtesSkelett.png",
+  "uploader": "GeplagtesSkelett",
+  "uploaded": "2020-07-14"
+ },
+ "stick-bug": {
+  "file": "assets/guide/stick-bug.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/1/13/Stick_Bug.png/revision/latest?cb=20210622231112",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Stick_Bug.png",
+  "uploader": "SupernovaSalmon",
+  "uploaded": "2021-06-22"
+ },
+ "onett": {
+  "file": "assets/guide/onett.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/d/d0/OnettNPC.png/revision/latest?cb=20240413003313",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:OnettNPC.png",
+  "uploader": "Anonymous 6a02201d9847f0.82991002",
+  "uploaded": "2024-04-13"
+ },
+ "coconut-crab": {
+  "file": "assets/guide/coconut-crab.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/e/ee/Coconut_Crab_GeplagtesSkelett.png/revision/latest?cb=20231128061002",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Coconut_Crab_GeplagtesSkelett.png",
+  "uploader": "StopMoPlayer",
+  "uploaded": "2023-11-28"
+ },
+ "spirit-bear": {
+  "file": "assets/guide/spirit-bear.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/2/21/Spirit_bear333.png/revision/latest?cb=20200403234146",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Spirit_bear333.png",
+  "uploader": "Olphium",
+  "uploaded": "2020-04-03"
+ },
+ "windy-bee": {
+  "file": "assets/guide/windy-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/8/85/Windy_Bee.png/revision/latest?cb=20230415210459",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Windy_Bee.png",
+  "uploader": "Anonymous 6a02201d9847f0.82991002",
+  "uploaded": "2023-04-15"
+ },
+ "tadpole-bee": {
+  "file": "assets/guide/tadpole-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/5/54/Tadpole_Bee.png/revision/latest?cb=20230417032602",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Tadpole_Bee.png",
+  "uploader": "DvH2",
+  "uploaded": "2023-04-17"
+ },
+ "buoyant-bee": {
+  "file": "assets/guide/buoyant-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/d/d7/Buoyant_Bee.png/revision/latest?cb=20230415203347",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Buoyant_Bee.png",
+  "uploader": "Anonymous 6a02201d9847f0.82991002",
+  "uploaded": "2023-04-15"
+ },
+ "dapper-bear": {
+  "file": "assets/guide/dapper-bear.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/9/90/DapperBearHD.png/revision/latest?cb=20231216132829",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:DapperBearHD.png",
+  "uploader": "NozoBestoWaifu",
+  "uploaded": "2023-12-16"
+ },
+ "digital-bee": {
+  "file": "assets/guide/digital-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/2/27/Digital_Bee.png/revision/latest?cb=20230415203844",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Digital_Bee.png",
+  "uploader": "Anonymous 6a02201d9847f0.82991002",
+  "uploaded": "2023-04-15"
+ },
+ "robo-bear": {
+  "file": "assets/guide/robo-bear.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/f/f9/RoboBearHD.png/revision/latest?cb=20231215215356",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:RoboBearHD.png",
+  "uploader": "NozoBestoWaifu",
+  "uploaded": "2023-12-15"
+ },
+ "precise-bee": {
+  "file": "assets/guide/precise-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/2/29/Precise_Bee.png/revision/latest?cb=20230415200607",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Precise_Bee.png",
+  "uploader": "Anonymous 6a02201d9847f0.82991002",
+  "uploaded": "2023-04-15"
+ },
+ "spicy-bee": {
+  "file": "assets/guide/spicy-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/4/43/Spicy_Bee.png/revision/latest?cb=20230417032558",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Spicy_Bee.png",
+  "uploader": "DvH2",
+  "uploaded": "2023-04-17"
+ },
+ "vector-bee": {
+  "file": "assets/guide/vector-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/a/a6/Vector_Bee.png/revision/latest?cb=20230130024116",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Vector_Bee.png",
+  "uploader": "DvH2",
+  "uploaded": "2023-01-30"
+ },
+ "fuzzy-bee": {
+  "file": "assets/guide/fuzzy-bee.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/c/c3/Fuzzy_Bee.png/revision/latest?cb=20230130022457",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Fuzzy_Bee.png",
+  "uploader": "DvH2",
+  "uploaded": "2023-01-30"
+ },
+ "kazoo": {
+  "file": "assets/guide/kazoo.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/4/47/Kazoo.png/revision/latest?cb=20230409124435",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Kazoo.png",
+  "uploader": "Anonymous 6a02201d9847f0.82991002",
+  "uploaded": "2023-04-09"
+ },
+ "whistle": {
+  "file": "assets/guide/whistle.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/1/18/Whistle.png/revision/latest?cb=20230409124914",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Whistle.png",
+  "uploader": "Anonymous 6a02201d9847f0.82991002",
+  "uploaded": "2023-04-09"
+ },
+ "toy-drum": {
+  "file": "assets/guide/toy-drum.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/3/30/Toy_Drum.png/revision/latest?cb=20230422152424",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Toy_Drum.png",
+  "uploader": "Anonymous 6a02201d9847f0.82991002",
+  "uploaded": "2023-04-22"
+ },
+ "toy-horn": {
+  "file": "assets/guide/toy-horn.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/b/bf/Toy_Horn.png/revision/latest?cb=20230409132749",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Toy_Horn.png",
+  "uploader": "Anonymous 6a02201d9847f0.82991002",
+  "uploaded": "2023-04-09"
+ },
+ "sweatband": {
+  "file": "assets/guide/sweatband.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/1/1b/Sweatband.png/revision/latest?cb=20230409122225",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Sweatband.png",
+  "uploader": "Anonymous 6a02201d9847f0.82991002",
+  "uploaded": "2023-04-09"
+ },
+ "pink-shades": {
+  "file": "assets/guide/pink-shades.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/9/9a/Pink_Shades.png/revision/latest?cb=20230409130053",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Pink_Shades.png",
+  "uploader": "Anonymous 6a02201d9847f0.82991002",
+  "uploaded": "2023-04-09"
+ },
+ "smiley-sticker": {
+  "file": "assets/guide/smiley-sticker.webp",
+  "originalUrl": "https://static.wikia.nocookie.net/bee-swarm-simulator/images/5/57/Smiley_Sticker.png/revision/latest?cb=20230409124720",
+  "filePage": "https://bee-swarm-simulator.fandom.com/wiki/File:Smiley_Sticker.png",
+  "uploader": "Anonymous 6a02201d9847f0.82991002",
+  "uploaded": "2023-04-09"
+ }
+}

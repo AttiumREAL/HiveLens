@@ -1,4 +1,4 @@
-import type { AppState, Counts, Goal, Plan } from '../types';
+import type { AppState, Counts, Goal, HiveColour, Plan } from '../types';
 import { MAX_QTY } from '../calculator/engine';
 import { getItem, hasRecipe } from '../data';
 import { cleanCounts, newPlan, uid } from '../storage/schema';
@@ -35,6 +35,17 @@ export function addGoal(item: string, qty: number) {
   editPlan(plan.id, (p) => ({ ...p, goals: same ? p.goals.map((g) => (g === same ? { ...g, qty: Math.min(MAX_QTY, g.qty + qty) } : g)) : [...p.goals, { id: uid(), item, qty, priority: 'normal' }] }), 'add goal');
   undoToast(same ? `${getItem(item).name} raised to ×${full(Math.min(MAX_QTY, same.qty + qty))} in ${plan.name}` : `${getItem(item).name} ×${full(qty)} added to ${plan.name}`);
 }
+/** Adds several items as one step, leaving out what the plan already has. */
+export function addGoals(items: string[]) {
+  const plan = activePlan(getState());
+  const fresh = items.filter((i) => !plan.goals.some((g) => g.item === i && !g.done)).slice(0, 200 - plan.goals.length);
+  if (!fresh.length) { toast('These are already in your goals'); return; }
+  editPlan(plan.id, (p) => ({ ...p, goals: [...p.goals, ...fresh.map((item): Goal => ({ id: uid(), item, qty: 1, priority: 'normal' }))] }), 'add goals');
+  undoToast(`${fresh.length === 1 ? getItem(fresh[0]).name : `${fresh.length} items`} added to ${plan.name}`);
+}
+export const openStage = (stage: string) => update((s) => (s.guide.stage === stage ? s : { ...s, guide: { ...s.guide, stage } }));
+export const setGuideColour = (colour: HiveColour) => update((s) => ({ ...s, guide: { ...s.guide, colour } }));
+export const tickGuide = (step: string) => update((s) => ({ ...s, guide: { ...s.guide, done: s.guide.done.includes(step) ? without(s.guide.done, step) : [...s.guide.done, step] } }));
 export const removeGoal = (plan: string, goal: string) => {
   editPlan(plan, (p) => { const { [goal]: _gone, ...checklists } = p.checklists; return { ...p, goals: p.goals.filter((g) => g.id !== goal), checklists }; }, 'remove goal');
   undoToast('Goal removed');

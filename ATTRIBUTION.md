@@ -4,6 +4,8 @@
 | --- | --- | --- |
 | Item facts, recipes, acquisition text (`src/data/*.json`) | [Bee Swarm Simulator Wiki](https://bee-swarm-simulator.fandom.com/wiki/Bee_Swarm_Simulator_Wiki) and its contributors | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Shortened, restructured and combined from several pages. The derived data files are offered under the same licence. |
 | Item pictures (`public/assets/items/`) | Uploaded to the same wiki. The artwork is from the game Bee Swarm Simulator by Onett. | Game art belongs to its owner. The wiki shows it for identification, and this fan project does the same. No ownership is claimed and the MIT licence does not apply to it. |
+| Bee, bear, boss and beequip pictures in the guide (`public/assets/guide/`) | Uploaded to the same wiki, listed one by one in `src/data/guide-images.json` | Same as the item pictures. |
+| The guide (`src/guide/content.ts`) | Written in our own words from The Definitive Red Hive Guide and The Definitive White Hive Guide by riot003 and anthrox0, the Proper RBC Guide by riot003, and eleven YouTube videos by Banana, WhiteHiveKing, Pulsar, Yarikz, Decco BSS, SFBSS, Samiikkk, Spp playz, VitaminSleepy and KingLit100. Checked against the wiki. The guide page names every source. | No footage, pictures or quoted text from them is included. |
 | Rubik typeface | [Fontsource](https://fontsource.org/fonts/rubik), The Rubik Project Authors | SIL Open Font License 1.1 |
 | React and React DOM | [react.dev](https://react.dev), Meta Platforms, Inc. and affiliates | MIT |
 | Inventory row pictures for scanner tests (`tests/fixtures/scanner/rows/`) | Uploaded to the same wiki by its contributors | Game art belongs to its owner. Used for testing only, not part of the program. |

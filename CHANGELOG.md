@@ -1,5 +1,12 @@
 # Changes
 
+## 1.9.0
+- New page: Guide. Four stages, New Beginnings, Early, Mid and Late game, with pictures and arrows.
+- Pick Mixed, Blue, Red or White at the top. The route changes with your hive colour.
+- Each stage shows what to buy and in which order, what to skip, quests, bees for your hive and what not to waste.
+- Tick off what you have. One button puts a stage's gear in your goals.
+- Made from three guides by experienced players and eleven videos, and checked against the wiki. The page links them and shows where players disagree.
+
 ## 1.8.0
 - The bee talks. Bee puns, Bee Swarm jokes, holiday lines and your own numbers, in bubbles above its head.
 - It knows since when you use HiveLens, in days, hours and seconds.

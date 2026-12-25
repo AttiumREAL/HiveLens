@@ -1,6 +1,6 @@
 # Project status
 
-Version 1.8.0, 24 December 2026. The code is complete. Trying it in the real game is still open.
+Version 1.9.0, 25 December 2026. The code is complete. Trying it in the real game is still open.
 
 - [x] 1.0.0: database, calculator, planner, checklist, sharing
 - [x] Windows program: tray, saved window place, installer, portable version
@@ -15,10 +15,10 @@ Version 1.8.0, 24 December 2026. The code is complete. Trying it in the real gam
 - [x] 1.6.0: tells you about new versions and installs them when you agree; menu attached to the bee without a title bar or ghost frame; PLAN tab stays with the game; honey counter read by vote
 - [x] 1.7.0: holiday outfits for the bee, chosen by date
 - [x] 1.8.0: the bee talks in speech bubbles: jokes, puns, holiday lines and the user's own numbers
+- [x] 1.9.0: the guide, four stages with a route for each hive colour, with ticks and a button that adds gear to the goals
 - [x] Tests, documents and release files
 
 Open, because it needs something from outside the project:
 
 - [ ] Try the overlay, scans and live tracking in a running Roblox client. See "Not tested" in [docs/TESTING.md](docs/TESTING.md).
-- [ ] Run the GitHub Actions workflow once in a repository.
 - [ ] Sign the Windows program (needs a certificate).

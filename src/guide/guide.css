@@ -1,0 +1,36 @@
+.guide { max-width: 1080px; display: grid; gap: 26px; grid-template-columns: minmax(0, 1fr); } .guide h2 { margin: 0; } .guide small { line-height: 1.35; }
+.g-arrow { flex: none; fill: none; stroke: var(--gold); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* The switch for the hive colour, and its route in one line */
+.guide h3 { font-size: 1rem; font-weight: 600; margin: 0; }
+.g-colour { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; } .g-colour .chips button { min-height: 34px; padding: 4px 14px; border-radius: 17px; } .g-colour ol { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--dim); font-size: .92rem; } .g-colour li { display: flex; align-items: center; gap: 7px; } .g-colour .g-arrow { width: 20px; height: 14px; }
+.g-dot { width: 11px; height: 11px; border-radius: 50%; border: 1px solid #0006; } .g-dot.blue { background: #4f9df0; } .g-dot.red { background: #ef5a4c; } .g-dot.white { background: #fff; } .g-dot.mixed { background: conic-gradient(#ef5a4c 0 33%, #4f9df0 0 66%, #fff 0); }
+.g-note { background: var(--card); border-radius: var(--r); padding: 12px 16px; border-left: 4px solid var(--gold); } .g-note.blue { border-color: #4f9df0; } .g-note.red { border-color: #ef5a4c; } .g-note.white { border-color: #cfd6d0; }
+
+/* The four stages */
+.g-path ol { display: flex; } .g-path li { flex: 1; display: flex; align-items: center; min-width: 0; }
+.g-path button { flex-direction: column; justify-content: flex-start; gap: 2px; width: 100%; height: 100%; padding: 6px 2px; background: none; border-color: transparent; white-space: normal; text-align: center; line-height: 1.2; } .g-path button small { font-size: .8rem; } .g-path button b { font-weight: 500; }
+.g-cell { display: grid; place-items: center; width: 62px; height: 68px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: var(--line); } .g-cell > span { display: grid; place-items: center; width: 55px; height: 61px; clip-path: inherit; background: var(--card); } .g-path .done .g-cell { background: var(--good); } .g-path [aria-current] .g-cell { background: var(--gold); } .g-path [aria-current] .g-cell > span { background: var(--card2); } .g-path [aria-current] b { font-weight: 650; }
+
+.g-head .hexframe { width: 116px; } .g-head { display: flex; align-items: center; gap: 22px; } .g-aim { font-size: 1.12rem; margin: 6px 0 10px; } .g-head .bar { height: 7px; max-width: 420px; }
+
+/* What to buy, joined by arrows */
+.g-chain { display: flex; flex-wrap: wrap; gap: 12px 6px; margin: 10px 0; } .g-chain > li { display: flex; align-items: center; gap: 6px; } .g-chain > li > div { position: relative; height: 100%; display: grid; justify-items: center; align-content: start; gap: 5px; width: 132px; min-height: 158px; background: var(--card2); border-radius: var(--r); padding: 14px 8px 10px; text-align: center; } .g-chain b { font-weight: 600; line-height: 1.2; } .g-chain .check { position: absolute; top: 2px; right: 3px; }
+.g-chain .tag { background: var(--card); }
+.guide .done > div { opacity: .6; }
+.g-skip { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 8px 18px; margin-top: 14px; } .g-skip li { display: flex; align-items: center; gap: 11px; } .g-skip b { font-weight: 500; } .g-crossed { position: relative; display: inline-flex; flex: none; } .g-crossed::after { content: ""; position: absolute; left: -3px; right: -3px; top: calc(50% - 1.5px); height: 3px; border-radius: 2px; background: var(--bad); transform: rotate(-45deg); pointer-events: none; }
+
+.g-todo { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; margin-top: 10px; } .g-todo li { display: flex; gap: 6px; background: var(--card2); border-radius: var(--r); padding: 12px 14px 12px 8px; } .g-todo li > div { display: grid; gap: 4px; align-content: start; } .g-todo b { font-weight: 600; line-height: 1.25; }
+.g-pics { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+/* Arrows between columns of pictures */
+.g-flow > div { display: flex; align-items: center; gap: 14px; background: var(--card2); border-radius: var(--r); padding: 16px 18px; margin: 10px 0; } .g-flow ul { display: grid; gap: 9px; } .g-flow li { display: flex; align-items: center; gap: 10px; line-height: 1.25; max-width: 250px; } .g-flow ul:last-child li { font-weight: 600; }
+
+.g-hive { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; } .g-hive li { display: grid; gap: 6px; align-content: start; background: var(--card); border-radius: var(--r); padding: 11px 14px; } .g-hive b { font-weight: 600; } .g-hive figure { display: grid; justify-items: center; font-size: .8rem; color: var(--dim); }
+.g-avoid { display: grid; gap: 7px; margin-top: 8px; } .g-avoid li { display: flex; gap: 9px; align-items: center; } .g-avoid .i { color: var(--bad); }
+.g-keep { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; } .g-keep li { display: flex; align-items: center; gap: 10px; } .g-keep b { font-weight: 500; }
+.guide .g-disputed { grid-template-columns: 170px 1fr; gap: 12px 18px; } .g-disputed dd { text-align: left; font-weight: 400; } .g-disputed b { font-weight: 500; }
+.g-videos { display: grid; gap: 8px; margin-top: 10px; } .g-parts { display: grid; gap: 12px; } .guide .panel { margin: 0; } .g-parts .panel-body { display: grid; gap: 12px; } .g-parts .page-head, .g-parts .g-chain, .g-parts .g-todo, .g-parts .hint { margin: 0; }
+.g-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); padding-top: 16px; }
+
+@media (max-width: 640px) { .g-path ol { display: grid; grid-template-columns: 1fr 1fr; } .g-path .g-arrow { display: none; } .g-flow > div { flex-direction: column; align-items: flex-start; } .g-flow > div > .g-arrow { transform: rotate(90deg); margin-left: 5px; } .guide .g-disputed { grid-template-columns: 1fr; gap: 4px; } }

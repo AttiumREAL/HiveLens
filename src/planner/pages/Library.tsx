@@ -40,7 +40,7 @@ export function Dashboard() {
         </>
       ) : (
         <>
-          <div className="dash-hero"><HoneyCell value={0} size={132} label="No plan yet" /><div className="grow"><h1>What are you crafting?</h1><p>Pick an item, choose how many you want, and add it to your goals.</p><SearchBox onPick={(id) => calcFor(id)} placeholder="Try “Gummyballer” or “RJ”" /></div></div>
+          <div className="dash-hero"><HoneyCell value={0} size={132} label="No plan yet" /><div className="grow"><h1>What are you crafting?</h1><p>Pick an item, choose how many you want, and add it to your goals.</p><SearchBox onPick={(id) => calcFor(id)} placeholder="Try “Gummyballer” or “RJ”" /><div className="actions"><button type="button" onClick={() => go('guide')}><I n="book" size={16} />Not sure? Follow the guide</button></div></div></div>
           <Suspense><GameCard /></Suspense>
           {s.recent.length > 0 && <><h2>Recently viewed</h2><Picks ids={s.recent} /></>}
           <h2>Blender recipes</h2>

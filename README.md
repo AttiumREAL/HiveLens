@@ -23,6 +23,7 @@ It does not read or change the game's files, memory or network traffic, and it p
 
 ## Planner
 
+- **Guide:** what to buy and do next, in four stages, with its own route for a mixed, blue, red or white hive, with pictures and arrows. Its items go into your goals with one click.
 - **Calculator:** any item, any amount, down to raw materials. Views for materials, raw materials, what is missing and the crafting order. Look at the recipe for another amount at any level without changing the total.
 - **Goals:** several saved plans, each with many goals, priorities, notes and drag-to-reorder. Shared materials are counted once.
 - **Checklist:** the materials of your goals first. Click a crafted one to see its raw materials. Honey is one of the entries. Partial amounts, pins, notes, undo and redo. Counts come from your inventory unless you turn that link off.

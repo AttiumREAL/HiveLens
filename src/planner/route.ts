@@ -5,7 +5,7 @@ import { selectItem } from '../state/actions';
 import { getState } from '../state/store';
 import { getUi, openDetail, setUi } from '../state/ui';
 
-export const PAGES = ['dashboard', 'items', 'calculator', 'plan', 'checklist', 'inventory', 'shopping', 'favourites', 'recent', 'saved', 'compare', 'reverse', 'scanner', 'history', 'settings'] as const;
+export const PAGES = ['dashboard', 'guide', 'items', 'calculator', 'plan', 'checklist', 'inventory', 'shopping', 'favourites', 'recent', 'saved', 'compare', 'reverse', 'scanner', 'history', 'settings'] as const;
 export type Page = (typeof PAGES)[number];
 const sub = (l: () => void) => { addEventListener('hashchange', l); return () => removeEventListener('hashchange', l); };
 const parts = () => location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);

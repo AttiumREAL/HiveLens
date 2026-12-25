@@ -16,7 +16,7 @@ export function defaultState(): AppState {
   return {
     version: 1, settings: { ...defaultSettings }, current: { item: 'glue', qty: 1, expanded: [], view: 'tree' },
     direct: [], recipeChoice: {}, inventory: {}, favourites: [], recent: [], searches: [], saved: [], quick: {}, plans: [plan], activePlan: plan.id,
-    prefs: { v: 2, mode: 'direct', sort: 'recipe', hideDone: false, collapseDone: false, collapsedStages: [] }, itemNotes: {},
+    prefs: { v: 2, mode: 'direct', sort: 'recipe', hideDone: false, collapseDone: false, collapsedStages: [] }, itemNotes: {}, guide: { stage: '', colour: 'mixed', done: [] },
   };
 }
 
@@ -94,5 +94,6 @@ export function sanitize(raw: unknown): AppState {
       hideDone: bool(p.hideDone, false), collapseDone: bool(p.collapseDone, false), collapsedStages: arr(p.collapsedStages).filter((x): x is string => typeof x === 'string').slice(0, 200),
     },
     itemNotes: Object.fromEntries(Object.entries(obj(r.itemNotes)).filter(([k, v]) => known(k) && typeof v === 'string' && v).map(([k, v]) => [k, (v as string).slice(0, 1000)])),
+    guide: { stage: str(obj(r.guide).stage, 20) ?? '', colour: (['mixed', 'blue', 'red', 'white'] as const).find((c) => c === obj(r.guide).colour) ?? 'mixed', done: [...new Set(arr(obj(r.guide).done).filter((x): x is string => typeof x === 'string' && x.length < 60))].slice(0, 500) },
   };
 }

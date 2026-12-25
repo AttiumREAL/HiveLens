@@ -52,6 +52,9 @@ export type CalcView = 'direct' | 'tree' | 'raw' | 'missing' | 'order';
 export interface ChecklistPrefs { /** Rises when a default changes, so old copies of it are not kept. */ v: 2; mode: CheckMode; sort: CheckSort; hideDone: boolean; collapseDone: boolean; collapsedStages: string[] }
 export interface SavedCalc { id: string; item: string; qty: number; name: string }
 
+export type HiveColour = 'mixed' | 'blue' | 'red' | 'white';
+export interface GuideState { stage: string; colour: HiveColour; done: string[] }
+
 export interface AppState {
   version: 1; settings: Settings; current: Current;
   /** Items the user obtains directly instead of crafting. */ direct: string[];
@@ -59,4 +62,5 @@ export interface AppState {
   inventory: Counts; favourites: string[]; recent: string[]; searches: string[]; saved: SavedCalc[];
   /** Checklists for calculations that are not in a plan, keyed by item id. */ quick: Record<string, Checklist>;
   plans: Plan[]; activePlan: string; prefs: ChecklistPrefs; itemNotes: Record<string, string>;
+  /** The stage of the guide that was open last, and its ticked steps. */ guide: GuideState;
 }

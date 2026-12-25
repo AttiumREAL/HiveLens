@@ -12,6 +12,7 @@ npm run package
 | --- | --- |
 | `npm run db:fetch` | Downloads the wiki's text through its public API into `wiki-cache/` |
 | `npm run db:build` | Reads that text and writes `src/data/*.json` |
+| `node scripts/fetch-guide-images.mjs` | Downloads the bee, bear and boss pictures of the guide, listed in `scripts/data/guide-images.json` |
 | `npm run db:images` | Finds each item's picture, downloads new ones, trims, resizes and saves them as WebP |
 | `npm run db:check` | Fails on missing pictures, unknown ingredients, loops, duplicate ids and bad amounts |
 | `npm run db:report` | Compares totals with the wiki's own and rewrites `docs/COVERAGE.md` |

@@ -19,7 +19,7 @@ import { applyLink, calcFor, usePage, type Page } from './route';
 import { start } from './stage';
 
 type Entry = [Page, string, IconName];
-const MAIN: Entry[] = [['dashboard', 'Home', 'home'], ['plan', 'Goals', 'plan'], ['checklist', 'Checklist', 'list'], ['inventory', 'Inventory', 'box'], ['items', 'All items', 'grid']];
+const MAIN: Entry[] = [['dashboard', 'Home', 'home'], ['guide', 'Guide', 'book'], ['plan', 'Goals', 'plan'], ['checklist', 'Checklist', 'list'], ['inventory', 'Inventory', 'box'], ['items', 'All items', 'grid']];
 const GROUPS: [string, Entry[]][] = [
   ['Tools', [['calculator', 'Calculator', 'calc'], ['reverse', 'What can I craft?', 'reverse'], ['shopping', 'Shopping list', 'cart'], ['compare', 'Compare items', 'scale']]],
   ['Saved', [['favourites', 'Favourites', 'star'], ['recent', 'Recently viewed', 'clock'], ['saved', 'Saved plans', 'save']]],
@@ -29,6 +29,7 @@ const EXTRA = GROUPS.flatMap(([, l]) => l);
 const LAST: Entry = ['settings', 'Settings', 'gear'];
 const NAV = [...MAIN, ...EXTRA, LAST];
 /** Loaded when they are first needed. */
+const Guide = lazy(() => import('../guide/Guide'));
 const Desk = { Host: lazy(() => import('../desktop/Host')), Bar: lazy(() => import('../desktop/Bar')), Scanner: lazy(() => import('../desktop/ScannerPage')), History: lazy(() => import('../desktop/HistoryPage')) };
 
 function Planner() {
@@ -68,7 +69,7 @@ function Planner() {
         <header className="top"><button type="button" className="ghost sq burger" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)}><I n="menu" /></button><SearchBox onPick={pick} shortcut placeholder="Search for an item" /><Undo quiet /><Suspense><Desk.Bar /></Suspense></header>
         <main id="main" tabIndex={-1}><Safe key={page}>
           {page === 'dashboard' && <Dashboard />}{page === 'items' && <ItemsPage arg={arg} />}{page === 'calculator' && <CalculatorPage />}{page === 'plan' && <PlanPage />}{page === 'checklist' && <ChecklistPage arg={arg} />}{page === 'inventory' && <InventoryPage />}{page === 'shopping' && <ShoppingPage />}
-          {page === 'reverse' && <ReversePage />}{page === 'compare' && <ComparePage />}{page === 'favourites' && <ListPage title="Favourites" ids={s.favourites} empty="Select the star on any item to keep it here." />}{page === 'recent' && <ListPage title="Recently viewed" ids={s.recent} empty="Items you open appear here." onClear={clearRecent} />}{page === 'saved' && <SavedPage />}<Suspense>{page === 'scanner' && <Desk.Scanner />}{page === 'history' && <Desk.History />}</Suspense>{page === 'settings' && <SettingsPage />}
+          {page === 'reverse' && <ReversePage />}{page === 'compare' && <ComparePage />}{page === 'favourites' && <ListPage title="Favourites" ids={s.favourites} empty="Select the star on any item to keep it here." />}{page === 'recent' && <ListPage title="Recently viewed" ids={s.recent} empty="Items you open appear here." onClear={clearRecent} />}{page === 'saved' && <SavedPage />}<Suspense>{page === 'guide' && <Guide arg={arg} />}{page === 'scanner' && <Desk.Scanner />}{page === 'history' && <Desk.History />}</Suspense>{page === 'settings' && <SettingsPage />}
         </Safe></main>
       </div>
       <Overlays onCalculate={(id) => calcFor(id)} />

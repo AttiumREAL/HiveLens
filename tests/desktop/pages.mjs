@@ -56,6 +56,32 @@ const outcome = (items) => ({ mode: 'assisted', ms: 9000, captures: 9, complete:
 const big = { width: 1240, height: 820 };
 
 const tests = {
+  async 'guide: every stage in every colour, ticks, goals and arrows'(open) {
+    const t = await open('planner.html#/guide', big); await t.p.waitForSelector('.g-chain'); await t.shot('guide');
+    assert.equal(await t.p.$$eval('.g-path li', (l) => l.length), 4);
+    for (const c of ['Mixed', 'Blue', 'Red', 'White']) {
+      await t.click(c); await t.p.waitForFunction((x) => window.__test.store.guide.colour === x, {}, c.toLowerCase());
+      for (const id of ['start', 'early', 'mid', 'late']) {
+        const at = `${c} ${id}`;
+        await t.p.evaluate((x) => { location.hash = `#/guide/${x}`; }, id); await t.p.waitForFunction((x) => window.__test.store.guide.stage === x, {}, id);
+        assert.equal(await t.p.$eval('.g-parts', (e) => e.querySelectorAll('details[open]').length), 1, `${at}: only the first part starts open`);
+        await t.p.evaluate(() => { document.querySelectorAll('.guide details').forEach((d) => { d.open = true; }); document.querySelectorAll('main img').forEach((i) => { i.loading = 'eager'; }); });
+        await t.p.waitForFunction(() => [...document.querySelectorAll('main img')].every((i) => i.complete)); assert.deepEqual(await t.p.$$eval('main img', (l) => l.filter((i) => !i.naturalWidth).map((i) => i.src)), []);
+        assert.equal(await t.p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, `${at} is too wide`);
+        await t.p.setViewport({ width: 1240, height: 2900 }); await t.p.screenshot({ path: `${OUT}/page-guide-${c.toLowerCase()}-${id}.png` }); await t.p.setViewport(big);
+      }
+    }
+    await t.click('Blue'); await t.p.evaluate(() => { location.hash = '#/guide/early'; }); await t.p.waitForFunction(() => document.querySelector('h1').innerText === 'Early game' && window.__test.store.guide.colour === 'blue'); await t.p.evaluate(() => { document.querySelectorAll('.guide details').forEach((d) => { d.open = d === document.querySelectorAll('.g-parts details')[1]; }); });
+    await t.click('Got Bubble Mask'); await t.p.waitForFunction(() => window.__test.store.guide.done.includes('early/buy:bubble-mask'));
+    await t.p.evaluate(() => [...document.querySelectorAll('.guide details[open] button')].find((b) => b.innerText.includes('Add to goals')).click()); await t.p.waitForFunction(() => window.__test.store.plans[0].goals.length === 5);
+    assert.deepEqual(await t.p.evaluate(() => window.__test.store.plans[0].goals.slice(2).map((g) => g.item)), ['cobalt-guard', 'vicious-bee-egg', 'crimson-guard']);
+    await t.p.goto(`${base}/planner.html#/guide`); await t.p.waitForSelector('.g-chain');
+    return t;
+  },
+  async 'guide fits a narrow window'(open) {
+    const t = await open('planner.html#/guide/early', { width: 420, height: 800 }); await t.p.waitForSelector('.g-colour'); await t.p.evaluate(() => { document.querySelectorAll('.guide details').forEach((d) => { d.open = true; }); });
+    assert.equal(await t.p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true); await t.p.screenshot({ path: `${OUT}/page-guide-narrow.png` }); return t;
+  },
   async 'history: chart, comparison, restore and undo'(open) {
     const t = await open('planner.html#/history', big);
     await t.p.waitForSelector('main h1'); await t.p.waitForSelector('.chart path');
