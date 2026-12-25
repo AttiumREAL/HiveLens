@@ -57,7 +57,7 @@ export interface GuideState { stage: string; colour: HiveColour; done: string[] 
 
 export interface AppState {
   version: 1; settings: Settings; current: Current;
-  /** Items the user obtains directly instead of crafting. */ direct: string[];
+  /** Items the user obtains directly instead of crafting. */ direct: string[]; /** Set once the default list of found items was applied. */ directV: 1;
   recipeChoice: Record<string, string>;
   inventory: Counts; favourites: string[]; recent: string[]; searches: string[]; saved: SavedCalc[];
   /** Checklists for calculations that are not in a plan, keyed by item id. */ quick: Record<string, Checklist>;

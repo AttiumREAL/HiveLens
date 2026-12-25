@@ -1,7 +1,7 @@
 import type { AppState, CurrencyId, Item } from '../types';
 import { calculate, tree, type Line, type TreeNode, type Want } from '../calculator/engine';
 import { summarise, type TimeSummary } from '../calculator/time';
-import { buildSections, optionsOf, progressOf, remainingWants, scopeWants, stockFor, type Progress, type Scope, type Section } from '../checklist/model';
+import { buildSections, missingLines, optionsOf, progressOf, remainingWants, scopeWants, stockFor, type Progress, type Scope, type Section } from '../checklist/model';
 import { db, getItem } from '../data';
 
 /** Everything the text and image exports need, worked out once. */
@@ -14,10 +14,11 @@ export function shareModel(s: AppState, scope: Scope, qty = 1, title?: string): 
   const wants = scopeWants(s, scope, qty);
   const full = calculate(db, wants, optionsOf(s));
   const plan = scope.kind === 'combined' ? s.plans.find((p) => p.id === scope.plan) : undefined;
-  const net = calculate(db, plan ? remainingWants(plan) : wants, optionsOf(s, stockFor(db, s, scope)));
+  const stock = stockFor(db, s, scope);
+  const net = calculate(db, plan ? remainingWants(plan) : wants, optionsOf(s, stock));
   const sections = buildSections(db, s, scope, 'process', qty);
   return {
-    title: title ?? (wants.length === 1 ? label(wants[0]) : plan?.name ?? 'Crafting plan'), wants, direct: full.direct, raw: full.raw, missing: net.raw.filter((l) => l.missing > 0),
+    title: title ?? (wants.length === 1 ? label(wants[0]) : plan?.name ?? 'Crafting plan'), wants, direct: full.direct, raw: full.raw, missing: missingLines(net, stock),
     trees: wants.map((w) => tree(db, w.item, w.qty, optionsOf(s))), sections, progress: progressOf(sections), time: summarise(full, s.settings), currencies: full.currencies, minimum: full.minimum,
     hasBlender: full.jobs.some((j) => j.recipe.kind === 'blender'), notes: full.notes,
   };

@@ -1,6 +1,6 @@
 # Project status
 
-Version 1.9.0, 25 December 2026. The code is complete. Trying it in the real game is still open.
+Version 1.9.1, 25 December 2026. The code is complete. Trying it in the real game is still open.
 
 - [x] 1.0.0: database, calculator, planner, checklist, sharing
 - [x] Windows program: tray, saved window place, installer, portable version
@@ -16,6 +16,7 @@ Version 1.9.0, 25 December 2026. The code is complete. Trying it in the real gam
 - [x] 1.7.0: holiday outfits for the bee, chosen by date
 - [x] 1.8.0: the bee talks in speech bubbles: jokes, puns, holiday lines and the user's own numbers
 - [x] 1.9.0: the guide, four stages with a route for each hive colour, with ticks and a button that adds gear to the goals
+- [x] 1.9.1: Missing lists what the shop asks for, Moon Charms and Glitter count as found
 - [x] Tests, documents and release files
 
 Open, because it needs something from outside the project:

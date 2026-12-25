@@ -20,6 +20,11 @@ export function honeyLine(r: Pick<Result, 'currencies'>, stock: Counts = {}): Li
   return { item: 'honey', required, owned, missing: required - owned };
 }
 export const withHoney = (lines: Line[], r: Pick<Result, 'currencies'>, stock?: Counts): Line[] => { const h = lines.some((l) => l.item === 'honey') ? null : honeyLine(r, stock); return h ? [...lines, h] : lines; };
+/** What the recipe itself still asks for, as the shop in the game shows it. A missing Moon Charm is a Moon Charm, not its ingredients. */
+export const missingLines = (r: Result, stock?: Counts): Line[] => {
+  const goals = r.raw.filter((l) => !r.direct.some((d) => d.item === l.item) && !r.jobs.some((j) => j.recipe.ingredients.some((i) => i.item === l.item)));
+  return withHoney([...r.direct, ...goals], r, stock).filter((l) => l.missing > 0);
+};
 export const optionsOf = (s: AppState, inventory?: Counts): Options => ({ direct: s.direct, recipeChoice: s.recipeChoice, ownedGoals: s.settings.ownedGoals, inventory });
 
 const RANK = { high: 0, normal: 1, low: 2 } as const;
@@ -107,15 +112,15 @@ export function buildSections(db: Db, s: AppState, scope: Scope, mode: CheckMode
     const got = Math.min(required, e?.have ?? 0);
     return { item, required, have: got, done: got >= required, note: e?.note, pinned: e?.pinned, role: 'final' as const };
   });
-  if (mode === 'direct') {
+  if (mode === 'direct' || mode === 'missing') {
     // What the goals ask for themselves. Goals without a recipe are things to collect.
     const own = result.raw.filter((l) => !result.direct.some((d) => d.item === l.item) && scopeWants(s, scope, quickQty).some((w) => w.item === l.item));
     const rows = [...result.direct.map((l) => row(l.item, l.required, have.get(l.item)?.role ?? (recipeFor(db, l.item, s) && !s.direct.includes(l.item) ? 'craft' : 'raw'), l.owned)), ...own.map((l) => row(l.item, l.required, 'raw', l.owned)), ...(own.some((l) => l.item === 'honey') ? [] : honey)];
+    if (mode === 'missing') return single('missing', 'Still missing', rows.filter((r) => !r.done));
     return [...single('direct', 'Materials', rows), ...(finals.length ? [{ id: 'direct-final', title: 'Craft', rows: finals, status: status(finals, result.jobs, new Map([...have, ...rows.map((r) => [r.item, r] as const)])) }] : [])];
   }
   if (mode === 'raw') return single('raw', 'Raw materials', raw);
   if (mode === 'intermediate') return single('intermediate', 'Intermediate materials', middle);
-  if (mode === 'missing') return single('missing', 'Still missing', [...raw, ...middle].filter((r) => !r.done));
 
   const stageOf = new Map(result.jobs.map((j) => [j.item, j.stage]));
   const sections: Section[] = single('stage-raw', '', raw);

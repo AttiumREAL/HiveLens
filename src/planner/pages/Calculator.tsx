@@ -2,7 +2,7 @@ import { useEffect, useMemo } from 'react';
 import type { CalcView } from '../../types';
 import { calculate, maxCraftable, recipeFor } from '../../calculator/engine';
 import { jobTickets, summarise } from '../../calculator/time';
-import { optionsOf, withHoney, type Scope } from '../../checklist/model';
+import { missingLines, optionsOf, withHoney, type Scope } from '../../checklist/model';
 import { ChecklistView } from '../../components/ChecklistView';
 import { FavButton } from '../../components/ItemDetail';
 import { ShareMenu } from '../../components/Share';
@@ -28,6 +28,7 @@ export function CalculatorPage() {
   const max = useMemo(() => maxCraftable(db, item, s.inventory, optionsOf(s), (c) => CURRENCY[c].item), [s, item]);
   const time = summarise(gross, s.settings);
   const after = summarise(net, s.settings);
+  const toBuy = missingLines(net, stock);
   const missing = withHoney(net.raw, net, stock).filter((l) => l.missing > 0);
   const covered = gross.raw.length ? gross.raw.reduce((t, l) => t + percent(l.required - (missing.find((m) => m.item === l.item)?.missing ?? 0), l.required), 0) / gross.raw.length : 100;
   const paths = allPaths(item, s);
@@ -74,8 +75,8 @@ export function CalculatorPage() {
                 {recipe.ingredients.length ? <ul className="tree root" onKeyDown={treeKeys}>{recipe.ingredients.map((i) => <TreeRow key={i.item} item={i.item} qty={i.qty * Math.ceil(qty / recipe.output)} path={`${item}/${i.item}`} />)}</ul> : <Empty title="No ingredients">Bought outright at {recipe.station}.</Empty>}
               </>}
               {view === 'direct' && (gross.direct.length ? <Lines lines={withHoney(gross.direct, gross)} /> : <Empty title="No ingredients">Bought outright at {recipe.station}.</Empty>)}
-              {view === 'raw' && (gross.raw.length ? <><p className="dim">Everything to gather when nothing is crafted yet.</p><Lines lines={withHoney(gross.raw, gross)} /></> : <Empty title="No raw materials" />)}
-              {view === 'missing' && <><Switch on={s.settings.useInventory} onChange={(v) => setSettings({ useInventory: v })}>Use my inventory</Switch>{missing.length ? <Lines lines={missing} show="missing" /> : <Empty title="You have everything">Your inventory covers everything.</Empty>}</>}
+              {view === 'raw' && (gross.raw.length ? <><p className="dim">Everything to gather when nothing is crafted yet. Materials you normally find, like Moon Charms, are not broken down. Change that in Materials.</p><Lines lines={withHoney(gross.raw, gross)} /></> : <Empty title="No raw materials" />)}
+              {view === 'missing' && <><Switch on={s.settings.useInventory} onChange={(v) => setSettings({ useInventory: v })}>Use my inventory</Switch>{toBuy.length ? <Lines lines={toBuy} show="missing" /> : <Empty title="You have everything">Your inventory covers everything.</Empty>}</>}
               {view === 'order' && <><p className="dim">Craft in this order. {s.settings.useInventory ? 'Items you own are already taken off.' : 'Inventory is not used.'}</p>{net.jobs.length ? <Jobs jobs={net.jobs} /> : <Empty title="Nothing left to craft" />}</>}
             </div>
             <Panel title="Checklist" open={false}><ChecklistView scope={scope} qty={qty} /></Panel>

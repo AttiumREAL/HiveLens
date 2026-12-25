@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.1
+- Missing now lists what the shop in the game asks for. Before, a missing Moon Charm was shown as the Royal Jelly it could be made from.
+- Moon Charms and Glitter count as found, so raw materials no longer break them down. You can switch either one back to crafting.
+
 ## 1.9.0
 - New page: Guide. Four stages, New Beginnings, Early, Mid and Late game, with pictures and arrows.
 - Pick Mixed, Blue, Red or White at the top. The route changes with your hive colour.

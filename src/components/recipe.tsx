@@ -82,7 +82,7 @@ export function TreeRow({ item, qty, path, lead, looking }: { item: string; qty:
         {can ? <button type="button" className="chev" aria-expanded={open} aria-label={`${open ? 'Close' : 'Open'} ${name} recipe`} onClick={toggle}><I n="right" size={16} /></button> : <span className="chev none" />}
         {lead}
         <PicButton id={item} size={32} />
-        <span className="grow"><NameLink id={item} />{direct ? <small>Obtaining directly</small> : loop ? <small className="bad">Loops back to an earlier step</small> : null}</span>
+        <span className="grow"><NameLink id={item} />{direct ? <small>Found, not crafted</small> : loop ? <small className="bad">Loops back to an earlier step</small> : null}</span>
         {can && above.length > 0 && isCraftable(item) && <button type="button" className={`tag ${direct ? '' : 'craft'}`} aria-pressed={!direct} title={direct ? 'Obtained directly. Click to craft it instead.' : 'Crafted. Click to obtain it directly instead.'} onClick={() => setObtain(item, !direct)}>{direct ? 'Obtain' : 'Craft'}</button>}
         <strong className={looking ? 'look' : ''}><N v={qty} /></strong>
       </div>

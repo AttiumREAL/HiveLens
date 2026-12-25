@@ -6,6 +6,9 @@ export const uid = () => crypto.randomUUID().slice(0, 13);
 /** Largest amount a player can record as owned or collected. */
 export const MAX_COUNT = 1_000_000_000_000_000;
 
+/** Has a Blender recipe, but players mostly find it: Night Memory Match, fireflies, quests. Can be switched per item. */
+export const FOUND = ['moon-charm', 'glitter'];
+
 export const newPlan = (name = 'My plan'): Plan => ({ id: uid(), name, goals: [], checklists: {}, createdAt: Date.now(), updatedAt: Date.now() });
 
 export const defaultSettings: Settings = {
@@ -15,7 +18,7 @@ export function defaultState(): AppState {
   const plan = newPlan();
   return {
     version: 1, settings: { ...defaultSettings }, current: { item: 'glue', qty: 1, expanded: [], view: 'tree' },
-    direct: [], recipeChoice: {}, inventory: {}, favourites: [], recent: [], searches: [], saved: [], quick: {}, plans: [plan], activePlan: plan.id,
+    direct: [...FOUND], directV: 1, recipeChoice: {}, inventory: {}, favourites: [], recent: [], searches: [], saved: [], quick: {}, plans: [plan], activePlan: plan.id,
     prefs: { v: 2, mode: 'direct', sort: 'recipe', hideDone: false, collapseDone: false, collapsedStages: [] }, itemNotes: {}, guide: { stage: '', colour: 'mixed', done: [] },
   };
 }
@@ -83,7 +86,8 @@ export function sanitize(raw: unknown): AppState {
       item: known(c.item) ? c.item : d.current.item, qty: parseQty(c.qty) ?? 1, expanded: arr(c.expanded).filter((x): x is string => typeof x === 'string').slice(0, 500),
       view: oneOf(c.view, ['direct', 'tree', 'raw', 'missing', 'order'] as const, 'tree'),
     },
-    direct: ids(r.direct, 500),
+    // Older data has no directV: add the defaults once, then respect what the player switches.
+    direct: r.directV === 1 ? ids(r.direct, 500) : ids([...FOUND, ...arr(r.direct)], 500), directV: 1,
     recipeChoice: Object.fromEntries(Object.entries(obj(r.recipeChoice)).filter(([k, v]) => db.recipes.get(k)?.some((x) => x.id === v))) as Record<string, string>,
     inventory: cleanCounts(r.inventory), favourites: ids(r.favourites, 500), recent: ids(r.recent, 24), searches: arr(r.searches).filter((s): s is string => typeof s === 'string').map((s) => s.slice(0, 60)).slice(0, 8),
     saved: arr(r.saved).map(obj).filter((s) => known(s.item) && parseQty(s.qty)).map((s) => ({ id: str(s.id, 40) ?? uid(), item: s.item as string, qty: parseQty(s.qty)!, name: str(s.name, 80) ?? '' })).slice(0, 100),

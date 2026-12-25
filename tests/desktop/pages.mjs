@@ -78,6 +78,10 @@ const tests = {
     await t.p.goto(`${base}/planner.html#/guide`); await t.p.waitForSelector('.g-chain');
     return t;
   },
+  async 'missing says what the game says'(open) {
+    const t = await open('planner.html#/calculator/porcelain-port-o-hive/1', big); await t.p.waitForSelector('.item-head'); await t.click('Missing'); await t.p.waitForSelector('.view .lines');
+    const text = await t.p.$eval('.view .lines', (e) => e.innerText); assert.match(text, /Moon Charm/); assert.doesNotMatch(text, /Royal Jelly|Pineapple/); await t.shot('missing'); return t;
+  },
   async 'guide fits a narrow window'(open) {
     const t = await open('planner.html#/guide/early', { width: 420, height: 800 }); await t.p.waitForSelector('.g-colour'); await t.p.evaluate(() => { document.querySelectorAll('.guide details').forEach((d) => { d.open = true; }); });
     assert.equal(await t.p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true); await t.p.screenshot({ path: `${OUT}/page-guide-narrow.png` }); return t;
